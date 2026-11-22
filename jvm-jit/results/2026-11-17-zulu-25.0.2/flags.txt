@@ -1,0 +1,21 @@
+JDK: OpenJDK Runtime Environment Zulu25.32+17-CA (build 25.0.2+10-LTS), aarch64, CPU 10개
+
+== JIT 관련 플래그 기본값
+TieredCompilation              true
+TieredStopAtLevel              4
+CICompilerCount                4
+Tier3InvocationThreshold       200
+Tier3MinInvocationThreshold    100
+Tier3CompileThreshold          2000
+Tier3BackEdgeThreshold         60000
+Tier4InvocationThreshold       5000
+Tier4MinInvocationThreshold    600
+Tier4CompileThreshold          15000
+Tier4BackEdgeThreshold         40000
+Tier0InvokeNotifyFreqLog       7
+Tier3InvokeNotifyFreqLog       10
+Tier0BackedgeNotifyFreqLog     10
+Tier3BackedgeNotifyFreqLog     13
+C1MaxInlineSize                35
+MaxInlineSize                  35
+FreqInlineSize                 325

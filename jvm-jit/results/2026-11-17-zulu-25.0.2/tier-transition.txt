@@ -1,0 +1,7 @@
+JDK: OpenJDK Runtime Environment Zulu25.32+17-CA (build 25.0.2+10-LTS), aarch64, CPU 10개
+
+== 단계별로 처음 컴파일되기 시작한 호출 수 (10번 실행의 중앙값 [최소 ~ 최대], - 는 그 단계로 컴파일되지 않음)
+메서드                              Tier 1                  Tier 3                  Tier 4
+squareSides             200 [100 ~ 200]                       -                       -
+squareArea                            -         200 [200 ~ 300]      1400 [1300 ~ 1400]
+squareOrCircle                        -         200 [200 ~ 300]      5400 [5400 ~ 5500]

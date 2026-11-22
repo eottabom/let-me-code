@@ -1,0 +1,19 @@
+JDK: OpenJDK Runtime Environment Zulu25.32+17-CA (build 25.0.2+10-LTS), aarch64, CPU 10개
+
+== Deopt::area 의 컴파일 로그와 표시 줄 (순서대로)
+14       3       com.eottabom.letmecode.example.jit.target.Deopt::area (7 bytes)
+17       4       com.eottabom.letmecode.example.jit.target.Deopt::area (7 bytes)
+14       3       com.eottabom.letmecode.example.jit.target.Deopt::area (7 bytes)   made not entrant: not used
+[mark] Square 시작
+17       4       com.eottabom.letmecode.example.jit.target.Deopt::area (7 bytes)   made not entrant: uncommon trap
+18       4       com.eottabom.letmecode.example.jit.target.Deopt::area (7 bytes)
+[mark] 끝
+
+== deoptimization 로그 (같은 줄은 한 번만)
+level=4 trap_bci=1 reason=class_check action=maybe_recompile
+
+== C2 가 area 를 컴파일할 때 shape.area() 자리에 합친 메서드와 타입 프로파일 (PrintInlining, 순서대로)
+@ 1 Deopt$Circle::area (14 bytes) inline (hot) callee changed to Deopt::area (7 bytes) \-> TypeProfile (10289/10289 counts) = Deopt$Circle
+[mark] Square 시작
+@ 1 Deopt$Circle::area (14 bytes) inline (hot) callee changed to Deopt$Square::area (10 bytes) inline (hot) callee changed to Deopt::area (7 bytes) \-> TypeProfile (1062/22565 counts) = Deopt$Square callee changed to Deopt::area (7 bytes) \-> TypeProfile (21503/22565 counts) = Deopt$Circle
+[mark] 끝

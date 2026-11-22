@@ -1,0 +1,5 @@
+JDK: OpenJDK Runtime Environment Zulu25.32+17-CA (build 25.0.2+10-LTS), aarch64, CPU 10개
+
+== OSR 로 처음 컴파일되기 시작한 루프 반복 수 (10번 실행의 중앙값 [최소 ~ 최대])
+메서드                               OSR Tier 3                  OSR Tier 4
+totalSquareArea        60000 [60000 ~ 60000]    105000 [105000 ~ 110000]

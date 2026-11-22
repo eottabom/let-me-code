@@ -1,0 +1,10 @@
+JDK: OpenJDK Runtime Environment Zulu25.32+17-CA (build 25.0.2+10-LTS), aarch64, CPU 10개
+
+== sumAreas 를 컴파일할 때의 inlining 판정
+메서드                    크기  판정
+squareArea           4 바이트  inline
+triangleArea        63 바이트  failed to inline: callee is too large
+manyShapesArea     704 바이트  failed to inline: callee is too large
+squareArea           4 바이트  inline (hot)
+triangleArea        63 바이트  inline (hot)
+manyShapesArea     704 바이트  failed to inline: hot method too big

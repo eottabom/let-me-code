@@ -1,0 +1,924 @@
+0.014678: [call level=0 [java.lang.Byte.toUnsignedInt(B)I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.014703: [call level=0 [java.lang.Byte.toUnsignedInt(B)I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.014709: [compile level=3 [java.lang.Byte.toUnsignedInt(B)I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.014781: [call level=0 [java.lang.Byte.toUnsignedInt(B)I] @-1 queues=0,0 rate=28.444445 k=1.00,1.00 total=384,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.014787: [compile level=3 [java.lang.Byte.toUnsignedInt(B)I] @-1 queues=0,0 rate=28.444445 k=1.00,1.00]
+0.014982: [call level=0 [java.lang.String.hashCode()I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.014992: [call level=0 [java.lang.Object.<init>()V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.015963: [call level=0 [java.lang.Object.<init>()V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.015976: [compile level=3 [java.lang.Object.<init>()V] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+   1       3       java.lang.Object::<init> (1 bytes)
+0.016676: [call level=0 [java.lang.Byte.toUnsignedInt(B)I] @-1 queues=0,0 rate=28.444445 k=1.00,1.00 total=512,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.016694: [compile level=3 [java.lang.Byte.toUnsignedInt(B)I] @-1 queues=0,0 rate=28.444445 k=1.00,1.00]
+0.016724: [call level=0 [java.lang.String.hashCode()I] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.016729: [compile level=3 [java.lang.String.hashCode()I] @-1 queues=1,0 rate=n/a k=1.20,1.00]
+   2       3       java.lang.Byte::toUnsignedInt (6 bytes)
+   3       3       java.lang.String::hashCode (60 bytes)
+0.017428: [call level=0 [java.lang.String.coder()B] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.017521: [call level=0 [java.util.concurrent.ConcurrentHashMap.tabAt([Ljava/util/concurrent/ConcurrentHashMap$Node;I)Ljava/util/concurrent/ConcurrentHashMap$Node;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.017529: [call level=0 [jdk.internal.misc.Unsafe.getReferenceAcquire(Ljava/lang/Object;J)Ljava/lang/Object;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.017534: [call level=0 [jdk.internal.misc.Unsafe.getReferenceVolatile(Ljava/lang/Object;J)Ljava/lang/Object;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.017537: [compile level=1 [jdk.internal.misc.Unsafe.getReferenceVolatile(Ljava/lang/Object;J)Ljava/lang/Object;] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+   4     n 0       jdk.internal.misc.Unsafe::getReferenceVolatile (native)   
+0.017704: [call level=0 [java.util.concurrent.ConcurrentHashMap.spread(I)I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+   5     n 0       jdk.internal.vm.Continuation::enterSpecial (native)   (static)
+   6     n 0       jdk.internal.vm.Continuation::doYield (native)   (static)
+0.020517: [call level=0 [java.lang.String.length()I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.020561: [call level=0 [java.lang.String.isLatin1()Z] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=171,0 mdo=128(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.020569: [call level=0 [jdk.internal.util.Preconditions.checkIndex(IILjava/util/function/BiFunction;)I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.020574: [call level=0 [java.lang.String.charAt(I)C] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.020578: [call level=0 [java.lang.StringLatin1.charAt([BI)C] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.020581: [call level=0 [java.lang.String.checkIndex(II)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.020589: [call level=0 [java.lang.String.coder()B] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.020592: [compile level=3 [java.lang.String.coder()B] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+   7       3       java.lang.String::coder (15 bytes)
+0.022139: [loop level=0 [jdk.internal.util.ArraysSupport.unsignedHashCode(I[BII)I] @8 queues=0,0 rate=n/a k=1.00,1.00 total=42,1024 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.022168: [call level=0 [java.lang.String.isLatin1()Z] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=299,0 mdo=256(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.022173: [compile level=3 [java.lang.String.isLatin1()Z] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+   8       3       java.lang.String::isLatin1 (19 bytes)
+0.022189: [loop level=0 [java.lang.StringLatin1.indexOfChar([BIII)I] @7 queues=0,0 rate=n/a k=1.00,1.00 total=25,1024 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.022208: [call level=0 [java.lang.String.length()I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.022211: [compile level=3 [java.lang.String.length()I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+   9       3       java.lang.String::length (11 bytes)
+0.022804: [call level=0 [java.lang.System.arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.022813: [compile level=1 [java.lang.System.arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  10     n 0       java.lang.System::arraycopy (native)   (static)
+0.022875: [call level=0 [java.lang.AbstractStringBuilder.isLatin1(B)Z] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.022893: [call level=0 [java.lang.AbstractStringBuilder.needsNewBuffer([BBIB)Z] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.022903: [call level=0 [jdk.internal.util.DecimalDigits.uncheckedPutCharLatin1([BII)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.022907: [call level=0 [jdk.internal.misc.Unsafe.putByte(Ljava/lang/Object;JB)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.022913: [compile level=1 [jdk.internal.misc.Unsafe.putByte(Ljava/lang/Object;JB)V] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  11     n 0       jdk.internal.misc.Unsafe::putByte (native)   
+0.022926: [call level=0 [java.lang.Math.min(II)I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.022936: [call level=0 [java.lang.String.getBytes([BIB)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.022968: [call level=0 [java.lang.StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.022973: [call level=0 [java.lang.AbstractStringBuilder.append(Ljava/lang/String;)Ljava/lang/AbstractStringBuilder;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.022994: [call level=0 [java.lang.StringBuilder.length()I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023000: [call level=0 [java.lang.AbstractStringBuilder.length()I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023003: [compile level=1 [java.lang.AbstractStringBuilder.length()I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.023022: [call level=0 [java.lang.AbstractStringBuilder.isLatin1(B)Z] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  12       1       java.lang.AbstractStringBuilder::length (5 bytes)
+0.023026: [compile level=3 [java.lang.AbstractStringBuilder.isLatin1(B)Z] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.023046: [call level=0 [jdk.internal.util.DecimalDigits.uncheckedPutCharLatin1([BII)V] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023051: [compile level=3 [jdk.internal.util.DecimalDigits.uncheckedPutCharLatin1([BII)V] @-1 queues=1,0 rate=n/a k=1.20,1.00]
+0.023063: [call level=0 [jdk.internal.util.DecimalDigits.uncheckedPutPairLatin1([BII)V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  13       3       java.lang.AbstractStringBuilder::isLatin1 (16 bytes)
+0.023079: [call level=0 [java.lang.AbstractStringBuilder.needsNewBuffer([BBIB)Z] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023083: [compile level=3 [java.lang.AbstractStringBuilder.needsNewBuffer([BBIB)Z] @-1 queues=1,0 rate=n/a k=1.20,1.00]
+  14       3       jdk.internal.util.DecimalDigits::uncheckedPutCharLatin1 (40 bytes)
+0.023126: [call level=0 [java.util.Arrays.copyOfRange([BII)[B] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023150: [call level=0 [java.lang.String.getBytes([BIB)V] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023154: [compile level=3 [java.lang.String.getBytes([BIB)V] @-1 queues=1,0 rate=n/a k=1.20,1.00]
+  15       3       java.lang.AbstractStringBuilder::needsNewBuffer (33 bytes)
+0.023184: [call level=0 [java.lang.StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder;] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023188: [compile level=3 [java.lang.StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder;] @-1 queues=1,0 rate=n/a k=1.20,1.00]
+0.023193: [call level=0 [java.lang.AbstractStringBuilder.append(Ljava/lang/String;)Ljava/lang/AbstractStringBuilder;] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023206: [call level=0 [java.lang.StringBuilder.toString()Ljava/lang/String;] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023209: [call level=0 [java.lang.String.<init>(Ljava/lang/AbstractStringBuilder;Ljava/lang/Void;)V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023215: [call level=0 [java.lang.AbstractStringBuilder.getValue()[B] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023219: [compile level=1 [java.lang.AbstractStringBuilder.getValue()[B] @-1 queues=2,0 rate=n/a k=1.40,1.00]
+0.023225: [call level=0 [java.lang.StringBuilder.length()I] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023228: [call level=0 [java.lang.AbstractStringBuilder.isLatin1()Z] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  16       3       java.lang.String::getBytes (44 bytes)
+0.023242: [call level=0 [java.lang.StringBuilder.append(C)Ljava/lang/StringBuilder;] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023246: [call level=0 [java.lang.AbstractStringBuilder.append(C)Ljava/lang/AbstractStringBuilder;] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023250: [call level=0 [java.lang.StringLatin1.coderFromChar(C)B] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023258: [call level=0 [java.lang.StringBuilder.append(I)Ljava/lang/StringBuilder;] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023262: [call level=0 [java.lang.AbstractStringBuilder.append(I)Ljava/lang/AbstractStringBuilder;] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023268: [call level=0 [jdk.internal.util.DecimalDigits.stringSize(I)I] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,388 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023271: [call level=0 [java.lang.AbstractStringBuilder.ensureCapacitySameCoder([BBI)[B] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023275: [call level=0 [jdk.internal.util.DecimalDigits.uncheckedGetCharsLatin1(II[B)I] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,149 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023281: [call level=0 [java.lang.StringBuilder.<init>(Ljava/lang/String;)V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023285: [call level=0 [java.lang.AbstractStringBuilder.<init>(Ljava/lang/String;)V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023289: [call level=0 [java.lang.StringBuilder.append(Ljava/lang/String;)Ljava/lang/AbstractStringBuilder;] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023304: [call level=0 [jdk.internal.util.DecimalDigits.uncheckedPutPairLatin1([BII)V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  17       3       java.lang.StringBuilder::append (8 bytes)
+0.023354: [call level=0 [java.lang.Math.min(II)I] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023358: [compile level=3 [java.lang.Math.min(II)I] @-1 queues=1,0 rate=n/a k=1.20,1.00]
+  19       3       java.lang.Math::min (11 bytes)
+0.023405: [call level=0 [java.lang.StringBuilder.length()I] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=384,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023410: [compile level=3 [java.lang.StringBuilder.length()I] @-1 queues=1,0 rate=n/a k=1.20,1.00]
+  18       1       java.lang.AbstractStringBuilder::getValue (5 bytes)
+  20       3       java.lang.StringBuilder::length (5 bytes)
+0.023447: [call level=0 [jdk.internal.util.DecimalDigits.uncheckedPutPairLatin1([BII)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=384,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023451: [compile level=3 [jdk.internal.util.DecimalDigits.uncheckedPutPairLatin1([BII)V] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  21       3       jdk.internal.util.DecimalDigits::uncheckedPutPairLatin1 (31 bytes)
+0.023501: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=4,1024 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023525: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=8,2048 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023547: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=12,3072 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023569: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=16,4096 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023590: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=20,5120 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023612: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=24,6144 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023633: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=28,7168 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023654: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=32,8192 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023676: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=36,9216 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023698: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=40,10240 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023719: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=44,11264 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023741: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=48,12288 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023763: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=52,13312 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023785: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=56,14336 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023806: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=60,15360 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023824: [call level=0 [java.lang.System.nanoTime()J] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023827: [compile level=1 [java.lang.System.nanoTime()J] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  22     n 0       java.lang.System::nanoTime (native)   (static)
+0.023842: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=64,16384 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023868: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=68,17408 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023889: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=72,18432 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023910: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=76,19456 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023932: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=80,20480 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023954: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=84,21504 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023975: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=88,22528 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.023996: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=92,23552 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.024018: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=96,24576 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.024040: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=n/a k=1.00,1.00 total=100,25600 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.024043: [compile level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  23       3       com.eottabom.letmecode.example.jit.target.Modes::totalArea (66 bytes)
+[mark] calls=100
+0.024266: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=1427.777832 k=1.00,1.00 total=132,33792 mdo=32(0),8192(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.024294: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=1427.777832 k=1.00,1.00 total=164,41984 mdo=64(0),16384(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.024319: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=1427.777832 k=1.00,1.00 total=196,50176 mdo=96(0),24576(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=200
+0.024358: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=1427.777832 k=1.00,1.00 total=228,58368 mdo=128(0),32768(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.024383: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=1427.777832 k=1.00,1.00 total=260,66560 mdo=160(0),40960(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.024390: [compile level=4 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=1427.777832 k=1.00,1.00]
+  24 %     4       com.eottabom.letmecode.example.jit.target.Modes::totalArea @ 11 (66 bytes)
+0.024422: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=292,74752 mdo=192(0),49152(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=300
+0.024457: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=324,82944 mdo=224(0),57344(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.024482: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=356,91136 mdo=256(0),65536(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.024507: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=388,99328 mdo=288(0),73728(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=400
+0.024539: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=420,107520 mdo=320(0),81920(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.024564: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=452,115712 mdo=352(0),90112(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.024589: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=484,123904 mdo=384(0),98304(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=500
+0.024623: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=516,132096 mdo=416(0),106496(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.024649: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=548,140288 mdo=448(0),114688(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.024674: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=580,148480 mdo=480(0),122880(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=600
+0.024710: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=612,156672 mdo=512(0),131072(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.024735: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=644,164864 mdo=544(0),139264(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.024760: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=676,173056 mdo=576(0),147456(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=700
+0.024793: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=708,181248 mdo=608(0),155648(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.024818: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=740,189440 mdo=640(0),163840(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.024841: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.main([Ljava/lang/String;)V] @76 queues=0,0 rate=n/a k=1.00,1.00 total=1,1024 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.024852: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=772,197632 mdo=672(0),172032(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=800
+0.024884: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=804,205824 mdo=704(0),180224(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.024909: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=836,214016 mdo=736(0),188416(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.024935: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=868,222208 mdo=768(0),196608(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.024960: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=900,230400 mdo=800(0),204800(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=900
+0.024992: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=932,238592 mdo=832(0),212992(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025018: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=964,246784 mdo=864(0),221184(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025044: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=996,254976 mdo=896(0),229376(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=1000
+0.025076: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1028,263168 mdo=928(0),237568(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025101: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1060,271360 mdo=960(0),245760(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025127: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1092,279552 mdo=992(0),253952(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=1100
+0.025158: [call level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @-1 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1124,287488 mdo=1024(0),261888(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025163: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1124,287744 mdo=1024(0),262144(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025192: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1156,295936 mdo=1056(0),270336(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025217: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1188,304128 mdo=1088(0),278528(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=1200
+0.025249: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1220,312320 mdo=1120(0),286720(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025275: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1252,320512 mdo=1152(0),294912(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025301: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1284,328704 mdo=1184(0),303104(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=1300
+0.025332: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1316,336896 mdo=1216(0),311296(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025357: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1348,345088 mdo=1248(0),319488(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025382: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1380,353280 mdo=1280(0),327680(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=1400
+0.025425: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1412,361472 mdo=1312(0),335872(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025459: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1444,369664 mdo=1344(0),344064(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025485: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1476,377856 mdo=1376(0),352256(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=1500
+0.025538: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1508,386048 mdo=1408(0),360448(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025564: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1540,394240 mdo=1440(0),368640(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025590: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1572,402432 mdo=1472(0),376832(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=1600
+0.025627: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1604,410624 mdo=1504(0),385024(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025652: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1636,418816 mdo=1536(0),393216(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025679: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1668,427008 mdo=1568(0),401408(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025704: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1700,435200 mdo=1600(0),409600(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=1700
+0.025737: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1732,443392 mdo=1632(0),417792(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025763: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1764,451584 mdo=1664(0),425984(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025786: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.main([Ljava/lang/String;)V] @76 queues=0,0 rate=n/a k=1.00,1.00 total=1,2048 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.025794: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1796,459776 mdo=1696(0),434176(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=1800
+0.025827: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1828,467968 mdo=1728(0),442368(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025853: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1860,476160 mdo=1760(0),450560(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025878: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1892,484352 mdo=1792(0),458752(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=1900
+0.025910: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1924,492544 mdo=1824(0),466944(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025935: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1956,500736 mdo=1856(0),475136(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.025960: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=1988,508928 mdo=1888(0),483328(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=2000
+0.025992: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2020,517120 mdo=1920(0),491520(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026018: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2052,525312 mdo=1952(0),499712(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026043: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2084,533504 mdo=1984(0),507904(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=2100
+0.026075: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2116,541696 mdo=2016(0),516096(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026099: [call level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @-1 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2148,549632 mdo=2048(0),524032(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026104: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2148,549888 mdo=2048(0),524288(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026128: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2180,558080 mdo=2080(0),532480(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=2200
+0.026162: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2212,566272 mdo=2112(0),540672(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026187: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2244,574464 mdo=2144(0),548864(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026212: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2276,582656 mdo=2176(0),557056(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=2300
+0.026244: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2308,590848 mdo=2208(0),565248(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026269: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2340,599040 mdo=2240(0),573440(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026302: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2372,607232 mdo=2272(0),581632(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=2400
+0.026353: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2404,615424 mdo=2304(0),589824(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026380: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2436,623616 mdo=2336(0),598016(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026406: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2468,631808 mdo=2368(0),606208(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026431: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2500,640000 mdo=2400(0),614400(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=2500
+0.026466: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2532,648192 mdo=2432(0),622592(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026492: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2564,656384 mdo=2464(0),630784(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026518: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2596,664576 mdo=2496(0),638976(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=2600
+0.026550: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2628,672768 mdo=2528(0),647168(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026575: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2660,680960 mdo=2560(0),655360(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026600: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2692,689152 mdo=2592(0),663552(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=2700
+0.026632: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2724,697344 mdo=2624(0),671744(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026658: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2756,705536 mdo=2656(0),679936(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026683: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2788,713728 mdo=2688(0),688128(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=2800
+0.026713: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.main([Ljava/lang/String;)V] @76 queues=0,0 rate=n/a k=1.00,1.00 total=1,3072 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.026721: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2820,721920 mdo=2720(0),696320(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026746: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2852,730112 mdo=2752(0),704512(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026772: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2884,738304 mdo=2784(0),712704(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=2900
+0.026805: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2916,746496 mdo=2816(0),720896(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026830: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2948,754688 mdo=2848(0),729088(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026855: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=2980,762880 mdo=2880(0),737280(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=3000
+0.026887: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3012,771072 mdo=2912(0),745472(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026913: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3044,779264 mdo=2944(0),753664(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026937: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3076,787456 mdo=2976(0),761856(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=3100
+0.026969: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3108,795648 mdo=3008(0),770048(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.026994: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3140,803840 mdo=3040(0),778240(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027019: [call level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @-1 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3172,811776 mdo=3072(0),786176(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027023: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3172,812032 mdo=3072(0),786432(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027050: [call level=0 [java.nio.Buffer.position()I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.027054: [compile level=1 [java.nio.Buffer.position()I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.027060: [call level=0 [java.nio.ByteBuffer.arrayOffset()I] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=3200
+  25       1       java.nio.Buffer::position (5 bytes)
+0.027069: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3204,820224 mdo=3104(0),794624(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027094: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3236,828416 mdo=3136(0),802816(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027119: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3268,836608 mdo=3168(0),811008(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027145: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3300,844800 mdo=3200(0),819200(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=3300
+0.027178: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3332,852992 mdo=3232(0),827392(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027205: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3364,861184 mdo=3264(0),835584(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027229: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3396,869376 mdo=3296(0),843776(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=3400
+0.027262: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3428,877568 mdo=3328(0),851968(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027287: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3460,885760 mdo=3360(0),860160(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027313: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3492,893952 mdo=3392(0),868352(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=3500
+0.027344: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3524,902144 mdo=3424(0),876544(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027370: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3556,910336 mdo=3456(0),884736(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027395: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3588,918528 mdo=3488(0),892928(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=3600
+0.027426: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3620,926720 mdo=3520(0),901120(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027451: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3652,934912 mdo=3552(0),909312(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027478: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3684,943104 mdo=3584(0),917504(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=3700
+0.027509: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3716,951296 mdo=3616(0),925696(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027535: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3748,959488 mdo=3648(0),933888(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027559: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3780,967680 mdo=3680(0),942080(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=3800
+0.027591: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3812,975872 mdo=3712(0),950272(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027614: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.main([Ljava/lang/String;)V] @76 queues=0,0 rate=n/a k=1.00,1.00 total=1,4096 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.027620: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3844,984064 mdo=3744(0),958464(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027645: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3876,992256 mdo=3776(0),966656(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=3900
+0.027678: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3908,1000448 mdo=3808(0),974848(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027703: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3940,1008640 mdo=3840(0),983040(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027729: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00 total=3972,1016832 mdo=3872(0),991232(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.027733: [compile level=4 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=41120.000000 k=1.00,1.00]
+0.027735: [compile level=4 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @-1 queues=0,0 rate=0.000000 k=1.00,1.00]
+  26       4       com.eottabom.letmecode.example.jit.target.Modes::totalArea (66 bytes)
+[mark] calls=4000
+0.027804: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4004,1025024 mdo=3904(0),999424(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027834: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4036,1033216 mdo=3936(0),1007616(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027863: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4068,1041408 mdo=3968(0),1015808(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027890: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4100,1049600 mdo=4000(0),1024000(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=4100
+0.027924: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4132,1057792 mdo=4032(0),1032192(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027952: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4164,1065984 mdo=4064(0),1040384(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027978: [call level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @-1 queues=0,0 rate=0.000000 k=1.00,1.00 total=4196,1073927 mdo=4096(0),1048327(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027983: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4196,1074176 mdo=4096(0),1048576(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.027997: [call level=0 [java.nio.Buffer.position(I)Ljava/nio/Buffer;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=4200
+0.028025: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4228,1082368 mdo=4128(0),1056768(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028054: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4260,1090560 mdo=4160(0),1064960(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028081: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4292,1098752 mdo=4192(0),1073152(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028094: [call level=0 [java.io.BufferedWriter.ensureOpen()V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.028100: [call level=0 [java.nio.CharBuffer.arrayOffset()I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.028104: [call level=0 [java.nio.Buffer.limit()I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.028107: [compile level=1 [java.nio.Buffer.limit()I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+[mark] calls=4300
+  27       1       java.nio.Buffer::limit (5 bytes)
+0.028133: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4324,1106944 mdo=4224(0),1081344(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028162: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4356,1115136 mdo=4256(0),1089536(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028190: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4388,1123328 mdo=4288(0),1097728(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=4400
+0.028224: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4420,1131520 mdo=4320(0),1105920(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028252: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4452,1139712 mdo=4352(0),1114112(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028279: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4484,1147904 mdo=4384(0),1122304(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=4500
+0.028313: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4516,1156096 mdo=4416(0),1130496(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028341: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4548,1164288 mdo=4448(0),1138688(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028368: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4580,1172480 mdo=4480(0),1146880(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=4600
+0.028402: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4612,1180672 mdo=4512(0),1155072(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028429: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4644,1188864 mdo=4544(0),1163264(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028456: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4676,1197056 mdo=4576(0),1171456(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=4700
+0.028491: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4708,1205248 mdo=4608(0),1179648(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028519: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4740,1213440 mdo=4640(0),1187840(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028546: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4772,1221632 mdo=4672(0),1196032(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028572: [call level=0 [java.lang.String.checkBoundsBeginEnd(III)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.028577: [call level=0 [jdk.internal.util.Preconditions.checkFromToIndex(IIILjava/util/function/BiFunction;)I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=4800
+0.028589: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4804,1229824 mdo=4704(0),1204224(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028617: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4836,1238016 mdo=4736(0),1212416(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028642: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.main([Ljava/lang/String;)V] @76 queues=0,0 rate=n/a k=1.00,1.00 total=1,5120 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.028649: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4868,1246208 mdo=4768(0),1220608(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028676: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4900,1254400 mdo=4800(0),1228800(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=4900
+0.028710: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4932,1262592 mdo=4832(0),1236992(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028738: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4964,1270784 mdo=4864(0),1245184(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028766: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=4996,1278976 mdo=4896(0),1253376(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=5000
+0.028800: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=5028,1287168 mdo=4928(0),1261568(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028828: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=5060,1295360 mdo=4960(0),1269760(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028857: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=5092,1303552 mdo=4992(0),1277952(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=5100
+0.028891: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=5124,1311744 mdo=5024(0),1286144(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028919: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=5156,1319936 mdo=5056(0),1294336(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028946: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=5188,1328128 mdo=5088(0),1302528(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=5200
+0.028983: [call level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @-1 queues=0,0 rate=0.000000 k=1.00,1.00 total=5220,1336103 mdo=5120(0),1310503(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.028987: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=5220,1336320 mdo=5120(0),1310720(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.029015: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=5252,1344512 mdo=5152(0),1318912(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+0.029042: [loop level=3 [com.eottabom.letmecode.example.jit.target.Modes.totalArea([I)J] @11 queues=0,0 rate=0.000000 k=1.00,1.00 total=5284,1352704 mdo=5184(0),1327104(0) max levels=3,4 compilable=c1,c1-osr,c2,c2-osr status=in-queue mtd: null]
+[mark] calls=5300
+  23       3       com.eottabom.letmecode.example.jit.target.Modes::totalArea (66 bytes)   made not entrant: not used
+[mark] calls=5400
+[mark] calls=5500
+[mark] calls=5600
+[mark] calls=5700
+0.029236: [loop level=0 [java.lang.StringLatin1.inflate([BI[CII)V] @3 queues=0,0 rate=n/a k=1.00,1.00 total=115,1024 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.029243: [loop level=0 [java.lang.StringCoding.implEncodeAsciiArray([CI[BII)I] @3 queues=0,0 rate=n/a k=1.00,1.00 total=58,1024 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=5800
+0.029272: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.main([Ljava/lang/String;)V] @76 queues=0,0 rate=n/a k=1.00,1.00 total=1,6144 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=5900
+[mark] calls=6000
+[mark] calls=6100
+[mark] calls=6200
+[mark] calls=6300
+0.029435: [call level=0 [java.io.Writer.write(Ljava/lang/String;)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.029439: [call level=0 [java.io.BufferedWriter.write(Ljava/lang/String;II)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,127 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.029443: [call level=0 [java.io.BufferedWriter.growIfNeeded(I)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.029447: [call level=0 [java.io.BufferedWriter.min(II)I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.029450: [call level=0 [java.lang.String.getChars(II[CI)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.029454: [call level=0 [java.lang.String.checkBoundsOffCount(III)I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.029457: [call level=0 [jdk.internal.util.Preconditions.checkFromIndexSize(IIILjava/util/function/BiFunction;)I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.029462: [call level=0 [java.lang.StringLatin1.getChars([BII[CI)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.029465: [call level=0 [java.lang.StringLatin1.inflate([BI[CII)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,1142 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.029470: [call level=0 [java.nio.CharBuffer.position(I)Ljava/nio/Buffer;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.029474: [call level=0 [java.nio.CharBuffer.position(I)Ljava/nio/CharBuffer;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.029477: [call level=0 [java.nio.charset.CoderResult.isUnderflow()Z] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.029481: [call level=0 [java.nio.Buffer.remaining()I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.029484: [call level=0 [java.nio.ByteBuffer.array()[B] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.029488: [call level=0 [java.nio.ByteBuffer.arrayOffset()I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.029491: [compile level=3 [java.nio.ByteBuffer.arrayOffset()I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.029502: [call level=0 [java.io.PrintStream.ensureOpen()V] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  28       3       java.nio.ByteBuffer::arrayOffset (35 bytes)
+[mark] calls=6400
+0.029508: [call level=0 [java.io.BufferedOutputStream.flush()V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.029511: [call level=0 [java.io.BufferedOutputStream.flushBuffer()V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.029514: [call level=0 [java.io.OutputStream.flush()V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=6500
+[mark] calls=6600
+[mark] calls=6700
+[mark] calls=6800
+[mark] calls=6900
+0.029686: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.main([Ljava/lang/String;)V] @76 queues=0,0 rate=n/a k=1.00,1.00 total=1,7168 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=7000
+[mark] calls=7100
+[mark] calls=7200
+[mark] calls=7300
+[mark] calls=7400
+[mark] calls=7500
+[mark] calls=7600
+[mark] calls=7700
+[mark] calls=7800
+[mark] calls=7900
+0.030005: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.main([Ljava/lang/String;)V] @76 queues=0,0 rate=n/a k=1.00,1.00 total=1,8192 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=8000
+[mark] calls=8100
+[mark] calls=8200
+[mark] calls=8300
+[mark] calls=8400
+0.030184: [call level=0 [java.nio.Buffer.position(I)Ljava/nio/Buffer;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.030188: [compile level=3 [java.nio.Buffer.position(I)Ljava/nio/Buffer;] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+[mark] calls=8500
+  29       3       java.nio.Buffer::position (52 bytes)
+0.030224: [call level=0 [java.io.BufferedWriter.ensureOpen()V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.030229: [compile level=3 [java.io.BufferedWriter.ensureOpen()V] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.030236: [call level=0 [java.nio.CharBuffer.arrayOffset()I] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.030239: [compile level=3 [java.nio.CharBuffer.arrayOffset()I] @-1 queues=1,0 rate=n/a k=1.20,1.00]
+[mark] calls=8600
+[mark] calls=8700
+  30       3       java.io.BufferedWriter::ensureOpen (18 bytes)
+[mark] calls=8800
+  31       3       java.nio.CharBuffer::arrayOffset (35 bytes)
+[mark] calls=8900
+0.030360: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.main([Ljava/lang/String;)V] @76 queues=0,0 rate=n/a k=1.00,1.00 total=1,9216 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=9000
+[mark] calls=9100
+[mark] calls=9200
+[mark] calls=9300
+[mark] calls=9400
+0.030540: [call level=0 [java.lang.Thread.isVirtual()Z] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=9500
+[mark] calls=9600
+[mark] calls=9700
+[mark] calls=9800
+[mark] calls=9900
+0.030718: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.main([Ljava/lang/String;)V] @76 queues=0,0 rate=n/a k=1.00,1.00 total=1,10240 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.030734: [call level=3 [java.lang.String.length()I] @-1 queues=0,0 rate=15.058824 k=1.00,1.00 total=1293,0 mdo=1024(0),0(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=10000
+[mark] calls=10100
+[mark] calls=10200
+[mark] calls=10300
+[mark] calls=10400
+[mark] calls=10500
+[mark] calls=10600
+[mark] calls=10700
+[mark] calls=10800
+[mark] calls=10900
+[mark] calls=11000
+0.031058: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.main([Ljava/lang/String;)V] @76 queues=0,0 rate=n/a k=1.00,1.00 total=1,11264 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=11100
+0.031119: [call level=0 [java.lang.String.checkBoundsBeginEnd(III)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031123: [compile level=3 [java.lang.String.checkBoundsBeginEnd(III)V] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.031129: [call level=0 [jdk.internal.util.Preconditions.checkFromToIndex(IIILjava/util/function/BiFunction;)I] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  32       3       java.lang.String::checkBoundsBeginEnd (11 bytes)
+0.031134: [compile level=3 [jdk.internal.util.Preconditions.checkFromToIndex(IIILjava/util/function/BiFunction;)I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+[mark] calls=11200
+0.031176: [call level=0 [jdk.internal.misc.VM.isBooted()Z] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=11300
+  33       3       jdk.internal.util.Preconditions::checkFromToIndex (24 bytes)
+0.031210: [call level=0 [java.lang.Object.getClass()Ljava/lang/Class;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031214: [compile level=1 [java.lang.Object.getClass()Ljava/lang/Class;] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  34     n 0       java.lang.Object::getClass (native)   
+0.031234: [loop level=0 [java.lang.StringLatin1.inflate([BI[CII)V] @3 queues=0,0 rate=n/a k=1.00,1.00 total=227,2048 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031239: [compile level=3 [java.lang.StringLatin1.inflate([BI[CII)V] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.031245: [loop level=0 [java.lang.StringCoding.implEncodeAsciiArray([CI[BII)I] @3 queues=1,0 rate=n/a k=1.20,1.00 total=114,2048 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=11400
+  35       3       java.lang.StringLatin1::inflate (34 bytes)
+[mark] calls=11500
+[mark] calls=11600
+[mark] calls=11700
+[mark] calls=11800
+[mark] calls=11900
+[mark] calls=12000
+0.031450: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.main([Ljava/lang/String;)V] @76 queues=0,0 rate=n/a k=1.00,1.00 total=1,12288 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=12100
+[mark] calls=12200
+[mark] calls=12300
+[mark] calls=12400
+[mark] calls=12500
+0.031625: [call level=0 [java.lang.String.toString()Ljava/lang/String;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031630: [call level=0 [java.nio.Buffer.<init>(IIIILjava/lang/foreign/MemorySegment;)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031634: [call level=0 [java.nio.Buffer.limit(I)Ljava/nio/Buffer;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031639: [call level=0 [java.nio.ByteBuffer.position(I)Ljava/nio/Buffer;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031643: [call level=0 [java.nio.ByteBuffer.position(I)Ljava/nio/ByteBuffer;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=12600
+0.031676: [call level=0 [java.lang.Float.floatToRawIntBits(F)I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031682: [compile level=1 [java.lang.Float.floatToRawIntBits(F)I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  36     n 0       java.lang.Float::floatToRawIntBits (native)   (static)
+[mark] calls=12700
+0.031722: [call level=0 [com.eottabom.letmecode.example.jit.target.Marker.mark(Ljava/lang/String;)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031726: [call level=0 [java.io.PrintStream.println(Ljava/lang/String;)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031730: [call level=0 [java.lang.String.valueOf(Ljava/lang/Object;)Ljava/lang/String;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031734: [call level=0 [java.io.PrintStream.writeln(Ljava/lang/String;)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031738: [call level=0 [java.io.BufferedWriter.newLine()V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031741: [call level=0 [java.lang.System.lineSeparator()Ljava/lang/String;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031745: [call level=0 [java.io.Writer.write(Ljava/lang/String;)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031748: [compile level=3 [java.io.Writer.write(Ljava/lang/String;)V] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.031752: [call level=0 [java.io.BufferedWriter.write(Ljava/lang/String;II)V] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=256,255 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  37       3       java.io.Writer::write (11 bytes)
+0.031756: [compile level=3 [java.io.BufferedWriter.write(Ljava/lang/String;II)V] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.031760: [call level=0 [java.io.BufferedWriter.growIfNeeded(I)V] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031763: [compile level=3 [java.io.BufferedWriter.growIfNeeded(I)V] @-1 queues=1,0 rate=n/a k=1.20,1.00]
+0.031767: [call level=0 [java.io.BufferedWriter.min(II)I] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031771: [call level=0 [java.lang.String.getChars(II[CI)V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031774: [call level=0 [java.lang.String.checkBoundsOffCount(III)I] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031778: [call level=0 [jdk.internal.util.Preconditions.checkFromIndexSize(IIILjava/util/function/BiFunction;)I] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031781: [call level=0 [java.lang.StringLatin1.getChars([BII[CI)V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031785: [call level=0 [java.io.BufferedWriter.flushBuffer()V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031788: [call level=0 [java.io.OutputStreamWriter.write([CII)V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031792: [call level=0 [sun.nio.cs.StreamEncoder.write([CII)V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031795: [call level=0 [sun.nio.cs.StreamEncoder.ensureOpen()V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031798: [call level=0 [sun.nio.cs.StreamEncoder.implWrite([CII)V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031801: [call level=0 [java.nio.CharBuffer.wrap([CII)Ljava/nio/CharBuffer;] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031804: [call level=0 [java.nio.HeapCharBuffer.<init>([CIILjava/lang/foreign/MemorySegment;)V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031807: [call level=0 [java.nio.CharBuffer.<init>(IIII[CILjava/lang/foreign/MemorySegment;)V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031811: [call level=0 [java.nio.CharBuffer.limit(I)Ljava/nio/Buffer;] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031814: [call level=0 [java.nio.CharBuffer.limit(I)Ljava/nio/CharBuffer;] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031817: [call level=0 [sun.nio.cs.StreamEncoder.implWrite(Ljava/nio/CharBuffer;)V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031820: [call level=0 [sun.nio.cs.StreamEncoder.growByteBufferIfNeeded(I)V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031824: [call level=0 [java.nio.Buffer.capacity()I] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031827: [compile level=1 [java.nio.Buffer.capacity()I] @-1 queues=2,0 rate=n/a k=1.40,1.00]
+  38   !   3       java.io.BufferedWriter::write (122 bytes)
+0.031833: [call level=0 [java.nio.charset.CharsetEncoder.maxBytesPerChar()F] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031837: [compile level=1 [java.nio.charset.CharsetEncoder.maxBytesPerChar()F] @-1 queues=2,0 rate=n/a k=1.40,1.00]
+0.031840: [call level=0 [java.lang.Math.round(F)I] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031845: [call level=0 [java.nio.Buffer.hasRemaining()Z] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031848: [call level=0 [java.nio.charset.CharsetEncoder.encode(Ljava/nio/CharBuffer;Ljava/nio/ByteBuffer;Z)Ljava/nio/charset/CoderResult;] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031854: [call level=0 [sun.nio.cs.UTF_8$Encoder.encodeLoop(Ljava/nio/CharBuffer;Ljava/nio/ByteBuffer;)Ljava/nio/charset/CoderResult;] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031858: [call level=0 [java.nio.CharBuffer.hasArray()Z] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031861: [call level=0 [java.nio.ByteBuffer.hasArray()Z] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031864: [call level=0 [sun.nio.cs.UTF_8$Encoder.encodeArrayLoop(Ljava/nio/CharBuffer;Ljava/nio/ByteBuffer;)Ljava/nio/charset/CoderResult;] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031867: [call level=0 [java.nio.CharBuffer.array()[C] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031871: [call level=0 [java.lang.System$1.uncheckedEncodeASCII([CI[BII)I] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031874: [call level=0 [java.lang.StringCoding.implEncodeAsciiArray([CI[BII)I] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,2305 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031878: [call level=0 [sun.nio.cs.UTF_8.updatePositions(Ljava/nio/Buffer;ILjava/nio/Buffer;I)V] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031882: [call level=0 [java.nio.CharBuffer.position(I)Ljava/nio/Buffer;] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031885: [call level=0 [java.nio.CharBuffer.position(I)Ljava/nio/CharBuffer;] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031889: [call level=0 [java.nio.charset.CoderResult.isOverflow()Z] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031892: [call level=0 [java.nio.charset.CoderResult.isUnderflow()Z] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031895: [call level=0 [java.nio.Buffer.remaining()I] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031898: [call level=0 [java.io.OutputStreamWriter.flushBuffer()V] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031901: [call level=0 [sun.nio.cs.StreamEncoder.flushBuffer()V] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031904: [call level=0 [sun.nio.cs.StreamEncoder.isOpen()Z] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031908: [call level=0 [sun.nio.cs.StreamEncoder.implFlushBuffer()V] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031911: [call level=0 [sun.nio.cs.StreamEncoder.writeBytes()V] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031914: [call level=0 [java.nio.ByteBuffer.flip()Ljava/nio/ByteBuffer;] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031917: [call level=0 [java.nio.Buffer.flip()Ljava/nio/Buffer;] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031920: [call level=0 [java.nio.ByteBuffer.array()[B] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031923: [call level=0 [java.io.PrintStream.write([BII)V] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031926: [call level=0 [java.io.PrintStream.ensureOpen()V] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031929: [call level=0 [java.io.BufferedOutputStream.write([BII)V] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031933: [call level=0 [java.io.BufferedOutputStream.growIfNeeded(I)V] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031936: [call level=0 [java.lang.System$Out.write([BII)V] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031940: [call level=0 [jdk.internal.misc.Blocker.begin()Z] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031943: [call level=0 [java.io.FileOutputStream.write([BII)V] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031946: [call level=0 [java.io.FileDescriptor$1.getAppend(Ljava/io/FileDescriptor;)Z] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031950: [call level=0 [java.io.FileOutputStream.writeBytes([BIIZ)V] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031953: [compile level=1 [java.io.FileOutputStream.writeBytes([BIIZ)V] @-1 queues=3,0 rate=n/a k=1.60,1.00]
+  42     n 0       java.io.FileOutputStream::writeBytes (native)   
+[mark] calls=12800
+0.031963: [call level=0 [jdk.internal.misc.Blocker.end(Z)V] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031968: [call level=0 [java.nio.ByteBuffer.clear()Ljava/nio/ByteBuffer;] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031971: [call level=0 [java.nio.Buffer.clear()Ljava/nio/Buffer;] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031975: [call level=0 [java.io.BufferedOutputStream.flush()V] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031978: [call level=0 [java.io.BufferedOutputStream.flushBuffer()V] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.031981: [call level=0 [java.io.OutputStream.flush()V] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=12900
+[mark] calls=13000
+  39       3       java.io.BufferedWriter::growIfNeeded (63 bytes)
+0.032069: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.main([Ljava/lang/String;)V] @76 queues=3,0 rate=n/a k=1.60,1.00 total=1,13312 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=13100
+[mark] calls=13200
+  40       1       java.nio.Buffer::capacity (5 bytes)
+[mark] calls=13300
+  41       1       java.nio.charset.CharsetEncoder::maxBytesPerChar (5 bytes)
+[mark] calls=13400
+[mark] calls=13500
+[mark] calls=13600
+[mark] calls=13700
+[mark] calls=13800
+[mark] calls=13900
+[mark] calls=14000
+0.032398: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.main([Ljava/lang/String;)V] @76 queues=0,0 rate=n/a k=1.00,1.00 total=1,14336 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=14100
+[mark] calls=14200
+[mark] calls=14300
+[mark] calls=14400
+[mark] calls=14500
+[mark] calls=14600
+[mark] calls=14700
+[mark] calls=14800
+[mark] calls=14900
+[mark] calls=15000
+[mark] calls=15100
+0.032711: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.main([Ljava/lang/String;)V] @76 queues=0,0 rate=n/a k=1.00,1.00 total=1,15360 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=15200
+[mark] calls=15300
+[mark] calls=15400
+[mark] calls=15500
+[mark] calls=15600
+[mark] calls=15700
+[mark] calls=15800
+[mark] calls=15900
+[mark] calls=16000
+[mark] calls=16100
+0.033017: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.main([Ljava/lang/String;)V] @76 queues=0,0 rate=n/a k=1.00,1.00 total=1,16384 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=16200
+[mark] calls=16300
+[mark] calls=16400
+[mark] calls=16500
+[mark] calls=16600
+[mark] calls=16700
+0.033222: [loop level=0 [java.lang.StringCoding.implEncodeAsciiArray([CI[BII)I] @3 queues=0,0 rate=n/a k=1.00,1.00 total=168,3072 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.033226: [compile level=3 [java.lang.StringCoding.implEncodeAsciiArray([CI[BII)I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+[mark] calls=16800
+  43       3       java.lang.StringCoding::implEncodeAsciiArray (47 bytes)
+[mark] calls=16900
+[mark] calls=17000
+[mark] calls=17100
+0.033343: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.main([Ljava/lang/String;)V] @76 queues=0,0 rate=n/a k=1.00,1.00 total=1,17408 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=17200
+[mark] calls=17300
+[mark] calls=17400
+[mark] calls=17500
+[mark] calls=17600
+[mark] calls=17700
+[mark] calls=17800
+[mark] calls=17900
+[mark] calls=18000
+[mark] calls=18100
+0.033703: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.main([Ljava/lang/String;)V] @76 queues=0,0 rate=n/a k=1.00,1.00 total=1,18432 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=18200
+[mark] calls=18300
+[mark] calls=18400
+[mark] calls=18500
+[mark] calls=18600
+[mark] calls=18700
+[mark] calls=18800
+[mark] calls=18900
+[mark] calls=19000
+[mark] calls=19100
+0.034029: [call level=0 [java.lang.String.getChars(II[CI)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=384,0 mdo=128(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.034037: [compile level=3 [java.lang.String.getChars(II[CI)V] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.034051: [call level=0 [java.lang.String.checkBoundsOffCount(III)I] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=384,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  44       3       java.lang.String::getChars (55 bytes)
+0.034058: [compile level=3 [java.lang.String.checkBoundsOffCount(III)I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.034062: [call level=0 [jdk.internal.util.Preconditions.checkFromIndexSize(IIILjava/util/function/BiFunction;)I] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=384,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.034066: [compile level=3 [jdk.internal.util.Preconditions.checkFromIndexSize(IIILjava/util/function/BiFunction;)I] @-1 queues=1,0 rate=n/a k=1.20,1.00]
+0.034069: [call level=0 [java.lang.StringLatin1.getChars([BII[CI)V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=384,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.034073: [compile level=3 [java.lang.StringLatin1.getChars([BII[CI)V] @-1 queues=2,0 rate=n/a k=1.40,1.00]
+0.034082: [call level=0 [java.nio.CharBuffer.position(I)Ljava/nio/Buffer;] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=384,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.034088: [compile level=3 [java.nio.CharBuffer.position(I)Ljava/nio/Buffer;] @-1 queues=3,0 rate=n/a k=1.60,1.00]
+0.034093: [call level=0 [java.nio.CharBuffer.position(I)Ljava/nio/CharBuffer;] @-1 queues=4,0 rate=n/a k=1.80,1.00 total=384,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.034097: [compile level=3 [java.nio.CharBuffer.position(I)Ljava/nio/CharBuffer;] @-1 queues=4,0 rate=n/a k=1.80,1.00]
+0.034104: [call level=0 [java.nio.charset.CoderResult.isUnderflow()Z] @-1 queues=5,0 rate=n/a k=2.00,1.00 total=384,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.034110: [call level=0 [java.nio.Buffer.remaining()I] @-1 queues=5,0 rate=n/a k=2.00,1.00 total=384,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.034114: [call level=0 [java.nio.ByteBuffer.array()[B] @-1 queues=5,0 rate=n/a k=2.00,1.00 total=384,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.034119: [call level=0 [java.io.PrintStream.ensureOpen()V] @-1 queues=5,0 rate=n/a k=2.00,1.00 total=384,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=19200
+0.034127: [call level=0 [java.io.BufferedOutputStream.flush()V] @-1 queues=5,0 rate=n/a k=2.00,1.00 total=384,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.034131: [call level=0 [java.io.BufferedOutputStream.flushBuffer()V] @-1 queues=5,0 rate=n/a k=2.00,1.00 total=384,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.034136: [call level=0 [java.io.OutputStream.flush()V] @-1 queues=5,0 rate=n/a k=2.00,1.00 total=384,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.034140: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.main([Ljava/lang/String;)V] @76 queues=5,0 rate=n/a k=2.00,1.00 total=1,19456 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[mark] calls=19300
+[mark] calls=19400
+[mark] calls=19500
+[mark] calls=19600
+[mark] calls=19700
+  45       3       java.lang.String::checkBoundsOffCount (10 bytes)
+[mark] calls=19800
+  46       3       jdk.internal.util.Preconditions::checkFromIndexSize (25 bytes)
+[mark] calls=19900
+[mark] calls=20000
+  47       3       java.lang.StringLatin1::getChars (12 bytes)
+0.034424: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.firstFast([JJ)I] @5 queues=2,0 rate=n/a k=1.40,1.00 total=1,1024 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.034446: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.firstFast([JJ)I] @5 queues=2,0 rate=n/a k=1.40,1.00 total=1,2048 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.034466: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.firstFast([JJ)I] @5 queues=2,0 rate=n/a k=1.40,1.00 total=1,3072 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.034486: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.firstFast([JJ)I] @5 queues=2,0 rate=n/a k=1.40,1.00 total=1,4096 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  48       3       java.nio.CharBuffer::position (6 bytes)
+0.034505: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.firstFast([JJ)I] @5 queues=1,0 rate=n/a k=1.20,1.00 total=1,5120 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  49       3       java.nio.CharBuffer::position (8 bytes)
+0.035501: [call level=0 [jdk.internal.util.Preconditions.checkIndex(IILjava/util/function/BiFunction;)I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.035512: [compile level=3 [jdk.internal.util.Preconditions.checkIndex(IILjava/util/function/BiFunction;)I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.035524: [call level=0 [java.lang.String.charAt(I)C] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  50       3       jdk.internal.util.Preconditions::checkIndex (18 bytes)
+0.035529: [compile level=3 [java.lang.String.charAt(I)C] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.035533: [call level=0 [java.lang.StringLatin1.charAt([BI)C] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.035536: [compile level=3 [java.lang.StringLatin1.charAt([BI)C] @-1 queues=1,0 rate=n/a k=1.20,1.00]
+0.035541: [call level=0 [java.lang.String.checkIndex(II)V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.035586: [call level=0 [java.util.Objects.requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  51       3       java.lang.String::charAt (25 bytes)
+  52       3       java.lang.StringLatin1::charAt (15 bytes)
+0.035903: [call level=3 [java.lang.Object.<init>()V] @-1 queues=0,0 rate=27.000000 k=1.00,1.00 total=1307,0 mdo=1024(0),0(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.035913: [compile level=4 [java.lang.Object.<init>()V] @-1 queues=0,0 rate=27.000000 k=1.00,1.00]
+  53       4       java.lang.Object::<init> (1 bytes)
+0.035966: [call level=0 [java.lang.Object.hashCode()I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.035972: [compile level=1 [java.lang.Object.hashCode()I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  54     n 0       java.lang.Object::hashCode (native)   
+  55     n 0       java.lang.invoke.MethodHandle::linkToStatic(LLLLLL)L (native)   (static)
+0.036064: [call level=0 [java.lang.Enum.<init>(Ljava/lang/String;I)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+   1       3       java.lang.Object::<init> (1 bytes)   made not entrant: not used
+0.036523: [call level=0 [java.lang.Enum.ordinal()I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.036532: [compile level=1 [java.lang.Enum.ordinal()I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  56       1       java.lang.Enum::ordinal (5 bytes)
+  57     n 0       java.lang.invoke.MethodHandle::invokeBasic(LLLLL)L (native)   
+0.036806: [call level=0 [java.util.Objects.requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.036812: [compile level=3 [java.util.Objects.requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  58       3       java.util.Objects::requireNonNull (14 bytes)
+  59     n 0       java.lang.invoke.MethodHandle::linkToSpecial(LLLLLLL)L (native)   (static)
+0.036960: [call level=0 [java.util.concurrent.ConcurrentHashMap.get(Ljava/lang/Object;)Ljava/lang/Object;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,1 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.037168: [call level=0 [java.lang.Class.isPrimitive()Z] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.037173: [compile level=1 [java.lang.Class.isPrimitive()Z] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  60       1       java.lang.Class::isPrimitive (5 bytes)
+0.037315: [call level=3 [java.lang.Byte.toUnsignedInt(B)I] @-1 queues=0,0 rate=128.000000 k=1.00,1.00 total=1536,0 mdo=1024(0),0(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.037322: [compile level=4 [java.lang.Byte.toUnsignedInt(B)I] @-1 queues=0,0 rate=128.000000 k=1.00,1.00]
+  61       4       java.lang.Byte::toUnsignedInt (6 bytes)
+   2       3       java.lang.Byte::toUnsignedInt (6 bytes)   made not entrant: not used
+0.037566: [call level=0 [java.lang.Enum.<init>(Ljava/lang/String;I)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.037571: [compile level=3 [java.lang.Enum.<init>(Ljava/lang/String;I)V] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  62       3       java.lang.Enum::<init> (15 bytes)
+0.037606: [call level=0 [java.lang.classfile.Opcode.<init>(Ljava/lang/String;IIILjava/lang/classfile/Opcode$Kind;)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.038124: [call level=0 [jdk.internal.classfile.impl.AbstractPoolEntry.index()I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.038129: [compile level=1 [jdk.internal.classfile.impl.AbstractPoolEntry.index()I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  63       1       jdk.internal.classfile.impl.AbstractPoolEntry::index (5 bytes)
+0.038163: [call level=0 [jdk.internal.classfile.impl.SplitConstantPool.map()Ljdk/internal/classfile/impl/EntryMap;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.038175: [call level=0 [java.lang.AbstractStringBuilder.append(Ljava/lang/String;)Ljava/lang/AbstractStringBuilder;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=467,0 mdo=128(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.038179: [compile level=3 [java.lang.AbstractStringBuilder.append(Ljava/lang/String;)Ljava/lang/AbstractStringBuilder;] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.038201: [call level=0 [java.util.Arrays.copyOfRange([BII)[B] @-1 queues=1,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  64       3       java.lang.AbstractStringBuilder::append (100 bytes)
+0.038205: [compile level=3 [java.util.Arrays.copyOfRange([BII)[B] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  65       3       java.util.Arrays::copyOfRange (82 bytes)
+0.038534: [call level=0 [jdk.internal.classfile.impl.RawBytecodeHelper.bci()I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.038539: [compile level=1 [jdk.internal.classfile.impl.RawBytecodeHelper.bci()I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.038564: [call level=0 [jdk.internal.classfile.impl.RawBytecodeHelper.getU1Unchecked(I)I] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.038569: [call level=0 [jdk.internal.classfile.impl.RawBytecodeHelper.opcode()I] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.038576: [call level=0 [jdk.internal.classfile.impl.RawBytecodeHelper.next()Z] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.038580: [call level=0 [jdk.internal.classfile.impl.RawBytecodeHelper.endBci()I] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  66       1       jdk.internal.classfile.impl.RawBytecodeHelper::bci (5 bytes)
+0.038616: [call level=3 [java.lang.String.isLatin1()Z] @-1 queues=0,0 rate=17.588236 k=1.00,1.00 total=1067,0 mdo=1024(0),0(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.038629: [call level=0 [jdk.internal.classfile.impl.BufWriterImpl.reserveSpace(I)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.038649: [call level=0 [jdk.internal.classfile.impl.SplitConstantPool.size()I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.038653: [compile level=1 [jdk.internal.classfile.impl.SplitConstantPool.size()I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  67       1       jdk.internal.classfile.impl.SplitConstantPool::size (5 bytes)
+  68     n 0       java.lang.invoke.MethodHandle::linkToSpecial(LLL)V (native)   (static)
+0.039089: [call level=0 [java.util.concurrent.ConcurrentHashMap.tabAt([Ljava/util/concurrent/ConcurrentHashMap$Node;I)Ljava/util/concurrent/ConcurrentHashMap$Node;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.039095: [compile level=3 [java.util.concurrent.ConcurrentHashMap.tabAt([Ljava/util/concurrent/ConcurrentHashMap$Node;I)Ljava/util/concurrent/ConcurrentHashMap$Node;] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.039103: [call level=0 [jdk.internal.misc.Unsafe.getReferenceAcquire(Ljava/lang/Object;J)Ljava/lang/Object;] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.039107: [compile level=3 [jdk.internal.misc.Unsafe.getReferenceAcquire(Ljava/lang/Object;J)Ljava/lang/Object;] @-1 queues=1,0 rate=n/a k=1.20,1.00]
+  69       3       java.util.concurrent.ConcurrentHashMap::tabAt (21 bytes)
+0.039126: [call level=0 [java.util.concurrent.ConcurrentHashMap.spread(I)I] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.039130: [compile level=3 [java.util.concurrent.ConcurrentHashMap.spread(I)I] @-1 queues=1,0 rate=n/a k=1.20,1.00]
+0.039143: [call level=0 [java.lang.ref.ReferenceQueue.poll()Ljava/lang/ref/Reference;] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  72     n 0       java.lang.invoke.MethodHandle::linkToSpecial(LJIL)L (native)   (static)
+0.039175: [call level=0 [java.lang.invoke.MethodTypeForm.canonicalize(Ljava/lang/Class;I)Ljava/lang/Class;] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  70       3       jdk.internal.misc.Unsafe::getReferenceAcquire (7 bytes)
+  71       3       java.util.concurrent.ConcurrentHashMap::spread (10 bytes)
+0.039298: [call level=0 [jdk.internal.classfile.impl.AbstractPoolEntry.width()I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.039304: [compile level=1 [jdk.internal.classfile.impl.AbstractPoolEntry.width()I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  73       1       jdk.internal.classfile.impl.AbstractPoolEntry::width (2 bytes)
+0.039357: [loop level=0 [jdk.internal.util.ArraysSupport.unsignedHashCode(I[BII)I] @8 queues=0,0 rate=n/a k=1.00,1.00 total=84,2048 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.039489: [call level=0 [jdk.internal.classfile.impl.EntryMap.firstToken(I)I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.039534: [call level=0 [jdk.internal.classfile.impl.AbstractPoolEntry.hashString(I)I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.039539: [call level=0 [java.lang.String.equals(Ljava/lang/Object;)Z] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.039580: [call level=0 [jdk.internal.classfile.impl.SplitConstantPool.entryByIndex(I)Ljava/lang/classfile/constantpool/PoolEntry;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.039594: [call level=0 [jdk.internal.classfile.impl.BufWriterImpl.reserveSpace(I)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.039598: [compile level=3 [jdk.internal.classfile.impl.BufWriterImpl.reserveSpace(I)V] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  74       3       jdk.internal.classfile.impl.BufWriterImpl::reserveSpace (22 bytes)
+0.039609: [loop level=0 [java.lang.StringCoding.countNonZeroAsciiLatin1([BII)I] @7 queues=0,0 rate=n/a k=1.00,1.00 total=52,1024 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  75     n 0       java.lang.invoke.MethodHandle::invokeBasic(L)L (native)   
+0.039743: [call level=0 [jdk.internal.util.ReferencedKeyMap.removeStaleReferences()V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.039825: [call level=0 [jdk.internal.util.StrongReferenceKey.get()Ljava/lang/Object;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.039829: [compile level=1 [jdk.internal.util.StrongReferenceKey.get()Ljava/lang/Object;] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.039838: [call level=0 [java.lang.invoke.MethodType.hashCode()I] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=128,405 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  76       1       jdk.internal.util.StrongReferenceKey::get (5 bytes)
+0.039843: [call level=0 [jdk.internal.util.ReferencedKeyMap.lookupKey(Ljava/lang/Object;)Ljdk/internal/util/ReferenceKey;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.039847: [call level=0 [jdk.internal.util.StrongReferenceKey.<init>(Ljava/lang/Object;)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.039851: [call level=0 [jdk.internal.util.StrongReferenceKey.hashCode()I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.039855: [call level=0 [jdk.internal.misc.Unsafe.compareAndSetLong(Ljava/lang/Object;JJJ)Z] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.039859: [compile level=1 [jdk.internal.misc.Unsafe.compareAndSetLong(Ljava/lang/Object;JJJ)Z] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  77     n 0       jdk.internal.misc.Unsafe::compareAndSetLong (native)   
+  78     n 0       java.lang.invoke.MethodHandle::linkToStatic(LLL)L (native)   (static)
+0.040101: [call level=0 [java.util.Objects.requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  79     n 0       java.lang.invoke.MethodHandle::linkToStatic(LLLL)L (native)   (static)
+0.040153: [call level=0 [java.util.concurrent.ConcurrentHashMap$Node.<init>(ILjava/lang/Object;Ljava/lang/Object;)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.040216: [call level=0 [java.lang.invoke.MethodType.returnType()Ljava/lang/Class;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.040220: [compile level=1 [java.lang.invoke.MethodType.returnType()Ljava/lang/Class;] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  80       1       java.lang.invoke.MethodType::returnType (5 bytes)
+0.040230: [call level=0 [java.util.concurrent.ConcurrentHashMap.addCount(JI)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.040244: [call level=0 [java.lang.Object.clone()Ljava/lang/Object;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.040247: [compile level=1 [java.lang.Object.clone()Ljava/lang/Object;] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  81     n 0       java.lang.Object::clone (native)   
+  82     n 0       java.lang.invoke.MethodHandle::invokeBasic(LJI)L (native)   
+0.040322: [call level=0 [java.util.concurrent.ConcurrentHashMap.putVal(Ljava/lang/Object;Ljava/lang/Object;Z)Ljava/lang/Object;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,13 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  83     n 0       java.lang.invoke.MethodHandle::linkToSpecial(LLJIL)L (native)   (static)
+0.040340: [call level=0 [java.lang.Class.isArray()Z] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.040398: [call level=0 [java.lang.invoke.MethodType.parameterType(I)Ljava/lang/Class;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.040434: [call level=0 [jdk.internal.classfile.impl.SplitConstantPool.map()Ljdk/internal/classfile/impl/EntryMap;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.040438: [compile level=3 [jdk.internal.classfile.impl.SplitConstantPool.map()Ljdk/internal/classfile/impl/EntryMap;] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  84       3       jdk.internal.classfile.impl.SplitConstantPool::map (161 bytes)
+0.040466: [call level=0 [jdk.internal.classfile.impl.AbstractPoolEntry.<init>(Ljava/lang/classfile/constantpool/ConstantPool;II)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.040472: [call level=0 [java.lang.invoke.MemberName.isInvocable()Z] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.040476: [call level=0 [java.lang.invoke.MemberName.anyFlagSet(I)Z] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.040509: [call level=0 [jdk.internal.classfile.impl.SplitConstantPool.internalAdd(Ljava/lang/classfile/constantpool/PoolEntry;)Ljava/lang/classfile/constantpool/PoolEntry;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.040514: [call level=0 [jdk.internal.classfile.impl.SplitConstantPool.internalAdd(Ljava/lang/classfile/constantpool/PoolEntry;I)Ljava/lang/classfile/constantpool/PoolEntry;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.040589: [call level=0 [jdk.internal.classfile.impl.AbstractPoolEntry.maybeClone(Ljava/lang/classfile/constantpool/ConstantPoolBuilder;Ljava/lang/classfile/constantpool/PoolEntry;)Ljava/lang/classfile/constantpool/PoolEntry;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.040594: [call level=0 [jdk.internal.classfile.impl.AbstractPoolEntry.constantPool()Ljava/lang/classfile/constantpool/ConstantPool;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.040597: [compile level=1 [jdk.internal.classfile.impl.AbstractPoolEntry.constantPool()Ljava/lang/classfile/constantpool/ConstantPool;] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.040601: [call level=0 [jdk.internal.classfile.impl.SplitConstantPool.canWriteDirect(Ljava/lang/classfile/constantpool/ConstantPool;)Z] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.040629: [call level=3 [java.lang.String.length()I] @-1 queues=1,0 rate=15.058824 k=1.20,1.00 total=2317,0 mdo=2048(0),0(0) max levels=3,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  85       1       jdk.internal.classfile.impl.AbstractPoolEntry::constantPool (5 bytes)
+0.040905: [call level=0 [jdk.internal.constant.MethodTypeDescImpl.parameterType(I)Ljava/lang/constant/ClassDesc;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.040948: [call level=0 [jdk.internal.classfile.impl.SplitConstantPool.tryFindUtf8(ILjava/lang/String;)Ljdk/internal/classfile/impl/AbstractPoolEntry$Utf8EntryImpl;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.040970: [loop level=0 [java.lang.StringCoding.countNonZeroAsciiLatin1([BII)I] @7 queues=0,0 rate=n/a k=1.00,1.00 total=92,2048 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041269: [call level=0 [java.lang.invoke.MethodType.checkSlotCount(I)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041301: [call level=0 [jdk.internal.util.ReferencedKeyMap.get(Ljava/lang/Object;)Ljava/lang/Object;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041306: [call level=0 [jdk.internal.util.ReferencedKeyMap.getNoCheckStale(Ljava/lang/Object;)Ljava/lang/Object;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041319: [call level=0 [java.lang.StringLatin1.equals([B[B)Z] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,495 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  86     n 0       java.lang.invoke.MethodHandle::linkToStatic(LLLLL)L (native)   (static)
+0.041378: [call level=0 [java.lang.ref.ReferenceQueue.poll()Ljava/lang/ref/Reference;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041385: [compile level=3 [java.lang.ref.ReferenceQueue.poll()Ljava/lang/ref/Reference;] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  87   !   3       java.lang.ref.ReferenceQueue::poll (44 bytes)
+0.041398: [call level=0 [java.lang.Class.getClassLoader()Ljava/lang/ClassLoader;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041402: [compile level=1 [java.lang.Class.getClassLoader()Ljava/lang/ClassLoader;] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.041424: [call level=0 [java.lang.invoke.LambdaForm$Name.<init>(ILjava/lang/invoke/LambdaForm$BasicType;Ljava/lang/invoke/LambdaForm$NamedFunction;[Ljava/lang/Object;Ljava/lang/Object;)V] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  89     n 0       java.lang.invoke.MethodHandle::invokeBasic(LLLL)L (native)   
+0.041506: [call level=0 [java.lang.StringBuilder.append(C)Ljava/lang/StringBuilder;] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041510: [compile level=3 [java.lang.StringBuilder.append(C)Ljava/lang/StringBuilder;] @-1 queues=1,0 rate=n/a k=1.20,1.00]
+0.041514: [call level=0 [java.lang.AbstractStringBuilder.append(C)Ljava/lang/AbstractStringBuilder;] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041518: [call level=0 [java.lang.StringLatin1.coderFromChar(C)B] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  90       3       java.lang.StringBuilder::append (8 bytes)
+0.041553: [loop level=0 [jdk.internal.util.ArraysSupport.unsignedHashCode(I[BII)I] @8 queues=1,0 rate=n/a k=1.20,1.00 total=118,3072 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  88       1       java.lang.Class::getClassLoader (5 bytes)
+0.041597: [call level=0 [jdk.internal.classfile.impl.AbstractPoolEntry.hashString(I)I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041601: [compile level=3 [jdk.internal.classfile.impl.AbstractPoolEntry.hashString(I)I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  91       3       jdk.internal.classfile.impl.AbstractPoolEntry::hashString (5 bytes)
+0.041654: [call level=0 [jdk.internal.classfile.impl.SplitConstantPool.entryByIndex(I)Ljava/lang/classfile/constantpool/PoolEntry;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041662: [compile level=3 [jdk.internal.classfile.impl.SplitConstantPool.entryByIndex(I)Ljava/lang/classfile/constantpool/PoolEntry;] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  92       3       jdk.internal.classfile.impl.SplitConstantPool::entryByIndex (59 bytes)
+0.041672: [call level=0 [jdk.internal.classfile.impl.AbstractPoolEntry$Utf8EntryImpl.<init>(Ljava/lang/classfile/constantpool/ConstantPool;ILjava/lang/String;I)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041728: [call level=0 [jdk.internal.classfile.impl.EntryMap.firstToken(I)I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041734: [compile level=3 [jdk.internal.classfile.impl.EntryMap.firstToken(I)I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.041754: [call level=0 [jdk.internal.classfile.impl.AbstractPoolEntry$Utf8EntryImpl.hashCode()I] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041760: [call level=0 [jdk.internal.classfile.impl.AbstractPoolEntry$Utf8EntryImpl.contentHash()I] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041775: [call level=0 [jdk.internal.classfile.impl.RawBytecodeHelper.getU1Unchecked(I)I] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041779: [compile level=3 [jdk.internal.classfile.impl.RawBytecodeHelper.getU1Unchecked(I)I] @-1 queues=1,0 rate=n/a k=1.20,1.00]
+0.041784: [call level=0 [jdk.internal.classfile.impl.RawBytecodeHelper.opcode()I] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041788: [call level=0 [jdk.internal.classfile.impl.RawBytecodeHelper.endBci()I] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041792: [call level=0 [jdk.internal.classfile.impl.RawBytecodeHelper.next()Z] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041835: [call level=0 [jdk.internal.classfile.impl.StackMapGenerator.processBlock(Ljdk/internal/classfile/impl/RawBytecodeHelper;)Z] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041839: [call level=0 [jdk.internal.classfile.impl.RawBytecodeHelper.isStoreIntoLocal(I)Z] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041880: [call level=0 [jdk.internal.classfile.impl.AbstractPoolEntry$Utf8EntryImpl.writeTo(Ljdk/internal/classfile/impl/BufWriterImpl;)V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041884: [call level=0 [jdk.internal.classfile.impl.BufWriterImpl.writeUtfEntry(Ljava/lang/String;)V] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041888: [call level=0 [java.lang.System$1.countNonZeroAscii(Ljava/lang/String;)I] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041892: [call level=0 [java.lang.StringCoding.countNonZeroAscii(Ljava/lang/String;)I] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041895: [call level=0 [java.lang.String.value()[B] @-1 queues=2,0 rate=n/a k=1.40,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041899: [compile level=1 [java.lang.String.value()[B] @-1 queues=2,0 rate=n/a k=1.40,1.00]
+0.041903: [call level=0 [java.lang.StringCoding.countNonZeroAsciiLatin1([BII)I] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,2803 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041908: [call level=0 [jdk.internal.util.ModifiedUtf.utfLen(Ljava/lang/String;I)I] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041912: [call level=0 [java.lang.String.getBytes(II[BI)V] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.041915: [call level=0 [java.lang.StringLatin1.getBytes([BII[BI)V] @-1 queues=3,0 rate=n/a k=1.60,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+  94       3       jdk.internal.classfile.impl.RawBytecodeHelper::getU1Unchecked (13 bytes)
+  93       3       jdk.internal.classfile.impl.EntryMap::firstToken (50 bytes)
+  96     n 0       java.lang.invoke.MethodHandle::invokeBasic(JI)L (native)   
+0.042047: [call level=0 [jdk.internal.util.ReferencedKeyMap.removeStaleReferences()V] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.042052: [compile level=3 [jdk.internal.util.ReferencedKeyMap.removeStaleReferences()V] @-1 queues=1,0 rate=n/a k=1.20,1.00]
+  97       3       jdk.internal.util.ReferencedKeyMap::removeStaleReferences (30 bytes)
+0.042080: [call level=0 [jdk.internal.misc.Unsafe.compareAndSetReference(Ljava/lang/Object;JLjava/lang/Object;Ljava/lang/Object;)Z] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.042089: [compile level=1 [jdk.internal.misc.Unsafe.compareAndSetReference(Ljava/lang/Object;JLjava/lang/Object;Ljava/lang/Object;)Z] @-1 queues=1,0 rate=n/a k=1.20,1.00]
+  98     n 0       jdk.internal.misc.Unsafe::compareAndSetReference (native)   
+  95       1       java.lang.String::value (5 bytes)
+0.042137: [call level=0 [jdk.internal.classfile.impl.SplitConstantPool.utf8Entry(Ljava/lang/String;)Ljdk/internal/classfile/impl/AbstractPoolEntry$Utf8EntryImpl;] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.042146: [call level=0 [jdk.internal.util.ArraysSupport.vectorizedHashCode(Ljava/lang/Object;IIII)I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.042150: [call level=0 [jdk.internal.util.ArraysSupport.unsignedHashCode(I[BII)I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,3370 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.042153: [compile level=3 [jdk.internal.util.ArraysSupport.unsignedHashCode(I[BII)I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+  99       3       jdk.internal.util.ArraysSupport::unsignedHashCode (36 bytes)
+0.042193: [call level=0 [java.lang.AbstractStringBuilder.isLatin1()Z] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.042197: [compile level=3 [java.lang.AbstractStringBuilder.isLatin1()Z] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.042205: [call level=0 [jdk.internal.classfile.impl.AbstractPoolEntry.hash2(III)I] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+ 100       3       java.lang.AbstractStringBuilder::isLatin1 (8 bytes)
+0.042237: [call level=0 [jdk.internal.classfile.impl.BufWriterImpl.cpIndex(Ljava/lang/classfile/constantpool/PoolEntry;)I] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.042245: [call level=0 [jdk.internal.classfile.impl.AbstractPoolEntry.<init>(Ljava/lang/classfile/constantpool/ConstantPool;II)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=256,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.042250: [compile level=3 [jdk.internal.classfile.impl.AbstractPoolEntry.<init>(Ljava/lang/classfile/constantpool/ConstantPool;II)V] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+ 101       3       jdk.internal.classfile.impl.AbstractPoolEntry::<init> (20 bytes)
+0.042273: [call level=0 [jdk.internal.classfile.impl.EntryMap.put(II)V] @-1 queues=0,0 rate=n/a k=1.00,1.00 total=253,0 mdo=128(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.042278: [compile level=3 [jdk.internal.classfile.impl.EntryMap.put(II)V] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+0.042295: [call level=0 [java.lang.Record.<init>()V] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.042303: [call level=0 [jdk.internal.classfile.impl.Util.isDoubleSlot(Ljava/lang/constant/ClassDesc;)Z] @-1 queues=1,0 rate=n/a k=1.20,1.00 total=128,0 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+ 102       3       jdk.internal.classfile.impl.EntryMap::put (186 bytes)
+0.042342: [loop level=0 [java.lang.StringCoding.countNonZeroAsciiLatin1([BII)I] @7 queues=0,0 rate=n/a k=1.00,1.00 total=139,3072 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.042346: [compile level=3 [java.lang.StringCoding.countNonZeroAsciiLatin1([BII)I] @-1 queues=0,0 rate=n/a k=1.00,1.00]
+[fast<=1000] 5316
+0.042457: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.firstFast([JJ)I] @5 queues=1,0 rate=n/a k=1.20,1.00 total=2,6144 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+ 103       3       java.lang.StringCoding::countNonZeroAsciiLatin1 (33 bytes)
+0.042475: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.firstFast([JJ)I] @5 queues=0,0 rate=n/a k=1.00,1.00 total=2,7168 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.042492: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.firstFast([JJ)I] @5 queues=0,0 rate=n/a k=1.00,1.00 total=2,8192 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.042509: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.firstFast([JJ)I] @5 queues=0,0 rate=n/a k=1.00,1.00 total=2,9216 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+0.042528: [loop level=0 [com.eottabom.letmecode.example.jit.target.Modes.firstFast([JJ)I] @5 queues=0,0 rate=n/a k=1.00,1.00 total=2,10240 mdo=0(0),0(0) max levels=0,0 compilable=c1,c1-osr,c2,c2-osr status=idle mtd: null]
+[fast<=400] 5317

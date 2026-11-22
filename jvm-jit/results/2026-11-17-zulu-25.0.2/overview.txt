@@ -1,0 +1,21 @@
+JDK: OpenJDK Runtime Environment Zulu25.32+17-CA (build 25.0.2+10-LTS), aarch64, CPU 10개
+
+== 메서드별 컴파일 (시점은 500 번마다 찍은 표시 줄 기준)
+Overview::loadConfig: 컴파일되지 않음 (인터프리터로만 실행)
+Overview::printStats: 컴파일되지 않음 (인터프리터로만 실행)
+Overview::area: Tier 3, area 호출 500 번 전
+Overview::area: Tier 4, area 호출 6,000~6,500 번 사이
+Overview::area: Tier 3, area 호출 6,000~6,500 번 사이 (made not entrant: not used)
+Overview::area: Tier 4, area 호출 30,000~30,500 번 사이 (made not entrant: uncommon trap)
+Overview::area: Tier 4, area 호출 30,000~30,500 번 사이
+
+== Overview::area 의 컴파일 로그와 Square 시작 표시 (순서대로)
+21       3       com.eottabom.letmecode.example.jit.target.Overview::area (7 bytes)
+25       4       com.eottabom.letmecode.example.jit.target.Overview::area (7 bytes)
+21       3       com.eottabom.letmecode.example.jit.target.Overview::area (7 bytes)   made not entrant: not used
+[mark] Square 시작
+25       4       com.eottabom.letmecode.example.jit.target.Overview::area (7 bytes)   made not entrant: uncommon trap
+28       4       com.eottabom.letmecode.example.jit.target.Overview::area (7 bytes)
+
+== deoptimization 로그 (같은 줄은 한 번만)
+level=4 trap_bci=1 reason=class_check action=maybe_recompile

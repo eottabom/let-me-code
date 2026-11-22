@@ -1,0 +1,261 @@
+   1       3       java.lang.Object::<init> (1 bytes)
+   2       3       java.lang.Byte::toUnsignedInt (6 bytes)
+   3       3       java.lang.String::hashCode (60 bytes)
+   4     n 0       jdk.internal.misc.Unsafe::getReferenceVolatile (native)   
+   5     n 0       jdk.internal.vm.Continuation::enterSpecial (native)   (static)
+   6     n 0       jdk.internal.vm.Continuation::doYield (native)   (static)
+   7       3       java.lang.String::coder (15 bytes)
+   8       3       java.lang.String::length (11 bytes)
+   9       3       jdk.internal.util.Preconditions::checkIndex (18 bytes)
+  10       3       java.lang.String::charAt (25 bytes)
+  12     n 0       java.lang.System::arraycopy (native)   (static)
+  11       3       java.lang.StringLatin1::charAt (15 bytes)
+  13     n 0       jdk.internal.misc.Unsafe::putByte (native)   
+  15       3       java.lang.AbstractStringBuilder::isLatin1 (16 bytes)
+  16       3       jdk.internal.util.DecimalDigits::uncheckedPutCharLatin1 (40 bytes)
+  14       1       java.lang.AbstractStringBuilder::length (5 bytes)
+  17       3       java.lang.String::getBytes (44 bytes)
+  20       3       java.lang.AbstractStringBuilder::needsNewBuffer (33 bytes)
+  18       3       java.lang.StringBuilder::append (8 bytes)
+  22       3       java.lang.StringBuilder::length (5 bytes)
+  23       3       jdk.internal.util.DecimalDigits::uncheckedPutPairLatin1 (31 bytes)
+  19       3       java.lang.AbstractStringBuilder::append (100 bytes)
+[mark] calls=100
+  24       3       java.lang.String::isLatin1 (19 bytes)
+  21       1       java.lang.AbstractStringBuilder::getValue (5 bytes)
+  26       3       java.lang.String::equals (56 bytes)
+[mark] calls=200
+  25       1       com.eottabom.letmecode.example.jit.target.TierTransition::squareSides (2 bytes)
+[mark] calls=300
+  27       3       java.lang.StringLatin1::equals (36 bytes)
+[mark] calls=400
+[mark] calls=500
+[mark] calls=600
+[mark] calls=700
+[mark] calls=800
+[mark] calls=900
+[mark] calls=1000
+[mark] calls=1100
+[mark] calls=1200
+[mark] calls=1300
+[mark] calls=1400
+[mark] calls=1500
+[mark] calls=1600
+[mark] calls=1700
+  28       4       java.lang.StringLatin1::equals (36 bytes)
+  27       3       java.lang.StringLatin1::equals (36 bytes)   made not entrant: not used
+[mark] calls=1800
+[mark] calls=1900
+[mark] calls=2000
+[mark] calls=2100
+[mark] calls=2200
+[mark] calls=2300
+[mark] calls=2400
+[mark] calls=2500
+[mark] calls=2600
+[mark] calls=2700
+[mark] calls=2800
+[mark] calls=2900
+[mark] calls=3000
+[mark] calls=3100
+[mark] calls=3200
+  29       1       java.nio.Buffer::position (5 bytes)
+[mark] calls=3300
+[mark] calls=3400
+[mark] calls=3500
+[mark] calls=3600
+[mark] calls=3700
+[mark] calls=3800
+[mark] calls=3900
+[mark] calls=4000
+[mark] calls=4100
+[mark] calls=4200
+[mark] calls=4300
+  31       3       java.lang.Math::min (11 bytes)
+  30       1       java.nio.Buffer::limit (5 bytes)
+[mark] calls=4400
+[mark] calls=4500
+[mark] calls=4600
+[mark] calls=4700
+[mark] calls=4800
+[mark] calls=4900
+[mark] calls=5000
+  32       4       java.lang.String::hashCode (60 bytes)
+[mark] calls=5100
+   3       3       java.lang.String::hashCode (60 bytes)   made not entrant: not used
+[mark] calls=5200
+[mark] calls=5300
+  33       4       java.lang.String::equals (56 bytes)
+[mark] calls=5400
+  26       3       java.lang.String::equals (56 bytes)   made not entrant: not used
+[mark] calls=5500
+[mark] calls=5600
+[mark] calls=5700
+[mark] calls=5800
+[mark] calls=5900
+[mark] calls=6000
+[mark] calls=6100
+[mark] calls=6200
+[mark] calls=6300
+[mark] calls=6400
+  34       3       java.nio.ByteBuffer::arrayOffset (35 bytes)
+[mark] calls=6500
+[mark] calls=6600
+[mark] calls=6700
+[mark] calls=6800
+[mark] calls=6900
+[mark] calls=7000
+[mark] calls=7100
+[mark] calls=7200
+[mark] calls=7300
+[mark] calls=7400
+[mark] calls=7500
+[mark] calls=7600
+[mark] calls=7700
+[mark] calls=7800
+[mark] calls=7900
+[mark] calls=8000
+[mark] calls=8100
+[mark] calls=8200
+[mark] calls=8300
+[mark] calls=8400
+[mark] calls=8500
+  35       3       java.nio.Buffer::position (52 bytes)
+[mark] calls=8600
+  36       3       java.io.BufferedWriter::ensureOpen (18 bytes)
+  37       3       java.nio.CharBuffer::arrayOffset (35 bytes)
+[mark] calls=8700
+[mark] calls=8800
+[mark] calls=8900
+[mark] calls=9000
+[mark] calls=9100
+[mark] calls=9200
+[mark] calls=9300
+[mark] calls=9400
+[mark] calls=9500
+[mark] calls=9600
+[mark] calls=9700
+[mark] calls=9800
+[mark] calls=9900
+[mark] calls=10000
+[mark] calls=10100
+[mark] calls=10200
+[mark] calls=10300
+[mark] calls=10400
+[mark] calls=10500
+[mark] calls=10600
+[mark] calls=10700
+[mark] calls=10800
+[mark] calls=10900
+[mark] calls=11000
+[mark] calls=11100
+  38       3       java.lang.String::checkBoundsBeginEnd (11 bytes)
+  39       3       jdk.internal.util.Preconditions::checkFromToIndex (24 bytes)
+[mark] calls=11200
+[mark] calls=11300
+  40     n 0       java.lang.Object::getClass (native)   
+[mark] calls=11400
+  41       3       java.lang.StringLatin1::inflate (34 bytes)
+[mark] calls=11500
+[mark] calls=11600
+[mark] calls=11700
+[mark] calls=11800
+[mark] calls=11900
+[mark] calls=12000
+[mark] calls=12100
+[mark] calls=12200
+[mark] calls=12300
+[mark] calls=12400
+[mark] calls=12500
+[mark] calls=12600
+  42     n 0       java.lang.Float::floatToRawIntBits (native)   (static)
+[mark] calls=12700
+  44   !   3       java.io.BufferedWriter::write (122 bytes)
+  47     n 0       java.io.FileOutputStream::writeBytes (native)   
+[mark] calls=12800
+  49     n 0       java.lang.Thread::sleepNanos0 (native)   (static)
+  43       3       java.io.Writer::write (11 bytes)
+  45       1       java.nio.Buffer::capacity (5 bytes)
+  46       1       java.nio.charset.CharsetEncoder::maxBytesPerChar (5 bytes)
+  48       1       jdk.internal.event.ThreadSleepEvent::isEnabled (2 bytes)
+[mark] calls=12900
+[mark] calls=13000
+[mark] calls=13100
+[mark] calls=13200
+[mark] calls=13300
+[mark] calls=13400
+[mark] calls=13500
+[mark] calls=13600
+[mark] calls=13700
+[mark] calls=13800
+[mark] calls=13900
+[mark] calls=14000
+[mark] calls=14100
+[mark] calls=14200
+[mark] calls=14300
+[mark] calls=14400
+[mark] calls=14500
+[mark] calls=14600
+[mark] calls=14700
+[mark] calls=14800
+[mark] calls=14900
+[mark] calls=15000
+[mark] calls=15100
+[mark] calls=15200
+[mark] calls=15300
+[mark] calls=15400
+[mark] calls=15500
+[mark] calls=15600
+[mark] calls=15700
+[mark] calls=15800
+[mark] calls=15900
+[mark] calls=16000
+[mark] calls=16100
+[mark] calls=16200
+[mark] calls=16300
+[mark] calls=16400
+[mark] calls=16500
+[mark] calls=16600
+[mark] calls=16700
+[mark] calls=16800
+  50       3       java.lang.StringCoding::implEncodeAsciiArray (47 bytes)
+[mark] calls=16900
+[mark] calls=17000
+[mark] calls=17100
+[mark] calls=17200
+[mark] calls=17300
+[mark] calls=17400
+[mark] calls=17500
+[mark] calls=17600
+[mark] calls=17700
+[mark] calls=17800
+  51       4       java.lang.Object::<init> (1 bytes)
+   1       3       java.lang.Object::<init> (1 bytes)   made not entrant: not used
+[mark] calls=17900
+[mark] calls=18000
+[mark] calls=18100
+[mark] calls=18200
+[mark] calls=18300
+[mark] calls=18400
+[mark] calls=18500
+[mark] calls=18600
+[mark] calls=18700
+[mark] calls=18800
+[mark] calls=18900
+[mark] calls=19000
+[mark] calls=19100
+[mark] calls=19200
+  52       3       java.io.BufferedWriter::growIfNeeded (63 bytes)
+  53       3       java.lang.String::getChars (55 bytes)
+  54       3       java.lang.String::checkBoundsOffCount (10 bytes)
+  55       3       jdk.internal.util.Preconditions::checkFromIndexSize (25 bytes)
+  56       3       java.lang.StringLatin1::getChars (12 bytes)
+  57       3       java.nio.charset.CoderResult::isUnderflow (13 bytes)
+[mark] calls=19300
+[mark] calls=19400
+[mark] calls=19500
+[mark] calls=19600
+[mark] calls=19700
+[mark] calls=19800
+[mark] calls=19900
+[mark] calls=20000

@@ -1,0 +1,119 @@
+   1       3       java.lang.Object::<init> (1 bytes)
+   2       3       java.lang.Byte::toUnsignedInt (6 bytes)
+   3       3       java.lang.String::hashCode (60 bytes)
+   4     n 0       jdk.internal.misc.Unsafe::getReferenceVolatile (native)   
+   5     n 0       jdk.internal.vm.Continuation::enterSpecial (native)   (static)
+   6     n 0       jdk.internal.vm.Continuation::doYield (native)   (static)
+   7       3       java.lang.String::coder (15 bytes)
+   8       3       java.lang.String::isLatin1 (19 bytes)
+   9       3       java.lang.String::length (11 bytes)
+  10       3       jdk.internal.util.Preconditions::checkIndex (18 bytes)
+  11       3       java.lang.String::charAt (25 bytes)
+  12       3       java.lang.StringLatin1::charAt (15 bytes)
+  13       4       java.lang.Byte::toUnsignedInt (6 bytes)
+  14     n 0       java.lang.System::arraycopy (native)   (static)
+   2       3       java.lang.Byte::toUnsignedInt (6 bytes)   made not entrant: not used
+  15     n 0       jdk.internal.misc.Unsafe::putByte (native)   
+  16       1       java.lang.AbstractStringBuilder::length (5 bytes)
+  17       3       jdk.internal.util.DecimalDigits::uncheckedPutCharLatin1 (40 bytes)
+  18       3       java.lang.AbstractStringBuilder::isLatin1 (16 bytes)
+  19       3       java.lang.AbstractStringBuilder::needsNewBuffer (33 bytes)
+  20       3       java.lang.String::getBytes (44 bytes)
+  21       3       com.eottabom.letmecode.example.jit.target.Overview::area (7 bytes)
+  22       3       com.eottabom.letmecode.example.jit.target.Overview$Circle::area (14 bytes)
+[mark] calls=500
+[mark] calls=1000
+[mark] calls=1500
+  23       4       com.eottabom.letmecode.example.jit.target.Overview$Circle::area (14 bytes)
+[mark] calls=2000
+  22       3       com.eottabom.letmecode.example.jit.target.Overview$Circle::area (14 bytes)   made not entrant: not used
+[mark] calls=2500
+  24       3       java.lang.Math::min (11 bytes)
+[mark] calls=3000
+[mark] calls=3500
+[mark] calls=4000
+[mark] calls=4500
+[mark] calls=5000
+[mark] calls=5500
+[mark] calls=6000
+  25       4       com.eottabom.letmecode.example.jit.target.Overview::area (7 bytes)
+  21       3       com.eottabom.letmecode.example.jit.target.Overview::area (7 bytes)   made not entrant: not used
+[mark] calls=6500
+[mark] calls=7000
+[mark] calls=7500
+[mark] calls=8000
+[mark] calls=8500
+[mark] calls=9000
+[mark] calls=9500
+[mark] calls=10000
+[mark] calls=10500
+[mark] calls=11000
+[mark] calls=11500
+[mark] calls=12000
+[mark] calls=12500
+[mark] calls=13000
+[mark] calls=13500
+[mark] calls=14000
+[mark] calls=14500
+[mark] calls=15000
+[mark] calls=15500
+[mark] calls=16000
+  26       1       java.nio.Buffer::position (5 bytes)
+[mark] calls=16500
+[mark] calls=17000
+[mark] calls=17500
+[mark] calls=18000
+[mark] calls=18500
+[mark] calls=19000
+[mark] calls=19500
+[mark] calls=20000
+[mark] calls=20500
+[mark] calls=21000
+[mark] calls=21500
+  27       1       java.nio.Buffer::limit (5 bytes)
+[mark] calls=22000
+[mark] calls=22500
+[mark] calls=23000
+[mark] calls=23500
+[mark] calls=24000
+[mark] calls=24500
+[mark] calls=25000
+[mark] calls=25500
+[mark] calls=26000
+[mark] calls=26500
+[mark] calls=27000
+[mark] calls=27500
+[mark] calls=28000
+[mark] calls=28500
+[mark] calls=29000
+[mark] calls=29500
+[mark] calls=30000
+[mark] Square 시작
+cid=  25     level=4 com.eottabom.letmecode.example.jit.target.Overview.area(Lcom/eottabom/letmecode/example/jit/target/Overview$Shape;)D trap_bci=1 class_check maybe_recompile pc=0x00000001260c946c relative_pc=0x000000000000006c
+cid=  25     level=4 com.eottabom.letmecode.example.jit.target.Overview.area(Lcom/eottabom/letmecode/example/jit/target/Overview$Shape;)D trap_bci=1 class_check maybe_recompile pc=0x00000001260c946c relative_pc=0x000000000000006c
+cid=  25     level=4 com.eottabom.letmecode.example.jit.target.Overview.area(Lcom/eottabom/letmecode/example/jit/target/Overview$Shape;)D trap_bci=1 class_check maybe_recompile pc=0x00000001260c946c relative_pc=0x000000000000006c
+cid=  25     level=4 com.eottabom.letmecode.example.jit.target.Overview.area(Lcom/eottabom/letmecode/example/jit/target/Overview$Shape;)D trap_bci=1 class_check maybe_recompile pc=0x00000001260c946c relative_pc=0x000000000000006c
+  25       4       com.eottabom.letmecode.example.jit.target.Overview::area (7 bytes)   made not entrant: uncommon trap
+  28       4       com.eottabom.letmecode.example.jit.target.Overview::area (7 bytes)
+  29       3       com.eottabom.letmecode.example.jit.target.Overview$Square::area (10 bytes)
+[mark] calls=30500
+[mark] calls=31000
+[mark] calls=31500
+  30       3       java.nio.ByteBuffer::arrayOffset (35 bytes)
+[mark] calls=32000
+[mark] calls=32500
+[mark] calls=33000
+[mark] calls=33500
+[mark] calls=34000
+[mark] calls=34500
+[mark] calls=35000
+[mark] calls=35500
+[mark] calls=36000
+[mark] calls=36500
+[mark] calls=37000
+[mark] calls=37500
+[mark] calls=38000
+[mark] calls=38500
+[mark] calls=39000
+[mark] calls=39500
+[mark] calls=40000
