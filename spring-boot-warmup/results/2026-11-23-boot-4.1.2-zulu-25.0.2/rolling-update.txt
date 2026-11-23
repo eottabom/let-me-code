@@ -1,0 +1,73 @@
+JDK: Azul Systems, Inc. 25.0.2+10-LTS
+부하: 초당 600건, 부하 시작 15초 뒤 Rolling Update
+
+[13:59:06] 앱 이미지 빌드 후 클러스터에 넣기
+Kubernetes: "gitVersion": "v1.36.1",
+
+[13:59:22] warmup=0 으로 설정
+
+[13:59:30] warmup=0 Rolling Update 1/5
+
+[14:02:02] warmup=0 Rolling Update 2/5
+
+[14:04:34] warmup=0 Rolling Update 3/5
+
+[14:07:05] warmup=0 Rolling Update 4/5
+
+[14:09:37] warmup=0 Rolling Update 5/5
+
+[14:12:09] warmup=1 으로 설정
+
+[14:12:33] warmup=1 Rolling Update 1/5
+
+[14:15:04] warmup=1 Rolling Update 2/5
+
+[14:17:36] warmup=1 Rolling Update 3/5
+
+[14:20:08] warmup=1 Rolling Update 4/5
+
+[14:22:40] warmup=1 Rolling Update 5/5
+
+[14:25:11] warmup=1000 으로 설정
+
+[14:25:51] warmup=1000 Rolling Update 1/5
+
+[14:28:22] warmup=1000 Rolling Update 2/5
+
+[14:30:54] warmup=1000 Rolling Update 3/5
+
+[14:33:26] warmup=1000 Rolling Update 4/5
+
+[14:35:57] warmup=1000 Rolling Update 5/5
+
+[14:38:29] Rolling Update 5번씩 요약 (응답 시간은 ms, 오류율은 %, 시간은 초)
+지표                                     n        중앙값         최소         최대
+warmup=0 배포 전 p99                      5       8.19       4.17       9.88
+warmup=0 배포 전 최대                       5      37.95      10.26      52.12
+warmup=0 배포 전 오류율                      5       0.00       0.00       0.00
+warmup=0 배포 중 p99                      5     999.47     910.43    1109.46
+warmup=0 배포 중 최대                       5    2246.93    1763.38    2502.83
+warmup=0 배포 중 오류율                      5       0.00       0.00       0.00
+warmup=0 배포에 걸린 시간                     5      17.32      15.36      18.51
+warmup=0 전체 오류 건수                      5       0.00       0.00       0.00
+warmup=0 새 Pod Ready (JVM 시작 기준)      10       7.41       6.59       8.08
+warmup=1 배포 전 p99                      5       3.63       3.58       9.01
+warmup=1 배포 전 최대                       5      12.65      10.30      84.32
+warmup=1 배포 전 오류율                      5       0.00       0.00       0.00
+warmup=1 배포 중 p99                      5      21.42      14.00      29.94
+warmup=1 배포 중 최대                       5      72.38      43.47      88.30
+warmup=1 배포 중 오류율                      5       0.00       0.00       0.00
+warmup=1 배포에 걸린 시간                     5      19.98      19.23      21.27
+warmup=1 전체 오류 건수                      5       0.00       0.00       0.00
+warmup=1 새 Pod Ready (JVM 시작 기준)      10       8.94       8.40       9.39
+warmup=1 새 Pod Warm-up 시간             10       1.81       1.66       2.04
+warmup=1000 배포 전 p99                   5       3.78       3.22       3.94
+warmup=1000 배포 전 최대                    5      12.33       9.44      20.91
+warmup=1000 배포 전 오류율                   5       0.00       0.00       0.00
+warmup=1000 배포 중 p99                   5       5.46       4.25      15.30
+warmup=1000 배포 중 최대                    5      32.21      19.92      70.97
+warmup=1000 배포 중 오류율                   5       0.00       0.00       0.00
+warmup=1000 배포에 걸린 시간                  5      40.23      39.93      43.02
+warmup=1000 전체 오류 건수                   5       0.00       0.00       0.00
+warmup=1000 새 Pod Ready (JVM 시작 기준)   10      19.10      18.61      20.61
+warmup=1000 새 Pod Warm-up 시간          10      12.35      11.96      13.42

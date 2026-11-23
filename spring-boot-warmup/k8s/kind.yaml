@@ -1,0 +1,12 @@
+# 맥에서 k6 로 부하를 줄 수 있게 NodePort 를 localhost 로 연다. 30080 은 Rolling Update, 30081 은 Blue-Green 용이다.
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+nodes:
+  - role: control-plane
+    extraPortMappings:
+      - containerPort: 30080
+        hostPort: 30080
+        listenAddress: 127.0.0.1
+      - containerPort: 30081
+        hostPort: 30081
+        listenAddress: 127.0.0.1

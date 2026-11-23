@@ -1,0 +1,381 @@
+JDK: Azul Systems, Inc. 25.0.2+10-LTS
+
+[13:44:38] 버리는 실행 1번
+
+[13:44:51] warmup=0 /hello 실행 1/10
+
+[13:44:54] warmup=0 /hello 실행 2/10
+
+[13:44:58] warmup=0 /hello 실행 3/10
+
+[13:45:02] warmup=0 /hello 실행 4/10
+
+[13:45:06] warmup=0 /hello 실행 5/10
+
+[13:45:10] warmup=0 /hello 실행 6/10
+
+[13:45:13] warmup=0 /hello 실행 7/10
+
+[13:45:17] warmup=0 /hello 실행 8/10
+
+[13:45:21] warmup=0 /hello 실행 9/10
+
+[13:45:24] warmup=0 /hello 실행 10/10
+
+[13:45:28] warmup=0 /users/1 실행 1/10
+
+[13:45:32] warmup=0 /users/1 실행 2/10
+
+[13:45:36] warmup=0 /users/1 실행 3/10
+
+[13:45:40] warmup=0 /users/1 실행 4/10
+
+[13:45:44] warmup=0 /users/1 실행 5/10
+
+[13:45:48] warmup=0 /users/1 실행 6/10
+
+[13:45:52] warmup=0 /users/1 실행 7/10
+
+[13:45:57] warmup=0 /users/1 실행 8/10
+
+[13:46:01] warmup=0 /users/1 실행 9/10
+
+[13:46:05] warmup=0 /users/1 실행 10/10
+
+[13:46:09] warmup=0 /products/1 실행 1/10
+
+[13:46:13] warmup=0 /products/1 실행 2/10
+
+[13:46:17] warmup=0 /products/1 실행 3/10
+
+[13:46:21] warmup=0 /products/1 실행 4/10
+
+[13:46:25] warmup=0 /products/1 실행 5/10
+
+[13:46:30] warmup=0 /products/1 실행 6/10
+
+[13:46:34] warmup=0 /products/1 실행 7/10
+
+[13:46:38] warmup=0 /products/1 실행 8/10
+
+[13:46:42] warmup=0 /products/1 실행 9/10
+
+[13:46:47] warmup=0 /products/1 실행 10/10
+
+[13:46:50] warmup=0 /external 실행 1/10
+
+[13:46:54] warmup=0 /external 실행 2/10
+
+[13:46:58] warmup=0 /external 실행 3/10
+
+[13:47:02] warmup=0 /external 실행 4/10
+
+[13:47:06] warmup=0 /external 실행 5/10
+
+[13:47:10] warmup=0 /external 실행 6/10
+
+[13:47:14] warmup=0 /external 실행 7/10
+
+[13:47:17] warmup=0 /external 실행 8/10
+
+[13:47:21] warmup=0 /external 실행 9/10
+
+[13:47:25] warmup=0 /external 실행 10/10
+
+[13:47:29] warmup=1 /hello 실행 1/10
+
+[13:47:33] warmup=1 /hello 실행 2/10
+
+[13:47:38] warmup=1 /hello 실행 3/10
+
+[13:47:42] warmup=1 /hello 실행 4/10
+
+[13:47:47] warmup=1 /hello 실행 5/10
+
+[13:47:51] warmup=1 /hello 실행 6/10
+
+[13:47:55] warmup=1 /hello 실행 7/10
+
+[13:47:59] warmup=1 /hello 실행 8/10
+
+[13:48:03] warmup=1 /hello 실행 9/10
+
+[13:48:08] warmup=1 /hello 실행 10/10
+
+[13:48:12] warmup=1 /users/1 실행 1/10
+
+[13:48:17] warmup=1 /users/1 실행 2/10
+
+[13:48:21] warmup=1 /users/1 실행 3/10
+
+[13:48:25] warmup=1 /users/1 실행 4/10
+
+[13:48:30] warmup=1 /users/1 실행 5/10
+
+[13:48:35] warmup=1 /users/1 실행 6/10
+
+[13:48:39] warmup=1 /users/1 실행 7/10
+
+[13:48:44] warmup=1 /users/1 실행 8/10
+
+[13:48:48] warmup=1 /users/1 실행 9/10
+
+[13:48:54] warmup=1 /users/1 실행 10/10
+
+[13:48:59] warmup=1 /products/1 실행 1/10
+
+[13:49:04] warmup=1 /products/1 실행 2/10
+
+[13:49:08] warmup=1 /products/1 실행 3/10
+
+[13:49:13] warmup=1 /products/1 실행 4/10
+
+[13:49:17] warmup=1 /products/1 실행 5/10
+
+[13:49:22] warmup=1 /products/1 실행 6/10
+
+[13:49:26] warmup=1 /products/1 실행 7/10
+
+[13:49:31] warmup=1 /products/1 실행 8/10
+
+[13:49:36] warmup=1 /products/1 실행 9/10
+
+[13:49:40] warmup=1 /products/1 실행 10/10
+
+[13:49:45] warmup=1 /external 실행 1/10
+
+[13:49:49] warmup=1 /external 실행 2/10
+
+[13:49:53] warmup=1 /external 실행 3/10
+
+[13:49:58] warmup=1 /external 실행 4/10
+
+[13:50:02] warmup=1 /external 실행 5/10
+
+[13:50:06] warmup=1 /external 실행 6/10
+
+[13:50:11] warmup=1 /external 실행 7/10
+
+[13:50:16] warmup=1 /external 실행 8/10
+
+[13:50:20] warmup=1 /external 실행 9/10
+
+[13:50:24] warmup=1 /external 실행 10/10
+
+[13:50:29] warmup=1000 /hello 실행 1/10
+
+[13:50:39] warmup=1000 /hello 실행 2/10
+
+[13:50:48] warmup=1000 /hello 실행 3/10
+
+[13:50:58] warmup=1000 /hello 실행 4/10
+
+[13:51:08] warmup=1000 /hello 실행 5/10
+
+[13:51:17] warmup=1000 /hello 실행 6/10
+
+[13:51:26] warmup=1000 /hello 실행 7/10
+
+[13:51:35] warmup=1000 /hello 실행 8/10
+
+[13:51:44] warmup=1000 /hello 실행 9/10
+
+[13:51:53] warmup=1000 /hello 실행 10/10
+
+[13:52:02] warmup=1000 /users/1 실행 1/10
+
+[13:52:11] warmup=1000 /users/1 실행 2/10
+
+[13:52:20] warmup=1000 /users/1 실행 3/10
+
+[13:52:29] warmup=1000 /users/1 실행 4/10
+
+[13:52:38] warmup=1000 /users/1 실행 5/10
+
+[13:52:47] warmup=1000 /users/1 실행 6/10
+
+[13:52:56] warmup=1000 /users/1 실행 7/10
+
+[13:53:06] warmup=1000 /users/1 실행 8/10
+
+[13:53:15] warmup=1000 /users/1 실행 9/10
+
+[13:53:24] warmup=1000 /users/1 실행 10/10
+
+[13:53:33] warmup=1000 /products/1 실행 1/10
+
+[13:53:41] warmup=1000 /products/1 실행 2/10
+
+[13:53:51] warmup=1000 /products/1 실행 3/10
+
+[13:53:59] warmup=1000 /products/1 실행 4/10
+
+[13:54:08] warmup=1000 /products/1 실행 5/10
+
+[13:54:17] warmup=1000 /products/1 실행 6/10
+
+[13:54:25] warmup=1000 /products/1 실행 7/10
+
+[13:54:33] warmup=1000 /products/1 실행 8/10
+
+[13:54:42] warmup=1000 /products/1 실행 9/10
+
+[13:54:50] warmup=1000 /products/1 실행 10/10
+
+[13:54:58] warmup=1000 /external 실행 1/10
+
+[13:55:06] warmup=1000 /external 실행 2/10
+
+[13:55:15] warmup=1000 /external 실행 3/10
+
+[13:55:23] warmup=1000 /external 실행 4/10
+
+[13:55:31] warmup=1000 /external 실행 5/10
+
+[13:55:40] warmup=1000 /external 실행 6/10
+
+[13:55:48] warmup=1000 /external 실행 7/10
+
+[13:55:56] warmup=1000 /external 실행 8/10
+
+[13:56:05] warmup=1000 /external 실행 9/10
+
+[13:56:14] warmup=1000 /external 실행 10/10
+
+[13:56:22] direct=1 /hello 실행 1/10
+
+[13:56:26] direct=1 /hello 실행 2/10
+
+[13:56:30] direct=1 /hello 실행 3/10
+
+[13:56:34] direct=1 /hello 실행 4/10
+
+[13:56:37] direct=1 /hello 실행 5/10
+
+[13:56:41] direct=1 /hello 실행 6/10
+
+[13:56:45] direct=1 /hello 실행 7/10
+
+[13:56:49] direct=1 /hello 실행 8/10
+
+[13:56:53] direct=1 /hello 실행 9/10
+
+[13:56:57] direct=1 /hello 실행 10/10
+
+[13:57:00] direct=1 /users/1 실행 1/10
+
+[13:57:05] direct=1 /users/1 실행 2/10
+
+[13:57:09] direct=1 /users/1 실행 3/10
+
+[13:57:13] direct=1 /users/1 실행 4/10
+
+[13:57:17] direct=1 /users/1 실행 5/10
+
+[13:57:21] direct=1 /users/1 실행 6/10
+
+[13:57:25] direct=1 /users/1 실행 7/10
+
+[13:57:29] direct=1 /users/1 실행 8/10
+
+[13:57:34] direct=1 /users/1 실행 9/10
+
+[13:57:38] direct=1 /users/1 실행 10/10
+
+[13:57:42] direct=1 /products/1 실행 1/10
+
+[13:57:47] direct=1 /products/1 실행 2/10
+
+[13:57:51] direct=1 /products/1 실행 3/10
+
+[13:57:56] direct=1 /products/1 실행 4/10
+
+[13:58:00] direct=1 /products/1 실행 5/10
+
+[13:58:04] direct=1 /products/1 실행 6/10
+
+[13:58:08] direct=1 /products/1 실행 7/10
+
+[13:58:12] direct=1 /products/1 실행 8/10
+
+[13:58:16] direct=1 /products/1 실행 9/10
+
+[13:58:20] direct=1 /products/1 실행 10/10
+
+[13:58:24] direct=1 /external 실행 1/10
+
+[13:58:29] direct=1 /external 실행 2/10
+
+[13:58:33] direct=1 /external 실행 3/10
+
+[13:58:36] direct=1 /external 실행 4/10
+
+[13:58:41] direct=1 /external 실행 5/10
+
+[13:58:45] direct=1 /external 실행 6/10
+
+[13:58:49] direct=1 /external 실행 7/10
+
+[13:58:53] direct=1 /external 실행 8/10
+
+[13:58:57] direct=1 /external 실행 9/10
+
+[13:59:01] direct=1 /external 실행 10/10
+
+[13:59:05] 실행 10번씩 요약 (ms, 서버 처리 시간은 실행마다 구간 중앙값을 낸 뒤 다시 묶은 값)
+지표                                  n        중앙값         최소         최대
+warmup=0 /hello 1번째                10       6.44       4.77      11.30
+warmup=0 /hello 2~10번째             10       0.66       0.54       0.90
+warmup=0 /hello 11~200번째           10       0.43       0.40       0.55
+warmup=0 Ready (JVM 시작 기준)         40    2419.50    2313.00    2745.00
+warmup=0 /users/1 1번째              10     206.13     189.06     243.36
+warmup=0 /users/1 2~10번째           10       2.15       2.02       2.61
+warmup=0 /users/1 11~200번째         10       1.61       1.56       1.74
+warmup=0 /products/1 1번째           10     264.88     254.51     289.67
+warmup=0 /products/1 2~10번째        10       1.77       1.55       2.13
+warmup=0 /products/1 11~200번째      10       1.40       1.28       1.57
+warmup=0 /external 1번째             10      57.84      44.71      76.76
+warmup=0 /external 2~10번째          10       1.83       1.71       2.07
+warmup=0 /external 11~200번째        10       1.42       1.33       1.64
+warmup=1 /hello 1번째                10       1.17       0.75       1.52
+warmup=1 /hello 2~10번째             10       0.67       0.55       1.01
+warmup=1 /hello 11~200번째           10       0.40       0.37       0.44
+warmup=1 Ready (JVM 시작 기준)         40    3100.00    2957.00    4426.00
+warmup=1 Warm-up 시간                40     604.50     543.00    1217.00
+warmup=1 /users/1 1번째              10       3.78       2.90       6.66
+warmup=1 /users/1 2~10번째           10       2.41       1.90       2.67
+warmup=1 /users/1 11~200번째         10       1.77       1.47       2.28
+warmup=1 /products/1 1번째           10       3.48       2.49      10.03
+warmup=1 /products/1 2~10번째        10       2.18       1.70       3.96
+warmup=1 /products/1 11~200번째      10       1.41       1.34       1.94
+warmup=1 /external 1번째             10       3.06       2.52       5.33
+warmup=1 /external 2~10번째          10       1.95       1.57       2.39
+warmup=1 /external 11~200번째        10       1.44       1.26       1.56
+warmup=1000 /hello 1번째             10       0.50       0.32       1.16
+warmup=1000 /hello 2~10번째          10       0.10       0.04       0.18
+warmup=1000 /hello 11~200번째        10       0.05       0.04       0.08
+warmup=1000 Ready (JVM 시작 기준)      40    7728.50    6911.00    8786.00
+warmup=1000 Warm-up 시간             40    5309.50    4539.00    6305.00
+warmup=1000 /users/1 1번째           10       2.78       1.90       4.94
+warmup=1000 /users/1 2~10번째        10       1.12       0.80       1.39
+warmup=1000 /users/1 11~200번째      10       0.78       0.73       0.88
+warmup=1000 /products/1 1번째        10       2.33       1.69       3.72
+warmup=1000 /products/1 2~10번째     10       0.96       0.61       1.45
+warmup=1000 /products/1 11~200번째   10       0.55       0.50       0.60
+warmup=1000 /external 1번째          10       1.82       1.13       3.77
+warmup=1000 /external 2~10번째       10       0.75       0.55       0.98
+warmup=1000 /external 11~200번째     10       0.53       0.48       0.63
+direct=1 /hello 1번째                10       6.40       4.32      12.56
+direct=1 /hello 2~10번째             10       0.61       0.45       0.88
+direct=1 /hello 11~200번째           10       0.34       0.32       0.39
+direct=1 Ready (JVM 시작 기준)         40    2756.50    2625.00    3312.00
+direct=1 Warm-up 시간                40     469.50     447.00     542.00
+direct=1 /users/1 1번째              10      14.27      10.98      23.12
+direct=1 /users/1 2~10번째           10       2.07       1.53       2.31
+direct=1 /users/1 11~200번째         10       1.36       1.28       1.45
+direct=1 /products/1 1번째           10      14.41       9.87      19.32
+direct=1 /products/1 2~10번째        10       1.86       1.35       2.09
+direct=1 /products/1 11~200번째      10       1.23       1.16       1.42
+direct=1 /external 1번째             10       9.07       8.34      12.34
+direct=1 /external 2~10번째          10       1.60       1.43       2.03
+direct=1 /external 11~200번째        10       1.20       1.13       1.29

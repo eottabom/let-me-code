@@ -1,0 +1,30 @@
+plugins {
+	id 'application'
+}
+
+// 앱 jar 를 별도 프로세스로 띄워야 시작 과정과 첫 요청을 그대로 잴 수 있어서, 실험 프로그램이 bootJar 를 ProcessBuilder 로 실행한다.
+def appJar = project(':spring-boot-warmup:app').tasks.named('bootJar')
+
+dependencies {
+	implementation platform(libs.testcontainers.bom)
+	implementation libs.testcontainers.mysql
+	implementation libs.jackson.databind
+	implementation libs.slf4j.api
+	runtimeOnly libs.logback.classic
+	runtimeOnly libs.mysql.connector.j
+}
+
+application {
+	mainClass = 'com.eottabom.letmecode.example.warmup.experiment.Experiments'
+}
+
+tasks.named('run') {
+	dependsOn appJar
+	workingDir = projectDir
+	systemProperty 'app.jar', appJar.get().archiveFile.get().asFile.absolutePath
+	// 앱을 띄울 JDK. 지정하지 않으면 JAVA_HOME 을 쓴다. 블로그 측정은 Azul Zulu 25.0.2 로 했다.
+	systemProperty 'app.javaHome', System.getenv('APP_JAVA_HOME') ?: (System.getenv('JAVA_HOME') ?: '')
+	systemProperty 'experiment.repeat', findProperty('repeat') ?: '10'
+	systemProperty 'experiment.outputDir', file('../results/latest').absolutePath
+	systemProperty 'experiment.moduleDir', file('..').absolutePath
+}

@@ -1,0 +1,118 @@
+# Blue-Green 실험. 같은 앱을 blue, green 두 Deployment 로 두고, Service 의 selector 를 바꿔 트래픽을 한 번에 넘긴다.
+# 실험이 새 쪽을 2개로 늘려 Ready 를 확인한 뒤 selector 를 바꾸고, 이전 쪽을 0개로 줄인다.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: warmup-blue
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: warmup-bg
+      color: blue
+  template:
+    metadata:
+      labels:
+        app: warmup-bg
+        color: blue
+    spec:
+      terminationGracePeriodSeconds: 30
+      containers:
+        - name: app
+          image: warmup-app:local
+          imagePullPolicy: Never
+          env:
+            - { name: DB_HOST, value: mysql }
+            - { name: DB_PORT, value: "3306" }
+            - { name: REDIS_HOST, value: redis }
+            - { name: REDIS_PORT, value: "6379" }
+            - { name: STUB_URL, value: "http://stub" }
+            - { name: LOG_REQUESTS, value: "false" }
+            # 실험이 kubectl set env 로 바꾼다.
+            - { name: WARMUP_ITERATIONS, value: "0" }
+          ports:
+            - containerPort: 8080
+          resources:
+            # 실험이 kubectl set resources 로 바꾼다.
+            requests: { cpu: "1", memory: 512Mi }
+            limits: { cpu: "1", memory: 768Mi }
+          startupProbe:
+            httpGet: { path: /actuator/health/liveness, port: 8080 }
+            periodSeconds: 1
+            failureThreshold: 120
+          livenessProbe:
+            httpGet: { path: /actuator/health/liveness, port: 8080 }
+            periodSeconds: 5
+          readinessProbe:
+            httpGet: { path: /actuator/health/readiness, port: 8080 }
+            periodSeconds: 1
+          lifecycle:
+            # 이전 Pod 가 Service 에서 빠지기 전에 종료되면 Warm-up 과 상관없는 오류가 섞이므로 잠깐 기다린다.
+            preStop:
+              exec:
+                command: ["sh", "-c", "sleep 5"]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: warmup-green
+spec:
+  replicas: 0
+  selector:
+    matchLabels:
+      app: warmup-bg
+      color: green
+  template:
+    metadata:
+      labels:
+        app: warmup-bg
+        color: green
+    spec:
+      terminationGracePeriodSeconds: 30
+      containers:
+        - name: app
+          image: warmup-app:local
+          imagePullPolicy: Never
+          env:
+            - { name: DB_HOST, value: mysql }
+            - { name: DB_PORT, value: "3306" }
+            - { name: REDIS_HOST, value: redis }
+            - { name: REDIS_PORT, value: "6379" }
+            - { name: STUB_URL, value: "http://stub" }
+            - { name: LOG_REQUESTS, value: "false" }
+            # 실험이 kubectl set env 로 바꾼다.
+            - { name: WARMUP_ITERATIONS, value: "0" }
+          ports:
+            - containerPort: 8080
+          resources:
+            # 실험이 kubectl set resources 로 바꾼다.
+            requests: { cpu: "1", memory: 512Mi }
+            limits: { cpu: "1", memory: 768Mi }
+          startupProbe:
+            httpGet: { path: /actuator/health/liveness, port: 8080 }
+            periodSeconds: 1
+            failureThreshold: 120
+          livenessProbe:
+            httpGet: { path: /actuator/health/liveness, port: 8080 }
+            periodSeconds: 5
+          readinessProbe:
+            httpGet: { path: /actuator/health/readiness, port: 8080 }
+            periodSeconds: 1
+          lifecycle:
+            # 이전 Pod 가 Service 에서 빠지기 전에 종료되면 Warm-up 과 상관없는 오류가 섞이므로 잠깐 기다린다.
+            preStop:
+              exec:
+                command: ["sh", "-c", "sleep 5"]
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: warmup-bg
+spec:
+  type: NodePort
+  selector:
+    app: warmup-bg
+    color: blue
+  ports:
+    - port: 8080
+      nodePort: 30081

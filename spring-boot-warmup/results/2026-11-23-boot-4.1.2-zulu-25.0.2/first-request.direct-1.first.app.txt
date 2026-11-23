@@ -1,0 +1,241 @@
+2026-11-22T13:57:01.557+09:00  INFO 31687 --- [spring-boot-warmup] [           main] c.e.l.example.warmup.StartupTimeline     : [timeline] +   540ms main                     ApplicationEnvironmentPreparedEvent
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+2026-11-22T13:57:01.603+09:00  INFO 31687 --- [spring-boot-warmup] [           main] c.e.l.example.warmup.StartupTimeline     : [timeline] +   586ms main                     ApplicationContextInitializedEvent
+2026-11-22T13:57:01.605+09:00  INFO 31687 --- [spring-boot-warmup] [           main] c.e.l.example.warmup.WarmupApplication   : Starting WarmupApplication v0.0.1-SNAPSHOT using Java 25.0.2 with PID 31687 (~/workspace/let-me-code/spring-boot-warmup/app/build/libs/app-0.0.1-SNAPSHOT.jar started by user in ~/workspace/let-me-code/spring-boot-warmup/experiment)
+2026-11-22T13:57:01.606+09:00  INFO 31687 --- [spring-boot-warmup] [           main] c.e.l.example.warmup.WarmupApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-11-22T13:57:01.638+09:00  INFO 31687 --- [spring-boot-warmup] [           main] c.e.l.example.warmup.StartupTimeline     : [timeline] +   621ms main                     ApplicationPreparedEvent
+2026-11-22T13:57:02.052+09:00  INFO 31687 --- [spring-boot-warmup] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-11-22T13:57:02.053+09:00  INFO 31687 --- [spring-boot-warmup] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-11-22T13:57:02.069+09:00  INFO 31687 --- [spring-boot-warmup] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+2026-11-22T13:57:02.451+09:00  INFO 31687 --- [spring-boot-warmup] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-11-22T13:57:02.461+09:00  INFO 31687 --- [spring-boot-warmup] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-22T13:57:02.461+09:00  INFO 31687 --- [spring-boot-warmup] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-22T13:57:02.477+09:00  INFO 31687 --- [spring-boot-warmup] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 838 ms
+2026-11-22T13:57:02.659+09:00  WARN 31687 --- [spring-boot-warmup] [           main] i.n.r.d.DnsServerAddressStreamProviders  : Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+2026-11-22T13:57:03.223+09:00  INFO 31687 --- [spring-boot-warmup] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-11-22T13:57:03.269+09:00  INFO 31687 --- [spring-boot-warmup] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-11-22T13:57:03.270+09:00  INFO 31687 --- [spring-boot-warmup] [           main] c.e.l.example.warmup.StartupTimeline     : [timeline] +  2254ms main                     ServletWebServerInitializedEvent
+2026-11-22T13:57:03.275+09:00  INFO 31687 --- [spring-boot-warmup] [           main] c.e.l.example.warmup.StartupTimeline     : [timeline] +  2258ms main                     ContextRefreshedEvent
+2026-11-22T13:57:03.277+09:00  INFO 31687 --- [spring-boot-warmup] [           main] c.e.l.example.warmup.WarmupApplication   : Started WarmupApplication in 1.973 seconds (process running for 2.26)
+2026-11-22T13:57:03.277+09:00  INFO 31687 --- [spring-boot-warmup] [           main] c.e.l.example.warmup.StartupTimeline     : [timeline] +  2261ms main                     ApplicationStartedEvent
+2026-11-22T13:57:03.322+09:00  INFO 31687 --- [spring-boot-warmup] [           main] c.e.l.example.warmup.StartupTimeline     : [timeline] +  2306ms main                     AvailabilityChangeEvent LivenessState=CORRECT
+2026-11-22T13:57:03.323+09:00 DEBUG 31687 --- [spring-boot-warmup] [           main] o.s.b.a.ApplicationAvailabilityBean      : Application availability state LivenessState changed to CORRECT
+2026-11-22T13:57:03.328+09:00  INFO 31687 --- [spring-boot-warmup] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-22T13:57:03.330+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-22T13:57:03.330+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-22T13:57:03.331+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-11-22T13:57:03.498+09:00  INFO 31687 --- [spring-boot-warmup] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@f439e0f
+2026-11-22T13:57:03.501+09:00  INFO 31687 --- [spring-boot-warmup] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-22T13:57:03.786+09:00  INFO 31687 --- [spring-boot-warmup] [           main] c.e.l.example.warmup.WarmupRunner        : [warmup] DIRECT 모드 1번, 461ms, 실패 0건
+2026-11-22T13:57:03.787+09:00  INFO 31687 --- [spring-boot-warmup] [           main] c.e.l.example.warmup.StartupTimeline     : [timeline] +  2770ms main                     ApplicationReadyEvent
+2026-11-22T13:57:03.787+09:00  INFO 31687 --- [spring-boot-warmup] [           main] c.e.l.example.warmup.StartupTimeline     : [timeline] +  2771ms main                     AvailabilityChangeEvent ReadinessState=ACCEPTING_TRAFFIC
+2026-11-22T13:57:03.787+09:00 DEBUG 31687 --- [spring-boot-warmup] [           main] o.s.b.a.ApplicationAvailabilityBean      : Application availability state ReadinessState changed to ACCEPTING_TRAFFIC
+2026-11-22T13:57:04.366+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=1 uptime=3349ms path=/users/1 status=200 server=14776us
+2026-11-22T13:57:04.370+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=2 uptime=3354ms path=/users/1 status=200 server=2782us
+2026-11-22T13:57:04.373+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=3 uptime=3357ms path=/users/1 status=200 server=2338us
+2026-11-22T13:57:04.377+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=4 uptime=3361ms path=/users/1 status=200 server=2471us
+2026-11-22T13:57:04.380+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=5 uptime=3364ms path=/users/1 status=200 server=2206us
+2026-11-22T13:57:04.384+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=6 uptime=3367ms path=/users/1 status=200 server=2283us
+2026-11-22T13:57:04.387+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=7 uptime=3370ms path=/users/1 status=200 server=2223us
+2026-11-22T13:57:04.391+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=8 uptime=3375ms path=/users/1 status=200 server=3526us
+2026-11-22T13:57:04.394+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=9 uptime=3378ms path=/users/1 status=200 server=2177us
+2026-11-22T13:57:04.397+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=10 uptime=3380ms path=/users/1 status=200 server=1783us
+2026-11-22T13:57:04.400+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=11 uptime=3384ms path=/users/1 status=200 server=2357us
+2026-11-22T13:57:04.403+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=12 uptime=3386ms path=/users/1 status=200 server=1786us
+2026-11-22T13:57:04.405+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=13 uptime=3389ms path=/users/1 status=200 server=1747us
+2026-11-22T13:57:04.407+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=14 uptime=3391ms path=/users/1 status=200 server=1567us
+2026-11-22T13:57:04.410+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=15 uptime=3393ms path=/users/1 status=200 server=1721us
+2026-11-22T13:57:04.412+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=16 uptime=3396ms path=/users/1 status=200 server=1540us
+2026-11-22T13:57:04.415+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=17 uptime=3398ms path=/users/1 status=200 server=1689us
+2026-11-22T13:57:04.417+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=18 uptime=3400ms path=/users/1 status=200 server=1544us
+2026-11-22T13:57:04.419+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=19 uptime=3402ms path=/users/1 status=200 server=1493us
+2026-11-22T13:57:04.421+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=20 uptime=3405ms path=/users/1 status=200 server=1481us
+2026-11-22T13:57:04.423+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=21 uptime=3407ms path=/users/1 status=200 server=1425us
+2026-11-22T13:57:04.425+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=22 uptime=3409ms path=/users/1 status=200 server=1464us
+2026-11-22T13:57:04.428+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=23 uptime=3411ms path=/users/1 status=200 server=1898us
+2026-11-22T13:57:04.430+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=24 uptime=3414ms path=/users/1 status=200 server=1569us
+2026-11-22T13:57:04.432+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=25 uptime=3416ms path=/users/1 status=200 server=1626us
+2026-11-22T13:57:04.435+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=26 uptime=3418ms path=/users/1 status=200 server=1609us
+2026-11-22T13:57:04.437+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=27 uptime=3420ms path=/users/1 status=200 server=1600us
+2026-11-22T13:57:04.439+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=28 uptime=3423ms path=/users/1 status=200 server=1593us
+2026-11-22T13:57:04.441+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=29 uptime=3425ms path=/users/1 status=200 server=1493us
+2026-11-22T13:57:04.443+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=30 uptime=3427ms path=/users/1 status=200 server=1565us
+2026-11-22T13:57:04.445+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=31 uptime=3429ms path=/users/1 status=200 server=1366us
+2026-11-22T13:57:04.447+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=32 uptime=3431ms path=/users/1 status=200 server=1448us
+2026-11-22T13:57:04.450+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=33 uptime=3433ms path=/users/1 status=200 server=1508us
+2026-11-22T13:57:04.452+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=34 uptime=3435ms path=/users/1 status=200 server=1339us
+2026-11-22T13:57:04.454+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=35 uptime=3437ms path=/users/1 status=200 server=1473us
+2026-11-22T13:57:04.456+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=36 uptime=3439ms path=/users/1 status=200 server=1467us
+2026-11-22T13:57:04.457+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=37 uptime=3441ms path=/users/1 status=200 server=1198us
+2026-11-22T13:57:04.459+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=38 uptime=3443ms path=/users/1 status=200 server=1222us
+2026-11-22T13:57:04.461+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=39 uptime=3445ms path=/users/1 status=200 server=1232us
+2026-11-22T13:57:04.463+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=40 uptime=3447ms path=/users/1 status=200 server=1395us
+2026-11-22T13:57:04.465+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=41 uptime=3449ms path=/users/1 status=200 server=1490us
+2026-11-22T13:57:04.467+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=42 uptime=3451ms path=/users/1 status=200 server=1417us
+2026-11-22T13:57:04.469+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=43 uptime=3453ms path=/users/1 status=200 server=1250us
+2026-11-22T13:57:04.471+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=44 uptime=3455ms path=/users/1 status=200 server=1517us
+2026-11-22T13:57:04.473+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=45 uptime=3457ms path=/users/1 status=200 server=1442us
+2026-11-22T13:57:04.475+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=46 uptime=3459ms path=/users/1 status=200 server=1398us
+2026-11-22T13:57:04.477+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=47 uptime=3461ms path=/users/1 status=200 server=1161us
+2026-11-22T13:57:04.479+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=48 uptime=3462ms path=/users/1 status=200 server=1221us
+2026-11-22T13:57:04.481+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=49 uptime=3464ms path=/users/1 status=200 server=1320us
+2026-11-22T13:57:04.483+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=50 uptime=3466ms path=/users/1 status=200 server=1284us
+2026-11-22T13:57:04.484+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=51 uptime=3468ms path=/users/1 status=200 server=1306us
+2026-11-22T13:57:04.486+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=52 uptime=3470ms path=/users/1 status=200 server=1482us
+2026-11-22T13:57:04.488+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=53 uptime=3472ms path=/users/1 status=200 server=1308us
+2026-11-22T13:57:04.490+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=54 uptime=3474ms path=/users/1 status=200 server=1426us
+2026-11-22T13:57:04.492+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=55 uptime=3476ms path=/users/1 status=200 server=1509us
+2026-11-22T13:57:04.494+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=56 uptime=3478ms path=/users/1 status=200 server=1353us
+2026-11-22T13:57:04.496+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=57 uptime=3480ms path=/users/1 status=200 server=1426us
+2026-11-22T13:57:04.498+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=58 uptime=3482ms path=/users/1 status=200 server=1439us
+2026-11-22T13:57:04.500+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=59 uptime=3484ms path=/users/1 status=200 server=1330us
+2026-11-22T13:57:04.502+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=60 uptime=3486ms path=/users/1 status=200 server=1303us
+2026-11-22T13:57:04.504+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=61 uptime=3488ms path=/users/1 status=200 server=1345us
+2026-11-22T13:57:04.506+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=62 uptime=3490ms path=/users/1 status=200 server=1311us
+2026-11-22T13:57:04.508+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=63 uptime=3492ms path=/users/1 status=200 server=1523us
+2026-11-22T13:57:04.510+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=64 uptime=3494ms path=/users/1 status=200 server=1340us
+2026-11-22T13:57:04.512+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=65 uptime=3495ms path=/users/1 status=200 server=1229us
+2026-11-22T13:57:04.514+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=66 uptime=3497ms path=/users/1 status=200 server=1331us
+2026-11-22T13:57:04.516+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=67 uptime=3499ms path=/users/1 status=200 server=1247us
+2026-11-22T13:57:04.518+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=68 uptime=3501ms path=/users/1 status=200 server=1423us
+2026-11-22T13:57:04.520+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=69 uptime=3503ms path=/users/1 status=200 server=1446us
+2026-11-22T13:57:04.522+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=70 uptime=3505ms path=/users/1 status=200 server=1363us
+2026-11-22T13:57:04.524+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=71 uptime=3507ms path=/users/1 status=200 server=1447us
+2026-11-22T13:57:04.526+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=72 uptime=3509ms path=/users/1 status=200 server=1448us
+2026-11-22T13:57:04.528+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=73 uptime=3511ms path=/users/1 status=200 server=1445us
+2026-11-22T13:57:04.530+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=74 uptime=3513ms path=/users/1 status=200 server=1323us
+2026-11-22T13:57:04.532+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=75 uptime=3515ms path=/users/1 status=200 server=1352us
+2026-11-22T13:57:04.534+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=76 uptime=3518ms path=/users/1 status=200 server=1750us
+2026-11-22T13:57:04.536+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=77 uptime=3519ms path=/users/1 status=200 server=1305us
+2026-11-22T13:57:04.538+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=78 uptime=3521ms path=/users/1 status=200 server=1363us
+2026-11-22T13:57:04.540+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=79 uptime=3523ms path=/users/1 status=200 server=1364us
+2026-11-22T13:57:04.542+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=80 uptime=3526ms path=/users/1 status=200 server=1814us
+2026-11-22T13:57:04.545+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=81 uptime=3529ms path=/users/1 status=200 server=1924us
+2026-11-22T13:57:04.547+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=82 uptime=3531ms path=/users/1 status=200 server=1275us
+2026-11-22T13:57:04.549+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=83 uptime=3533ms path=/users/1 status=200 server=1421us
+2026-11-22T13:57:04.551+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=84 uptime=3535ms path=/users/1 status=200 server=1573us
+2026-11-22T13:57:04.553+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=85 uptime=3537ms path=/users/1 status=200 server=1419us
+2026-11-22T13:57:04.555+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=86 uptime=3539ms path=/users/1 status=200 server=1425us
+2026-11-22T13:57:04.557+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=87 uptime=3541ms path=/users/1 status=200 server=1357us
+2026-11-22T13:57:04.559+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=88 uptime=3543ms path=/users/1 status=200 server=1645us
+2026-11-22T13:57:04.561+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=89 uptime=3545ms path=/users/1 status=200 server=1561us
+2026-11-22T13:57:04.563+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=90 uptime=3547ms path=/users/1 status=200 server=1291us
+2026-11-22T13:57:04.565+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=91 uptime=3549ms path=/users/1 status=200 server=1342us
+2026-11-22T13:57:04.567+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=92 uptime=3551ms path=/users/1 status=200 server=1590us
+2026-11-22T13:57:04.570+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=93 uptime=3553ms path=/users/1 status=200 server=1594us
+2026-11-22T13:57:04.572+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=94 uptime=3556ms path=/users/1 status=200 server=1495us
+2026-11-22T13:57:04.574+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=95 uptime=3558ms path=/users/1 status=200 server=1894us
+2026-11-22T13:57:04.577+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=96 uptime=3560ms path=/users/1 status=200 server=1578us
+2026-11-22T13:57:04.579+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=97 uptime=3562ms path=/users/1 status=200 server=1480us
+2026-11-22T13:57:04.581+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=98 uptime=3564ms path=/users/1 status=200 server=1258us
+2026-11-22T13:57:04.583+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=99 uptime=3566ms path=/users/1 status=200 server=1382us
+2026-11-22T13:57:04.585+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=100 uptime=3568ms path=/users/1 status=200 server=1531us
+2026-11-22T13:57:04.587+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=101 uptime=3571ms path=/users/1 status=200 server=1428us
+2026-11-22T13:57:04.589+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=102 uptime=3573ms path=/users/1 status=200 server=1672us
+2026-11-22T13:57:04.592+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=103 uptime=3576ms path=/users/1 status=200 server=1709us
+2026-11-22T13:57:04.594+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=104 uptime=3577ms path=/users/1 status=200 server=1292us
+2026-11-22T13:57:04.596+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=105 uptime=3579ms path=/users/1 status=200 server=1435us
+2026-11-22T13:57:04.598+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=106 uptime=3581ms path=/users/1 status=200 server=1298us
+2026-11-22T13:57:04.599+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=107 uptime=3583ms path=/users/1 status=200 server=1269us
+2026-11-22T13:57:04.602+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=108 uptime=3585ms path=/users/1 status=200 server=1672us
+2026-11-22T13:57:04.603+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=109 uptime=3587ms path=/users/1 status=200 server=1132us
+2026-11-22T13:57:04.605+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=110 uptime=3589ms path=/users/1 status=200 server=1316us
+2026-11-22T13:57:04.607+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=111 uptime=3591ms path=/users/1 status=200 server=1328us
+2026-11-22T13:57:04.609+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=112 uptime=3593ms path=/users/1 status=200 server=1717us
+2026-11-22T13:57:04.611+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=113 uptime=3595ms path=/users/1 status=200 server=1440us
+2026-11-22T13:57:04.613+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=114 uptime=3597ms path=/users/1 status=200 server=1376us
+2026-11-22T13:57:04.616+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=115 uptime=3599ms path=/users/1 status=200 server=1685us
+2026-11-22T13:57:04.618+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=116 uptime=3602ms path=/users/1 status=200 server=1443us
+2026-11-22T13:57:04.620+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=117 uptime=3604ms path=/users/1 status=200 server=1580us
+2026-11-22T13:57:04.622+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=118 uptime=3606ms path=/users/1 status=200 server=1483us
+2026-11-22T13:57:04.625+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=119 uptime=3608ms path=/users/1 status=200 server=1846us
+2026-11-22T13:57:04.627+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=120 uptime=3610ms path=/users/1 status=200 server=1316us
+2026-11-22T13:57:04.628+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=121 uptime=3612ms path=/users/1 status=200 server=1173us
+2026-11-22T13:57:04.631+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=122 uptime=3614ms path=/users/1 status=200 server=1510us
+2026-11-22T13:57:04.634+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=123 uptime=3617ms path=/users/1 status=200 server=2411us
+2026-11-22T13:57:04.636+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=124 uptime=3619ms path=/users/1 status=200 server=1360us
+2026-11-22T13:57:04.638+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=125 uptime=3621ms path=/users/1 status=200 server=1341us
+2026-11-22T13:57:04.640+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=126 uptime=3623ms path=/users/1 status=200 server=1346us
+2026-11-22T13:57:04.642+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=127 uptime=3625ms path=/users/1 status=200 server=1560us
+2026-11-22T13:57:04.645+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=128 uptime=3628ms path=/users/1 status=200 server=2164us
+2026-11-22T13:57:04.647+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=129 uptime=3630ms path=/users/1 status=200 server=1408us
+2026-11-22T13:57:04.648+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=130 uptime=3632ms path=/users/1 status=200 server=1195us
+2026-11-22T13:57:04.650+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=131 uptime=3634ms path=/users/1 status=200 server=1451us
+2026-11-22T13:57:04.652+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=132 uptime=3636ms path=/users/1 status=200 server=1227us
+2026-11-22T13:57:04.654+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=133 uptime=3638ms path=/users/1 status=200 server=1394us
+2026-11-22T13:57:04.656+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=134 uptime=3640ms path=/users/1 status=200 server=1361us
+2026-11-22T13:57:04.658+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=135 uptime=3642ms path=/users/1 status=200 server=1492us
+2026-11-22T13:57:04.660+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=136 uptime=3644ms path=/users/1 status=200 server=1118us
+2026-11-22T13:57:04.662+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=137 uptime=3645ms path=/users/1 status=200 server=1238us
+2026-11-22T13:57:04.664+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=138 uptime=3647ms path=/users/1 status=200 server=1221us
+2026-11-22T13:57:04.666+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=139 uptime=3649ms path=/users/1 status=200 server=1684us
+2026-11-22T13:57:04.668+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=140 uptime=3651ms path=/users/1 status=200 server=1298us
+2026-11-22T13:57:04.676+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=141 uptime=3659ms path=/users/1 status=200 server=7424us
+2026-11-22T13:57:04.678+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=142 uptime=3662ms path=/users/1 status=200 server=1546us
+2026-11-22T13:57:04.680+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=143 uptime=3663ms path=/users/1 status=200 server=1172us
+2026-11-22T13:57:04.682+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=144 uptime=3665ms path=/users/1 status=200 server=1369us
+2026-11-22T13:57:04.684+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=145 uptime=3668ms path=/users/1 status=200 server=1563us
+2026-11-22T13:57:04.689+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=146 uptime=3672ms path=/users/1 status=200 server=4236us
+2026-11-22T13:57:04.691+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=147 uptime=3674ms path=/users/1 status=200 server=1202us
+2026-11-22T13:57:04.693+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=148 uptime=3677ms path=/users/1 status=200 server=1864us
+2026-11-22T13:57:04.695+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=149 uptime=3678ms path=/users/1 status=200 server=1244us
+2026-11-22T13:57:04.697+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=150 uptime=3680ms path=/users/1 status=200 server=1285us
+2026-11-22T13:57:04.699+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=151 uptime=3682ms path=/users/1 status=200 server=1513us
+2026-11-22T13:57:04.701+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=152 uptime=3684ms path=/users/1 status=200 server=1349us
+2026-11-22T13:57:04.702+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=153 uptime=3686ms path=/users/1 status=200 server=1226us
+2026-11-22T13:57:04.704+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=154 uptime=3688ms path=/users/1 status=200 server=1123us
+2026-11-22T13:57:04.706+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=155 uptime=3690ms path=/users/1 status=200 server=1410us
+2026-11-22T13:57:04.708+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=156 uptime=3692ms path=/users/1 status=200 server=1687us
+2026-11-22T13:57:04.710+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=157 uptime=3694ms path=/users/1 status=200 server=1173us
+2026-11-22T13:57:04.712+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=158 uptime=3695ms path=/users/1 status=200 server=1266us
+2026-11-22T13:57:04.714+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=159 uptime=3697ms path=/users/1 status=200 server=1240us
+2026-11-22T13:57:04.716+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=160 uptime=3699ms path=/users/1 status=200 server=1727us
+2026-11-22T13:57:04.719+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=161 uptime=3702ms path=/users/1 status=200 server=2151us
+2026-11-22T13:57:04.720+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=162 uptime=3704ms path=/users/1 status=200 server=1183us
+2026-11-22T13:57:04.722+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=163 uptime=3706ms path=/users/1 status=200 server=1162us
+2026-11-22T13:57:04.724+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=164 uptime=3708ms path=/users/1 status=200 server=1671us
+2026-11-22T13:57:04.726+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=165 uptime=3710ms path=/users/1 status=200 server=1290us
+2026-11-22T13:57:04.728+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=166 uptime=3712ms path=/users/1 status=200 server=1679us
+2026-11-22T13:57:04.731+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=167 uptime=3715ms path=/users/1 status=200 server=2563us
+2026-11-22T13:57:04.735+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=168 uptime=3718ms path=/users/1 status=200 server=2466us
+2026-11-22T13:57:04.737+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=169 uptime=3720ms path=/users/1 status=200 server=1512us
+2026-11-22T13:57:04.738+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=170 uptime=3722ms path=/users/1 status=200 server=1024us
+2026-11-22T13:57:04.740+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=171 uptime=3724ms path=/users/1 status=200 server=1276us
+2026-11-22T13:57:04.742+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=172 uptime=3726ms path=/users/1 status=200 server=1462us
+2026-11-22T13:57:04.746+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=173 uptime=3730ms path=/users/1 status=200 server=3295us
+2026-11-22T13:57:04.748+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=174 uptime=3731ms path=/users/1 status=200 server=1296us
+2026-11-22T13:57:04.750+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=175 uptime=3734ms path=/users/1 status=200 server=1605us
+2026-11-22T13:57:04.752+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=176 uptime=3736ms path=/users/1 status=200 server=1366us
+2026-11-22T13:57:04.754+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=177 uptime=3738ms path=/users/1 status=200 server=1264us
+2026-11-22T13:57:04.756+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=178 uptime=3740ms path=/users/1 status=200 server=1741us
+2026-11-22T13:57:04.760+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=179 uptime=3744ms path=/users/1 status=200 server=3069us
+2026-11-22T13:57:04.762+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=180 uptime=3746ms path=/users/1 status=200 server=1323us
+2026-11-22T13:57:04.764+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=181 uptime=3747ms path=/users/1 status=200 server=1337us
+2026-11-22T13:57:04.766+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=182 uptime=3750ms path=/users/1 status=200 server=1637us
+2026-11-22T13:57:04.768+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=183 uptime=3752ms path=/users/1 status=200 server=1462us
+2026-11-22T13:57:04.770+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=184 uptime=3753ms path=/users/1 status=200 server=1121us
+2026-11-22T13:57:04.772+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=185 uptime=3755ms path=/users/1 status=200 server=1446us
+2026-11-22T13:57:04.774+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=186 uptime=3758ms path=/users/1 status=200 server=1652us
+2026-11-22T13:57:04.776+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=187 uptime=3760ms path=/users/1 status=200 server=1498us
+2026-11-22T13:57:04.778+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=188 uptime=3761ms path=/users/1 status=200 server=1268us
+2026-11-22T13:57:04.780+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=189 uptime=3763ms path=/users/1 status=200 server=1134us
+2026-11-22T13:57:04.782+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=190 uptime=3765ms path=/users/1 status=200 server=1603us
+2026-11-22T13:57:04.784+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-6] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=191 uptime=3768ms path=/users/1 status=200 server=1444us
+2026-11-22T13:57:04.787+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-7] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=192 uptime=3771ms path=/users/1 status=200 server=2710us
+2026-11-22T13:57:04.790+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-8] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=193 uptime=3774ms path=/users/1 status=200 server=2560us
+2026-11-22T13:57:04.793+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-9] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=194 uptime=3776ms path=/users/1 status=200 server=1717us
+2026-11-22T13:57:04.795+09:00  INFO 31687 --- [spring-boot-warmup] [io-8080-exec-10] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=195 uptime=3778ms path=/users/1 status=200 server=1336us
+2026-11-22T13:57:04.796+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-1] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=196 uptime=3780ms path=/users/1 status=200 server=1197us
+2026-11-22T13:57:04.798+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-2] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=197 uptime=3782ms path=/users/1 status=200 server=1191us
+2026-11-22T13:57:04.800+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-3] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=198 uptime=3783ms path=/users/1 status=200 server=1132us
+2026-11-22T13:57:04.804+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-4] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=199 uptime=3788ms path=/users/1 status=200 server=3798us
+2026-11-22T13:57:04.806+09:00  INFO 31687 --- [spring-boot-warmup] [nio-8080-exec-5] c.e.l.e.warmup.RequestTimingFilter       : [request] seq=200 uptime=3790ms path=/users/1 status=200 server=1405us

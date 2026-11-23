@@ -1,0 +1,46 @@
+spring:
+  application:
+    name: spring-boot-warmup
+  datasource:
+    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:13307}/warmup
+    username: warmup
+    password: warmup
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:16379}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      probes:
+        # 쿠버네티스가 아니어도 /actuator/health/liveness, readiness 를 연다.
+        enabled: true
+
+logging:
+  level:
+    # liveness, readiness 상태가 바뀔 때 남기는 로그는 DEBUG 라서 따로 켠다.
+    org.springframework.boot.availability: DEBUG
+
+warmup:
+  # 0 이면 Warm-up 을 하지 않는다. 실험 스크립트가 WARMUP_ITERATIONS 로 바꿔 가며 비교한다.
+  iterations: ${WARMUP_ITERATIONS:0}
+  # http 면 아래 경로를 HTTP 로 부르고, direct 면 DB, Redis, 외부 API 클라이언트를 직접 한 번씩 쓴다.
+  mode: ${WARMUP_MODE:http}
+  # 처음 쓸 때 연결을 맺는 의존성마다, 그 의존성을 쓰는 조회 API 를 하나씩 넣는다.
+  paths:
+    - /hello
+    - /users/1
+    - /products/1
+    - /external
+  timeout: 2s
+
+app:
+  # /external 이 부를 스텁 서버. 로컬 실험에서는 실험 러너가 띄운다.
+  stub-url: ${STUB_URL:http://localhost:18091}
+  # 요청마다 [request] 로그를 남길지. 초당 수천 건을 보내는 측정에서는 출력 비용이 섞이지 않게 끈다.
+  log-requests: ${LOG_REQUESTS:true}

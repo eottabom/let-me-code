@@ -1,0 +1,134 @@
+# /users/1 이 조회할 MySQL, /products/1 이 조회할 Redis, /external 이 부를 스텁 서버.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mysql-init
+data:
+  init.sql: |
+    create table if not exists users (id bigint primary key, name varchar(50) not null);
+    insert ignore into users (id, name) values (1, 'eottabom'), (2, 'spring'), (3, 'jvm');
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mysql
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: mysql
+  template:
+    metadata:
+      labels:
+        app: mysql
+    spec:
+      containers:
+        - name: mysql
+          image: mysql:8.4
+          env:
+            - { name: MYSQL_ROOT_PASSWORD, value: root }
+            - { name: MYSQL_DATABASE, value: warmup }
+            - { name: MYSQL_USER, value: warmup }
+            - { name: MYSQL_PASSWORD, value: warmup }
+          ports:
+            - containerPort: 3306
+          readinessProbe:
+            exec:
+              command: ["mysql", "-uwarmup", "-pwarmup", "-e", "select 1 from warmup.users limit 1"]
+            periodSeconds: 2
+          volumeMounts:
+            - name: init
+              mountPath: /docker-entrypoint-initdb.d
+      volumes:
+        - name: init
+          configMap:
+            name: mysql-init
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mysql
+spec:
+  selector:
+    app: mysql
+  ports:
+    - port: 3306
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: stub
+data:
+  stub.json: |
+    {"message":"stub"}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: stub
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: stub
+  template:
+    metadata:
+      labels:
+        app: stub
+    spec:
+      containers:
+        - name: nginx
+          image: nginx:1.25-alpine
+          ports:
+            - containerPort: 80
+          volumeMounts:
+            - name: stub
+              mountPath: /usr/share/nginx/html
+      volumes:
+        - name: stub
+          configMap:
+            name: stub
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: stub
+spec:
+  selector:
+    app: stub
+  ports:
+    - port: 80
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: redis
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: redis
+  template:
+    metadata:
+      labels:
+        app: redis
+    spec:
+      containers:
+        - name: redis
+          image: redis:7.4
+          ports:
+            - containerPort: 6379
+          readinessProbe:
+            exec:
+              command: ["redis-cli", "ping"]
+            periodSeconds: 2
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: redis
+spec:
+  selector:
+    app: redis
+  ports:
+    - port: 6379
