@@ -96,6 +96,29 @@ REPEAT=3 bash spring-boot-startup/run/07-first-vs-repeat.sh
 | `/users/1` 첫 요청 206.4ms 와 순번별 값, API 별 1번째, 2\~10번째, 11\~200번째 | `07-first-vs-repeat.txt`, `07-first-vs-repeat.series.tsv` |
 | 요청 0~1초 애플리케이션 CPU 코어 3.7개, 컴파일러 스레드 코어 1.6개, 처리량 초당 1,959건 | `08-cpu-jit.txt`, `08-cpu-jit.first.timeline.tsv` |
 
+### CDS 비교
+
+`11-cds.sh` 는 같은 앱을 추출한 형태로 실행하면서 CDS 끔, JDK 기본 CDS, 애플리케이션 클래스 CDS 를 비교한다. 먼저 `spring.context.exit=onRefresh` 로 동적 CDS 아카이브를 만들고 실제 로딩을 확인한 다음, 각 모드를 한 번씩 버리고 기본 5회씩 번갈아 측정한다. 아래 명령은 10회씩 측정한다. Ready 와 첫 `/hello`, 반복 `/hello` 의 서버 처리 시간을 기록한다.
+
+```bash
+CDS_REPEAT=10 bash spring-boot-startup/run/11-cds.sh
+```
+
+2026-12-04 재측정의 원자료와 해석은 `results/2026-12-04-cds/` 에, 앞선 5회 기록은 `results/2026-12-03-cds/` 에 있다. 재측정에서 AppCDS 는 Ready 시간을 줄였고 첫 `/hello` 시간은 기본 CDS 와 거의 같았다. 이 실험은 CDS 의 효과를 분리하기 위한 것으로, JDK 25 의 새 배포 환경에서는 Spring Boot 문서가 AOT 캐시를 권장한다. 추출본과 CDS 아카이브는 `results/latest/` 에만 두며 Git 에 포함하지 않는다.
+
+#### Docker 로 AppCDS 실행
+
+`Dockerfile.cds` 는 JAR 을 추출한 뒤 이미지 빌드의 `RUN` 단계에서 앱을 한 번 시작해 `application.jsa` 를 만든다. 컨테이너가 시작되면 `ENTRYPOINT` 에서 이 파일을 읽는다. 아래 명령은 저장소 루트에서 실행한다.
+
+```bash
+./gradlew :spring-boot-startup:app:bootJar
+docker build -f spring-boot-startup/Dockerfile.cds \
+  -t spring-boot-startup-cds:local spring-boot-startup/app/build/libs
+docker run --rm --name spring-boot-startup-cds -p 18081:8080 spring-boot-startup-cds:local
+```
+
+다른 터미널에서 `curl http://localhost:18081/hello` 로 요청할 수 있다. 컨테이너 시작 로그에 `Opened shared archive file application.jsa` 가 찍히고, 뒤이어 `Unable to use shared archive` 가 나오지 않는지 확인한다. 이 Docker 예시는 동작 확인용이며, 위의 CDS 비교 수치는 macOS 에서 `11-cds.sh` 로 측정한 값이다.
+
 ### 주의
 
 - 같은 설정이어도 Started 시간이 실행마다 1.6초에서 2.1초 사이로 달라집니다. 실험끼리 수치가 조금씩 다른 것은 이 때문입니다.

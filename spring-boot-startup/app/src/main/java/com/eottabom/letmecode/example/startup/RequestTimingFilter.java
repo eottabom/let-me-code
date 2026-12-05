@@ -16,7 +16,7 @@ import org.springframework.stereotype.Component;
 import org.springframework.web.filter.OncePerRequestFilter;
 
 // 요청마다 순번과 서버 안에서 걸린 시간을 남긴다. 클라이언트 쪽 연결 비용과 나눠 보려는 것이다.
-// 가장 바깥 필터로 두어 DispatcherServlet 초기화처럼 첫 요청에서 일어나는 일도 시간에 들어가게 한다.
+// 필터 체인 안의 처리 시간을 잰다. Tomcat 이 필터 호출 전에 수행하는 DispatcherServlet 초기화는 포함되지 않는다.
 // 실험 스크립트가 계속 부르는 /actuator 요청은 순번을 매기지 않는다.
 @Component
 @Order(Ordered.HIGHEST_PRECEDENCE)

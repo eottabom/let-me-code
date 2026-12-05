@@ -1,0 +1,135 @@
+off Started 로그 (애플리케이션)	1771
+off Started 로그 (JVM 포함)	2009
+off Ready (JVM 포함)	2071
+off /hello 서버 1번째	5.47
+off /hello 서버 2~10번째	0.71
+off /hello 서버 11번째 이후	0.44
+off /hello 클라이언트 1번째	7.99
+off /hello 클라이언트 2~10번째	1.60
+off /hello 클라이언트 11번째 이후	0.97
+default Started 로그 (애플리케이션)	1736
+default Started 로그 (JVM 포함)	1931
+default Ready (JVM 포함)	2008
+default /hello 서버 1번째	6.04
+default /hello 서버 2~10번째	0.60
+default /hello 서버 11번째 이후	0.49
+default /hello 클라이언트 1번째	8.00
+default /hello 클라이언트 2~10번째	1.33
+default /hello 클라이언트 11번째 이후	1.12
+app Started 로그 (애플리케이션)	1095
+app Started 로그 (JVM 포함)	1225
+app Ready (JVM 포함)	1271
+app /hello 서버 1번째	5.94
+app /hello 서버 2~10번째	0.76
+app /hello 서버 11번째 이후	0.46
+app /hello 클라이언트 1번째	8.72
+app /hello 클라이언트 2~10번째	1.62
+app /hello 클라이언트 11번째 이후	0.99
+default Started 로그 (애플리케이션)	2356
+default Started 로그 (JVM 포함)	2553
+default Ready (JVM 포함)	2606
+default /hello 서버 1번째	5.40
+default /hello 서버 2~10번째	0.74
+default /hello 서버 11번째 이후	0.46
+default /hello 클라이언트 1번째	7.63
+default /hello 클라이언트 2~10번째	1.71
+default /hello 클라이언트 11번째 이후	1.05
+app Started 로그 (애플리케이션)	1213
+app Started 로그 (JVM 포함)	1363
+app Ready (JVM 포함)	1412
+app /hello 서버 1번째	15.21
+app /hello 서버 2~10번째	1.13
+app /hello 서버 11번째 이후	0.66
+app /hello 클라이언트 1번째	17.40
+app /hello 클라이언트 2~10번째	2.59
+app /hello 클라이언트 11번째 이후	1.50
+off Started 로그 (애플리케이션)	2329
+off Started 로그 (JVM 포함)	2596
+off Ready (JVM 포함)	2783
+off /hello 서버 1번째	10.12
+off /hello 서버 2~10번째	1.08
+off /hello 서버 11번째 이후	0.59
+off /hello 클라이언트 1번째	12.81
+off /hello 클라이언트 2~10번째	2.14
+off /hello 클라이언트 11번째 이후	1.27
+app Started 로그 (애플리케이션)	1246
+app Started 로그 (JVM 포함)	1428
+app Ready (JVM 포함)	1479
+app /hello 서버 1번째	7.09
+app /hello 서버 2~10번째	0.77
+app /hello 서버 11번째 이후	0.59
+app /hello 클라이언트 1번째	9.14
+app /hello 클라이언트 2~10번째	2.23
+app /hello 클라이언트 11번째 이후	1.25
+off Started 로그 (애플리케이션)	2031
+off Started 로그 (JVM 포함)	2594
+off Ready (JVM 포함)	2645
+off /hello 서버 1번째	5.00
+off /hello 서버 2~10번째	0.62
+off /hello 서버 11번째 이후	0.47
+off /hello 클라이언트 1번째	7.04
+off /hello 클라이언트 2~10번째	1.49
+off /hello 클라이언트 11번째 이후	0.99
+default Started 로그 (애플리케이션)	1739
+default Started 로그 (JVM 포함)	1941
+default Ready (JVM 포함)	1992
+default /hello 서버 1번째	4.44
+default /hello 서버 2~10번째	0.83
+default /hello 서버 11번째 이후	0.45
+default /hello 클라이언트 1번째	6.46
+default /hello 클라이언트 2~10번째	1.74
+default /hello 클라이언트 11번째 이후	1.01
+off Started 로그 (애플리케이션)	2047
+off Started 로그 (JVM 포함)	2298
+off Ready (JVM 포함)	2362
+off /hello 서버 1번째	5.47
+off /hello 서버 2~10번째	0.74
+off /hello 서버 11번째 이후	0.47
+off /hello 클라이언트 1번째	7.30
+off /hello 클라이언트 2~10번째	1.70
+off /hello 클라이언트 11번째 이후	1.03
+default Started 로그 (애플리케이션)	1724
+default Started 로그 (JVM 포함)	1928
+default Ready (JVM 포함)	1979
+default /hello 서버 1번째	4.22
+default /hello 서버 2~10번째	0.72
+default /hello 서버 11번째 이후	0.64
+default /hello 클라이언트 1번째	6.25
+default /hello 클라이언트 2~10번째	1.48
+default /hello 클라이언트 11번째 이후	1.50
+app Started 로그 (애플리케이션)	1452
+app Started 로그 (JVM 포함)	1624
+app Ready (JVM 포함)	1693
+app /hello 서버 1번째	12.77
+app /hello 서버 2~10번째	1.08
+app /hello 서버 11번째 이후	0.61
+app /hello 클라이언트 1번째	15.15
+app /hello 클라이언트 2~10번째	2.10
+app /hello 클라이언트 11번째 이후	1.37
+default Started 로그 (애플리케이션)	2358
+default Started 로그 (JVM 포함)	2624
+default Ready (JVM 포함)	2720
+default /hello 서버 1번째	6.54
+default /hello 서버 2~10번째	0.61
+default /hello 서버 11번째 이후	0.54
+default /hello 클라이언트 1번째	8.64
+default /hello 클라이언트 2~10번째	1.60
+default /hello 클라이언트 11번째 이후	1.24
+app Started 로그 (애플리케이션)	1842
+app Started 로그 (JVM 포함)	2000
+app Ready (JVM 포함)	2050
+app /hello 서버 1번째	7.96
+app /hello 서버 2~10번째	0.80
+app /hello 서버 11번째 이후	0.50
+app /hello 클라이언트 1번째	10.78
+app /hello 클라이언트 2~10번째	1.72
+app /hello 클라이언트 11번째 이후	1.10
+off Started 로그 (애플리케이션)	2363
+off Started 로그 (JVM 포함)	2734
+off Ready (JVM 포함)	2801
+off /hello 서버 1번째	6.85
+off /hello 서버 2~10번째	0.98
+off /hello 서버 11번째 이후	0.52
+off /hello 클라이언트 1번째	8.82
+off /hello 클라이언트 2~10번째	1.96
+off /hello 클라이언트 11번째 이후	1.13
