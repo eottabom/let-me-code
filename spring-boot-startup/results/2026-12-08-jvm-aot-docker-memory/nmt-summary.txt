@@ -1,0 +1,111 @@
+=== NMT: default-cds ===
+Native Memory Tracking:
+
+Total: reserved=2254248171, committed=880109803
+       malloc: 54307051 #170047, peak=68013218 #148796
+       mmap:   reserved=2199941120, committed=825802752
+
+-                 Java Heap (reserved=752877568, committed=752877568)
+                            (mmap: reserved=752877568, committed=752877568, at peak)
+
+-                     Class (reserved=1074474278, committed=6630694)
+                            (classes #10366)
+                            (  instance classes #9633, array classes #733)
+                            (malloc=732454 tag=Class #18249) (peak=732758 #18250)
+                            (mmap: reserved=1073741824, committed=5898240, at peak)
+                            (  Metadata:   )
+                            (    reserved=67108864, committed=36044800)
+                            (    used=35747544)
+                            (    waste=297256 =0.82%)
+                            (  Class space:)
+                            (    reserved=1073741824, committed=5898240)
+                            (    used=5671232)
+                            (    waste=227008 =3.85%)
+
+-                    Thread (reserved=31392264, committed=1323528)
+                            (threads #14)
+                            (stack: reserved=31334400, committed=1265664, peak=1265664)
+                            (malloc=42264 tag=Thread #97) (peak=98456 #207)
+                            (arena=15600 #26) (peak=306552 #20)
+
+-                      Code (reserved=262062288, committed=20373712)
+                            (malloc=6458616 tag=Code #23528) (at peak)
+                            (mmap: reserved=255602688, committed=13914112, at peak)
+                            (arena=984 #1) (peak=35680 #3)
+
+-                        GC (reserved=2475638, committed=2475638)
+                            (malloc=22134 tag=GC #58) (peak=193854 #102)
+=== NMT: appcds ===
+Native Memory Tracking:
+
+Total: reserved=2305307407, committed=893973263
+       malloc: 57123599 #80119, peak=82991890 #61703
+       mmap:   reserved=2248183808, committed=836849664
+
+-                 Java Heap (reserved=752877568, committed=752877568)
+                            (mmap: reserved=752877568, committed=752877568, at peak)
+
+-                     Class (reserved=1074414382, committed=1327918)
+                            (classes #10301)
+                            (  instance classes #9564, array classes #737)
+                            (malloc=672558 tag=Class #17558) (peak=672862 #17469)
+                            (mmap: reserved=1073741824, committed=655360, at peak)
+                            (  Metadata:   )
+                            (    reserved=67108864, committed=7077888)
+                            (    used=6858784)
+                            (    waste=219104 =3.10%)
+                            (  Class space:)
+                            (    reserved=1073741824, committed=655360)
+                            (    used=469848)
+                            (    waste=185512 =28.31%)
+
+-                    Thread (reserved=29300680, committed=1288136)
+                            (threads #13)
+                            (stack: reserved=29245440, committed=1232896, peak=1232896)
+                            (malloc=39640 tag=Thread #93) (peak=98456 #207)
+                            (arena=15600 #26) (peak=160912 #50)
+
+-                      Code (reserved=262068784, committed=20711984)
+                            (malloc=6465112 tag=Code #23987) (at peak)
+                            (mmap: reserved=255602688, committed=14245888, at peak)
+                            (arena=984 #1) (peak=35680 #3)
+
+-                        GC (reserved=2458054, committed=2458054)
+                            (malloc=4550 tag=GC #54) (peak=5270 #66)
+=== NMT: aot-cache ===
+Native Memory Tracking:
+
+Total: reserved=2288520575, committed=873422207
+       malloc: 37592447 #77466, peak=50657153 #71737
+       mmap:   reserved=2250928128, committed=835829760
+
+-                 Java Heap (reserved=752877568, committed=752877568)
+                            (mmap: reserved=752877568, committed=752877568, at peak)
+
+-                     Class (reserved=1074349982, committed=1197982)
+                            (classes #10825)
+                            (  instance classes #10088, array classes #737)
+                            (malloc=608158 tag=Class #17138) (peak=608518 #17052)
+                            (mmap: reserved=1073741824, committed=589824, at peak)
+                            (  Metadata:   )
+                            (    reserved=67108864, committed=4980736)
+                            (    used=4790800)
+                            (    waste=189936 =3.81%)
+                            (  Class space:)
+                            (    reserved=1073741824, committed=589824)
+                            (    used=427000)
+                            (    waste=162824 =27.61%)
+
+-                    Thread (reserved=31393488, committed=1316560)
+                            (threads #15)
+                            (stack: reserved=31334400, committed=1257472, peak=1257472)
+                            (malloc=42288 tag=Thread #99) (peak=101112 #213)
+                            (arena=16800 #28) (peak=305352 #18)
+
+-                      Code (reserved=261239064, committed=15757592)
+                            (malloc=4980032 tag=Code #23746) (at peak)
+                            (mmap: reserved=256258048, committed=10776576, at peak)
+                            (arena=984 #1) (peak=34696 #2)
+
+-                        GC (reserved=2458054, committed=2458054)
+                            (malloc=4550 tag=GC #54) (peak=5270 #66)

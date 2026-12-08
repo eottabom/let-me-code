@@ -1,0 +1,58 @@
+[0.011s][info][cds] trying to map /opt/java/openjdk/lib/server/classes.jsa
+[0.011s][info][cds] Opened shared archive file /opt/java/openjdk/lib/server/classes.jsa.
+[0.011s][info][cds] The shared archive file was created with UseCompressedOops = 1, UseCompressedClassPointers = 1, UseCompactObjectHeaders = 0
+[0.011s][info][cds] Core region alignment: 65536
+[0.011s][info][cds] trying to map application.jsa
+[0.012s][info][cds] Opened shared archive file application.jsa.
+[0.012s][info][cds] The shared archive file was created with UseCompressedOops = 1, UseCompressedClassPointers = 1, UseCompactObjectHeaders = 0
+[0.012s][info][cds] ArchiveRelocationMode: 1
+[0.012s][info][cds] ArchiveRelocationMode == 1: always map archive(s) at an alternative address
+[0.012s][info][cds] Try to map archive(s) at an alternative address
+[0.012s][info][cds] Reserved archive_space_rs [0x00007fe000000000 - 0x00007fe004000000] (67108864) bytes (includes protection zone)
+[0.012s][info][cds] Reserved class_space_rs   [0x00007fe004000000 - 0x00007fe044000000] (1073741824) bytes
+[0.012s][info][cds] Mapped static  region #0 at base 0x00007fe000010000 top 0x00007fe0004c0000 (ReadWrite)
+[0.012s][info][cds] Mapped static  region #1 at base 0x00007fe0004c0000 top 0x00007fe000cb0000 (ReadOnly)
+[0.012s][info][cds] Mapped static  region #2 at base 0x0000ffffa13e8000 top 0x0000ffffa1418000 (Bitmap)
+[0.032s][info][cds] archived module property jdk.module.main: (null)
+[0.032s][info][cds] archived module property jdk.module.addexports: (null)
+[0.032s][info][cds] archived module property jdk.module.addmods: (null)
+[0.032s][info][cds] archived module property jdk.module.enable.native.access: (null)
+[0.032s][info][cds] archived module property jdk.module.addopens: (null)
+[0.032s][info][cds] archived module property jdk.module.addreads: (null)
+[0.032s][info][cds] optimized module handling: enabled
+[0.032s][info][cds] full module graph: enabled
+[0.032s][info][cds] Mapped dynamic region #0 at base 0x00007fe000cb0000 top 0x00007fe001cf0000 (ReadWrite)
+[0.032s][info][cds] Mapped dynamic region #1 at base 0x00007fe001cf0000 top 0x00007fe003740000 (ReadOnly)
+[0.033s][info][cds] Mapped dynamic region #2 at base 0x0000ffffa0d1e000 top 0x0000ffffa0dbe000 (Bitmap)
+[0.253s][info][cds] CDS archive was created with max heap size = 3924M, and the following configuration:
+[0.253s][info][cds]     narrow_klass_base at mapping start address, narrow_klass_pointer_bits = 32, narrow_klass_shift = 0
+[0.253s][info][cds]     narrow_oop_mode = 0, narrow_oop_base = 0x0000000000000000, narrow_oop_shift = 0
+[0.253s][info][cds] The current max heap size = 718M, G1HeapRegion::GrainBytes = 0
+[0.253s][info][cds]     narrow_klass_base = 0x00007fe000000000, arrow_klass_pointer_bits = 32, narrow_klass_shift = 0
+[0.253s][info][cds]     narrow_oop_mode = 0, narrow_oop_base = 0x0000000000000000, narrow_oop_shift = 0
+[0.253s][info][cds]     heap range = [0x00000000d3200000 - 0x0000000100000000]
+[0.255s][info][cds] use_full_module_graph = true; java.base = 0x00007fe0004b6100
+[0.255s][info][cds] Unmapping region #2 at base 0x0000ffffa13e8000 (Bitmap)
+[0.255s][info][cds] Unmapping region #2 at base 0x0000ffffa0d1e000 (Bitmap)
+[timeline] +   736ms main                     ApplicationStartingEvent
+[timeline] +  1066ms main                     ApplicationEnvironmentPreparedEvent
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+[timeline] +  1096ms main                     ApplicationContextInitializedEvent
+2026-12-08T10:23:39.193Z  INFO 1 --- [spring-boot-startup] [           main] c.e.l.e.startup.StartupApplication       : Starting StartupApplication v0.0.1-SNAPSHOT using Java 25.0.4 with PID 1 (/application/application.jar started by root in /application)
+2026-12-08T10:23:39.197Z  INFO 1 --- [spring-boot-startup] [           main] c.e.l.e.startup.StartupApplication       : No active profile set, falling back to 1 default profile: "default"
+[timeline] +  1180ms main                     ApplicationPreparedEvent
+2026-12-08T10:23:40.933Z  INFO 1 --- [spring-boot-startup] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-08T10:23:40.945Z  INFO 1 --- [spring-boot-startup] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T10:23:40.945Z  INFO 1 --- [spring-boot-startup] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-08T10:23:40.961Z  INFO 1 --- [spring-boot-startup] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1686 ms
+2026-12-08T10:23:41.185Z DEBUG 1 --- [spring-boot-startup] [           main] com.zaxxer.hikari.util.UtilityElf        : Class com.mysql.cj.jdbc.Driver found in Thread context class loader jdk.internal.loader.ClassLoaders$AppClassLoader@7344699f
+2026-12-08T10:23:41.836Z  INFO 1 --- [spring-boot-startup] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'

@@ -1,0 +1,18 @@
+FROM eclipse-temurin:25-jre AS extractor
+
+WORKDIR /build
+COPY app-0.0.1-SNAPSHOT.jar application.jar
+RUN java -Djarmode=tools -jar application.jar extract --destination /extracted
+
+FROM eclipse-temurin:25-jre
+
+WORKDIR /application
+COPY --from=extractor /extracted/ ./
+
+# 이미지 빌드 중 앱을 실행해 JVM AOT 캐시를 만든다.
+RUN java -XX:AOTCacheOutput=application.aot \
+    -Dspring.context.exit=onRefresh \
+    -jar application.jar
+
+EXPOSE 8080
+ENTRYPOINT ["java", "-Xlog:aot=info", "-XX:AOTCache=application.aot", "-jar", "application.jar"]

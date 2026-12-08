@@ -1,0 +1,56 @@
+[0.013s][info][aot] trying to map application.aot
+[0.014s][info][aot] Opened AOT cache application.aot.
+[0.014s][info][aot] The AOT cache was created with UseCompressedOops = 1, UseCompressedClassPointers = 1, UseCompactObjectHeaders = 0
+[0.014s][info][aot] Core region alignment: 65536
+[0.014s][info][aot] ArchiveRelocationMode: 1
+[0.014s][info][aot] ArchiveRelocationMode == 1: always map archive(s) at an alternative address
+[0.014s][info][aot] Try to map archive(s) at an alternative address
+[0.014s][info][aot] Reserved archive_space_rs [0x000000e000000000 - 0x000000e004000000] (67108864) bytes (includes protection zone)
+[0.014s][info][aot] Reserved class_space_rs   [0x000000e004000000 - 0x000000e044000000] (1073741824) bytes
+[0.014s][info][aot] Mapped static  region #0 at base 0x000000e000010000 top 0x000000e0018f0000 (ReadWrite)
+[0.014s][info][aot] Mapped static  region #1 at base 0x000000e0018f0000 top 0x000000e003bd0000 (ReadOnly)
+[0.014s][info][aot] Mapped static  region #2 at base 0x0000ffffac118000 top 0x0000ffffac1f8000 (Bitmap)
+[0.242s][info][aot] archived module property jdk.module.main: (null)
+[0.242s][info][aot] archived module property jdk.module.addexports: (null)
+[0.242s][info][aot] archived module property jdk.module.addmods: (null)
+[0.242s][info][aot] archived module property jdk.module.enable.native.access: (null)
+[0.242s][info][aot] archived module property jdk.module.addopens: (null)
+[0.242s][info][aot] archived module property jdk.module.addreads: (null)
+[0.242s][info][aot] optimized module handling: enabled
+[0.242s][info][aot] full module graph: enabled
+[0.242s][info][aot] CDS archive was created with max heap size = 718M, and the following configuration:
+[0.242s][info][aot]     narrow_klass_base at mapping start address, narrow_klass_pointer_bits = 32, narrow_klass_shift = 0
+[0.242s][info][aot]     narrow_oop_mode = 0, narrow_oop_base = 0x0000000000000000, narrow_oop_shift = 0
+[0.242s][info][aot] The current max heap size = 718M, G1HeapRegion::GrainBytes = 0
+[0.242s][info][aot]     narrow_klass_base = 0x000000e000000000, arrow_klass_pointer_bits = 32, narrow_klass_shift = 0
+[0.242s][info][aot]     narrow_oop_mode = 0, narrow_oop_base = 0x0000000000000000, narrow_oop_shift = 0
+[0.242s][info][aot]     heap range = [0x00000000d3200000 - 0x0000000100000000]
+[0.247s][info][aot] Loaded heap    region #3 at base 0x00000000e2150000 top 0x00000000e249d6e8 size 3462888 delta 250937344
+[0.247s][info][aot] initial optimized module handling: enabled
+[0.247s][info][aot] initial full module graph: enabled
+[0.248s][info][aot] use_full_module_graph = true; java.base = 0x000000e0018e4a88
+[0.249s][info][aot] Mapped static  region #4 at base 0x0000ffffac098000 top 0x0000ffffac118000 (Code)
+[0.249s][info][aot] Unmapping region #2 at base 0x0000ffffac118000 (Bitmap)
+[0.249s][info][aot] Using AOT-linked classes: true (static archive: has aot-linked classes)
+[timeline] +   827ms main                     ApplicationStartingEvent
+[timeline] +  1014ms main                     ApplicationEnvironmentPreparedEvent
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+[timeline] +  1040ms main                     ApplicationContextInitializedEvent
+2026-12-08T10:23:43.831Z  INFO 1 --- [spring-boot-startup] [           main] c.e.l.e.startup.StartupApplication       : Starting StartupApplication v0.0.1-SNAPSHOT using Java 25.0.4 with PID 1 (/application/application.jar started by root in /application)
+2026-12-08T10:23:43.831Z  INFO 1 --- [spring-boot-startup] [           main] c.e.l.e.startup.StartupApplication       : No active profile set, falling back to 1 default profile: "default"
+[timeline] +  1124ms main                     ApplicationPreparedEvent
+2026-12-08T10:23:45.090Z  INFO 1 --- [spring-boot-startup] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-08T10:23:45.103Z  INFO 1 --- [spring-boot-startup] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T10:23:45.103Z  INFO 1 --- [spring-boot-startup] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-08T10:23:45.111Z  INFO 1 --- [spring-boot-startup] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1206 ms
+2026-12-08T10:23:45.220Z DEBUG 1 --- [spring-boot-startup] [           main] com.zaxxer.hikari.util.UtilityElf        : Class com.mysql.cj.jdbc.Driver found in Thread context class loader jdk.internal.loader.ClassLoaders$AppClassLoader@7adf9f5f
+2026-12-08T10:23:45.680Z  INFO 1 --- [spring-boot-startup] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'

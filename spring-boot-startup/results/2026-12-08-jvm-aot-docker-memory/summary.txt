@@ -1,0 +1,81 @@
+
+[19:23:09] JAR SHA-256: 37b2b8f02f43a246ad45e8c95396ec3179e1f4d841b45a36e2de2cdc93edbab4
+
+[19:23:11] 컨테이너 제한: 1 GiB, 시작/최대 힙: 제한의 70%
+InitialHeapSize 752877568
+MaxHeapSize 752877568
+SoftMaxHeapSize 752877568
+
+[19:23:46] 조건별 첫 실행을 제외하고 Ready 로그 0.5초 뒤 프로세스 및 컨테이너 메모리 측정
+
+[19:24:07] default 1/10: process=294548 KiB, container=305680384 B
+
+[19:24:12] appcds 1/10: process=333732 KiB, container=369225728 B
+
+[19:24:16] aotcache 1/10: process=296608 KiB, container=350289920 B
+
+[19:24:21] appcds 2/10: process=349240 KiB, container=384688128 B
+
+[19:24:28] aotcache 2/10: process=292656 KiB, container=322011136 B
+
+[19:24:33] default 2/10: process=303752 KiB, container=315031552 B
+
+[19:24:38] aotcache 3/10: process=286644 KiB, container=340754432 B
+
+[19:24:44] default 3/10: process=293728 KiB, container=305184768 B
+
+[19:24:48] appcds 3/10: process=315388 KiB, container=350498816 B
+
+[19:24:53] default 4/10: process=311512 KiB, container=322605056 B
+
+[19:24:57] appcds 4/10: process=349028 KiB, container=384696320 B
+
+[19:25:00] aotcache 4/10: process=299976 KiB, container=353361920 B
+
+[19:25:04] appcds 5/10: process=322004 KiB, container=357232640 B
+
+[19:25:08] aotcache 5/10: process=291232 KiB, container=344932352 B
+
+[19:25:14] default 5/10: process=291000 KiB, container=301993984 B
+
+[19:25:20] aotcache 6/10: process=276364 KiB, container=329527296 B
+
+[19:25:26] default 6/10: process=300228 KiB, container=311242752 B
+
+[19:25:31] appcds 6/10: process=354492 KiB, container=390549504 B
+
+[19:25:35] default 7/10: process=298628 KiB, container=309882880 B
+
+[19:25:40] appcds 7/10: process=340352 KiB, container=376053760 B
+
+[19:25:44] aotcache 7/10: process=277848 KiB, container=331227136 B
+
+[19:25:48] appcds 8/10: process=346800 KiB, container=382988288 B
+
+[19:25:53] aotcache 8/10: process=294812 KiB, container=348061696 B
+
+[19:25:59] default 8/10: process=292496 KiB, container=303812608 B
+
+[19:26:07] aotcache 9/10: process=288092 KiB, container=341426176 B
+
+[19:26:15] default 9/10: process=288368 KiB, container=299110400 B
+
+[19:26:21] appcds 9/10: process=344184 KiB, container=379564032 B
+
+[19:26:30] default 10/10: process=311588 KiB, container=322613248 B
+
+[19:26:47] appcds 10/10: process=343980 KiB, container=379543552 B
+
+[19:26:57] aotcache 10/10: process=295196 KiB, container=348975104 B
+
+[19:26:58] Ready 직후 프로세스 메모리 (MiB)
+지표          n       중앙값        최소        최대
+default    10    289.64    281.61    304.29
+appcds     10    336.02    308.00    346.18
+aotcache   10    285.10    269.89    292.94
+
+[19:26:58] Ready 직후 컨테이너 메모리 (MiB)
+지표          n       중앙값        최소        최대
+default    10    293.52    285.25    307.67
+appcds     10    361.97    334.26    372.46
+aotcache   10    327.28    307.09    336.99

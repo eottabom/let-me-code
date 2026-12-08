@@ -1,0 +1,59 @@
+[warmup] default-cds | rss= 318.9 | cur= 299.8 | anon= 295.7 | file=  0.0 (act= 0.0, inact= 0.0)
+[warmup] appcds      | rss= 337.1 | cur= 311.9 | anon= 307.7 | file=  0.0 (act= 0.0, inact= 0.0)
+[warmup] aot-cache   | rss= 268.2 | cur= 241.0 | anon= 236.9 | file=  0.0 (act= 0.0, inact= 0.0)
+[r01] appcds      | rss= 319.0 | cur= 293.8 | anon= 289.6 | file=  0.0 (act= 0.0, inact= 0.0)
+[r01] aot-cache   | rss= 272.0 | cur= 244.5 | anon= 240.7 | file=  0.0 (act= 0.0, inact= 0.0)
+[r01] default-cds | rss= 303.5 | cur= 284.4 | anon= 280.3 | file=  0.0 (act= 0.0, inact= 0.0)
+[r02] aot-cache   | rss= 267.0 | cur= 239.8 | anon= 235.7 | file=  0.0 (act= 0.0, inact= 0.0)
+[r02] default-cds | rss= 289.2 | cur= 270.0 | anon= 265.9 | file=  0.0 (act= 0.0, inact= 0.0)
+[r02] appcds      | rss= 335.4 | cur= 310.3 | anon= 306.1 | file=  0.1 (act= 0.0, inact= 0.0)
+[r03] default-cds | rss= 296.8 | cur= 277.6 | anon= 273.6 | file=  0.0 (act= 0.0, inact= 0.0)
+[r03] appcds      | rss= 343.2 | cur= 318.1 | anon= 313.9 | file=  0.0 (act= 0.0, inact= 0.0)
+[r03] aot-cache   | rss= 274.1 | cur= 246.7 | anon= 242.8 | file=  0.0 (act= 0.0, inact= 0.0)
+[r04] appcds      | rss= 315.2 | cur= 290.0 | anon= 285.8 | file=  0.0 (act= 0.0, inact= 0.0)
+[r04] aot-cache   | rss= 264.2 | cur= 237.0 | anon= 232.9 | file=  0.0 (act= 0.0, inact= 0.0)
+[r04] default-cds | rss= 287.6 | cur= 268.4 | anon= 264.4 | file=  0.0 (act= 0.0, inact= 0.0)
+[r05] aot-cache   | rss= 277.0 | cur= 249.9 | anon= 245.7 | file=  0.0 (act= 0.0, inact= 0.0)
+[r05] default-cds | rss= 290.0 | cur= 271.0 | anon= 266.8 | file=  0.0 (act= 0.0, inact= 0.0)
+[r05] appcds      | rss= 333.1 | cur= 307.9 | anon= 303.8 | file=  0.0 (act= 0.0, inact= 0.0)
+[r06] default-cds | rss= 300.7 | cur= 281.5 | anon= 277.4 | file=  0.0 (act= 0.0, inact= 0.0)
+[r06] appcds      | rss= 309.3 | cur= 284.1 | anon= 280.0 | file=  0.0 (act= 0.0, inact= 0.0)
+[r06] aot-cache   | rss= 259.8 | cur= 232.6 | anon= 228.5 | file=  0.0 (act= 0.0, inact= 0.0)
+[r07] appcds      | rss= 320.8 | cur= 295.6 | anon= 291.4 | file=  0.0 (act= 0.0, inact= 0.0)
+[r07] aot-cache   | rss= 262.1 | cur= 234.8 | anon= 230.8 | file=  0.0 (act= 0.0, inact= 0.0)
+[r07] default-cds | rss= 300.0 | cur= 280.9 | anon= 276.8 | file=  0.0 (act= 0.0, inact= 0.0)
+[r08] aot-cache   | rss= 262.8 | cur= 235.7 | anon= 231.5 | file=  0.0 (act= 0.0, inact= 0.0)
+[r08] default-cds | rss= 308.9 | cur= 289.7 | anon= 285.6 | file=  0.0 (act= 0.0, inact= 0.0)
+[r08] appcds      | rss= 341.1 | cur= 315.9 | anon= 311.7 | file=  0.0 (act= 0.0, inact= 0.0)
+[r09] default-cds | rss= 288.8 | cur= 269.7 | anon= 265.5 | file=  0.0 (act= 0.0, inact= 0.0)
+[r09] appcds      | rss= 307.1 | cur= 281.9 | anon= 277.7 | file=  0.0 (act= 0.0, inact= 0.0)
+[r09] aot-cache   | rss= 264.5 | cur= 237.3 | anon= 233.2 | file=  0.0 (act= 0.0, inact= 0.0)
+[r10] appcds      | rss= 328.1 | cur= 302.8 | anon= 298.7 | file=  0.0 (act= 0.0, inact= 0.0)
+[r10] aot-cache   | rss= 263.1 | cur= 235.8 | anon= 231.9 | file=  0.0 (act= 0.0, inact= 0.0)
+[r10] default-cds | rss= 291.9 | cur= 272.8 | anon= 268.7 | file=  0.0 (act= 0.0, inact= 0.0)
+
+=== SUMMARY (10 runs, median & min~max, MiB) ===
+
+[default-cds]
+  rss          : median= 294.4  min= 287.6  max= 308.9
+  current      : median= 275.2  min= 268.4  max= 289.7
+  anon         : median= 271.1  min= 264.4  max= 285.6
+  file         : median=   0.0  min=   0.0  max=   0.0
+  active_file  : median=   0.0  min=   0.0  max=   0.0
+  inactive_file: median=   0.0  min=   0.0  max=   0.0
+
+[appcds]
+  rss          : median= 324.4  min= 307.1  max= 343.2
+  current      : median= 299.2  min= 281.9  max= 318.1
+  anon         : median= 295.1  min= 277.7  max= 313.9
+  file         : median=   0.0  min=   0.0  max=   0.1
+  active_file  : median=   0.0  min=   0.0  max=   0.0
+  inactive_file: median=   0.0  min=   0.0  max=   0.0
+
+[aot-cache]
+  rss          : median= 264.4  min= 259.8  max= 277.0
+  current      : median= 237.2  min= 232.6  max= 249.9
+  anon         : median= 233.1  min= 228.5  max= 245.7
+  file         : median=   0.0  min=   0.0  max=   0.0
+  active_file  : median=   0.0  min=   0.0  max=   0.0
+  inactive_file: median=   0.0  min=   0.0  max=   0.0

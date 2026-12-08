@@ -1,0 +1,45 @@
+=== default-cds (spring-boot-startup-aot-cache:local -Xshare:auto) ===
+memory.current=302792704
+anon 274386944
+file 24358912
+kernel 2826240
+inactive_file 23957504
+active_file 401408
+slab 940472
+VmRSS:	  291656 kB
+Rss:              291656 kB
+Pss:              290666 kB
+Shared_Clean:       1572 kB
+Shared_Dirty:          0 kB
+Private_Clean:     22352 kB
+Private_Dirty:    267732 kB
+=== appcds (spring-boot-startup-cds:local -Xshare:on -XX:SharedArchiveFile=application.jsa) ===
+memory.current=376713216
+anon 319160320
+file 53485568
+kernel 2842624
+inactive_file 7823360
+active_file 45662208
+slab 924392
+VmRSS:	  341736 kB
+Rss:              341736 kB
+Pss:              340660 kB
+Shared_Clean:       1724 kB
+Shared_Dirty:          0 kB
+Private_Clean:     28552 kB
+Private_Dirty:    311460 kB
+=== aot-cache (spring-boot-startup-aot-cache:local -XX:AOTMode=on -XX:AOTCache=application.aot) ===
+memory.current=326447104
+anon 254730240
+file 67637248
+kernel 2867200
+inactive_file 3567616
+active_file 64069632
+slab 922584
+VmRSS:	  280808 kB
+Rss:              280808 kB
+Pss:              279736 kB
+Shared_Clean:       1720 kB
+Shared_Dirty:          0 kB
+Private_Clean:     30548 kB
+Private_Dirty:    248540 kB

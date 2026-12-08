@@ -119,6 +119,76 @@ docker run --rm --name spring-boot-startup-cds -p 18081:8080 spring-boot-startup
 
 다른 터미널에서 `curl http://localhost:18081/hello` 로 요청할 수 있다. 컨테이너 시작 로그에 `Opened shared archive file application.jsa` 가 찍히고, 뒤이어 `Unable to use shared archive` 가 나오지 않는지 확인한다. 이 Docker 예시는 동작 확인용이며, 위의 CDS 비교 수치는 macOS 에서 `11-cds.sh` 로 측정한 값이다.
 
+### JVM AOT 캐시 비교
+
+`12-jvm-aot-cache.sh` 는 같은 추출본으로 JDK 기본 CDS, AppCDS, JVM AOT 캐시를 비교한다. JDK 25 에서 `application.aot` 파일을 만든 뒤 실제로 읽히는지 확인하고, 각 조건의 첫 실행을 집계에서 뺀 다음 기본 10회씩 번갈아 측정한다. Ready 와 첫 `/hello` 요청, 반복 `/hello` 요청의 서버와 클라이언트 시간을 기록한다.
+
+```bash
+AOT_CACHE_REPEAT=10 bash spring-boot-startup/run/12-jvm-aot-cache.sh
+```
+
+결과는 `results/latest/12-jvm-aot-cache.txt` 와 `12-jvm-aot-cache.metrics.tsv` 에 남는다. 캐시 생성과 사용 여부 확인 로그도 같은 폴더에 남는다. 측정 전에 실제 측정과 같은 옵션으로 캐시를 읽는지 확인한다. JVM 기본 설정에서는 캐시를 읽지 못해도 앱이 계속 실행될 수 있으므로, 확인 로그를 함께 봐야 한다.
+
+2026-12-05 측정의 원자료와 요약은 `results/2026-12-05-jvm-aot-cache/` 에 보관한다. JVM AOT 캐시는 Ready 중앙값이 AppCDS 보다 짧았고, 첫 `/hello` 서버 처리 시간은 비슷했다. 이 수치는 같은 추출본으로 세 조건을 비교한 결과이며, 앞선 CDS 글의 별도 측정값과 절대 시간을 직접 비교하지 않는다.
+
+Ready 직후 메모리는 Docker 컨테이너에 1 GiB 제한을 걸고 따로 비교했다. `14-jvm-aot-docker-memory.sh` 는 훈련과 측정 실행 모두에 동일한 힙 옵션을 적용한다. 시작 힙과 최대 힙은 컨테이너 제한의 70%로 맞추고, 각 조건을 10회씩 번갈아 실행해 Ready 직후 프로세스와 컨테이너 전체 메모리를 기록한다. 1 GiB 와 70%는 이번 테스트 조건이다. 원자료와 측정 범위는 `results/2026-12-08-jvm-aot-docker-memory/` 에 있다.
+
+```bash
+MEMORY_REPEAT=10 bash spring-boot-startup/run/14-jvm-aot-docker-memory.sh
+```
+
+`Dockerfile.aot-cache` 는 추출한 JAR 로 이미지 빌드 중 `application.aot` 를 만들고, 컨테이너가 시작될 때 캐시를 읽는다. 아래 명령은 `spring-boot-startup/app` 디렉터리에서 실행한다.
+
+```bash
+../../gradlew bootJar
+docker build -f ../Dockerfile.aot-cache \
+  -t spring-boot-startup-aot-cache:local build/libs
+docker run --rm --name spring-boot-startup-aot-cache -p 18082:8080 spring-boot-startup-aot-cache:local
+```
+
+다른 터미널에서 `curl http://localhost:18082/hello` 로 요청할 수 있다. 컨테이너 시작 로그의 `Opened AOT cache application.aot` 로 캐시가 실제로 사용됐는지 확인한다. 이미지 빌드 중 실행하는 앱이 DB 나 Redis 에 연결한다면, 캐시 생성 단계에서 그 의존성이 필요할 수 있다.
+
+Buildpacks 를 쓴다면 Spring Boot Gradle 플러그인에 JDK 25 와 AOT 캐시 생성 옵션을 전달한다. Dockerfile 없이 이미지 빌드 중 캐시를 만들고 실행 옵션을 설정한다.
+
+```bash
+../../gradlew bootBuildImage \
+  --imageName=spring-boot-startup-aot-cache:buildpack \
+  --environment BP_JVM_VERSION=25 \
+  --environment BP_JVM_AOTCACHE_ENABLED=true
+docker run --rm --name spring-boot-startup-aot-buildpack \
+  -p 18083:8080 spring-boot-startup-aot-cache:buildpack
+```
+
+Buildpacks 빌드 로그에서 `onRefresh` 기록 실행, `application.aot` 생성, Spring AOT 비활성화를 확인했다. 생성된 이미지는 JVM AOT 캐시 실행 옵션을 자동으로 넣었고 `/hello` 요청에 정상 응답했다. 앱을 업데이트하면 이미지를 다시 빌드해 해당 앱의 캐시를 새로 만들어야 한다. 빌드 중 외부 서비스에 연결해야 하는 앱이라면 기록 실행용 설정을 따로 준비한다. 이 이미지는 동작 확인용이며, 위 Ready 측정값은 macOS 의 별도 실행 결과다.
+
+- [Spring Boot 4.1 - AOT Cache](https://docs.spring.io/spring-boot/4.1/reference/packaging/aot-cache.html)
+- [Spring Boot 4.1 - Buildpacks 로 AOT 캐시 만들기](https://docs.spring.io/spring-boot/4.1/how-to/aot-cache.html)
+- [Spring Boot 4.1 - Gradle 이미지 빌드 옵션](https://docs.spring.io/spring-boot/4.1/gradle-plugin/packaging-oci-image.html)
+- [Java SE 25 - Ahead-of-Time Cache](https://docs.oracle.com/en/java/javase/25/docs/specs/man/java.html#ahead-of-time-cache)
+
+### Spring AOT 와 CRaC 비교
+
+`app/build.gradle` 의 `org.springframework.boot.aot` 플러그인은 AOT 초기화 코드를 JAR 에 포함한다. `09-spring-aot.sh` 는 같은 JAR 을 일반 모드와 `spring.aot.enabled=true` 모드로 번갈아 띄워, Started, Ready, 각 API 의 첫 요청과 반복 요청 시간을 비교한다. MySQL 은 `00-setup.sh` 로 준비하고, 외부 API 스텁은 비교 스크립트가 실행하는 동안 직접 띄운다.
+
+```bash
+bash spring-boot-startup/run/00-setup.sh
+REPEAT=5 bash spring-boot-startup/run/09-spring-aot.sh
+```
+
+`10-crac.sh` 는 Linux ARM64 의 Azul Zulu 25 CRaC 이미지를 사용한다. Spring 컨텍스트가 새로고침된 시점에 checkpoint 를 만든 뒤, 같은 이미지에서 일반 시작과 복원 시작을 번갈아 비교한다. 측정한 Ready 시간에는 `docker run` 과 호스트에서 readiness 200 을 확인하기까지의 시간이 들어간다. 첫 `/hello` 와 `/users/1` 은 Ready 뒤에 따로 요청한다.
+
+```bash
+CRAC_REPEAT=3 bash spring-boot-startup/run/10-crac.sh
+```
+
+두 스크립트의 요약과 원본은 `spring-boot-startup/results/latest/` 에 남으며 Git 에는 포함되지 않는다. CRaC 의 `onRefresh` checkpoint 는 첫 HTTP 요청이나 DB 연결을 예열한 스냅샷이 아니므로, 복원 후 첫 요청 비용은 따로 해석해야 한다. checkpoint 파일에는 JVM 이 본 설정과 데이터가 담길 수 있어서 실제 서비스의 비밀값을 넣은 채 공유하면 안 된다. CRaC 의 일반 시작과 복원 시작은 모두 컨테이너 안의 Zulu 25.0.5.1 로 측정하며, macOS 의 Temurin 25.0.4.1 로 잰 AOT 수치와 직접 비교하지 않는다. x64 환경에서는 `Dockerfile.crac` 의 ARM64 이미지 태그를 해당 아키텍처의 CRaC 태그로 바꿔야 한다.
+
+2026-12-02 실행의 지표별 원본과 요약은 `results/2026-12-02-aot-crac/` 에 보관한다. 이 실행에서 Spring AOT 는 Ready 중앙값을 2,041ms 에서 1,705ms 로 줄였지만 첫 `/hello` 시간은 4.42ms 와 5.01ms 였다. 별도의 Linux 컨테이너 실험에서 CRaC 복원의 Ready 중앙값은 916ms, 일반 시작은 3,623ms 였고, 첫 DB 요청은 복원 후에도 300ms 안팎으로 남았다. 각 수치는 해당 환경과 반복 횟수에 한정된다.
+
+- [Spring Boot 4.1 - JVM 에서 Spring AOT 실행](https://docs.spring.io/spring-boot/4.1/reference/packaging/aot.html)
+- [Spring Framework 7.0 - JVM Checkpoint Restore](https://docs.spring.io/spring/reference/7.0/integration/checkpoint-restore.html)
+- [Azul - Docker 에서 CRaC 실행](https://docs.azul.com/crac/deployment/docker-container.html)
+
 ### 주의
 
 - 같은 설정이어도 Started 시간이 실행마다 1.6초에서 2.1초 사이로 달라집니다. 실험끼리 수치가 조금씩 다른 것은 이 때문입니다.

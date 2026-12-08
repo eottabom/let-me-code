@@ -1,0 +1,270 @@
+default Started 로그 (애플리케이션)	2044
+default Started 로그 (JVM 포함)	2277
+default Ready (JVM 포함)	2336
+default /hello 서버 1번째	5.76
+default /hello 서버 2~10번째	0.86
+default /hello 서버 11번째 이후	0.49
+default /hello 클라이언트 1번째	8.42
+default /hello 클라이언트 2~10번째	1.84
+default /hello 클라이언트 11번째 이후	1.07
+appcds Started 로그 (애플리케이션)	1486
+appcds Started 로그 (JVM 포함)	1657
+appcds Ready (JVM 포함)	1714
+appcds /hello 서버 1번째	6.04
+appcds /hello 서버 2~10번째	0.89
+appcds /hello 서버 11번째 이후	0.61
+appcds /hello 클라이언트 1번째	9.31
+appcds /hello 클라이언트 2~10번째	2.05
+appcds /hello 클라이언트 11번째 이후	1.36
+aotcache Started 로그 (애플리케이션)	844
+aotcache Started 로그 (JVM 포함)	1006
+aotcache Ready (JVM 포함)	1058
+aotcache /hello 서버 1번째	5.62
+aotcache /hello 서버 2~10번째	0.73
+aotcache /hello 서버 11번째 이후	0.49
+aotcache /hello 클라이언트 1번째	7.46
+aotcache /hello 클라이언트 2~10번째	1.65
+aotcache /hello 클라이언트 11번째 이후	1.08
+appcds Started 로그 (애플리케이션)	1376
+appcds Started 로그 (JVM 포함)	1526
+appcds Ready (JVM 포함)	1599
+appcds /hello 서버 1번째	6.38
+appcds /hello 서버 2~10번째	0.75
+appcds /hello 서버 11번째 이후	0.54
+appcds /hello 클라이언트 1번째	8.37
+appcds /hello 클라이언트 2~10번째	1.86
+appcds /hello 클라이언트 11번째 이후	1.17
+aotcache Started 로그 (애플리케이션)	905
+aotcache Started 로그 (JVM 포함)	1092
+aotcache Ready (JVM 포함)	1151
+aotcache /hello 서버 1번째	7.03
+aotcache /hello 서버 2~10번째	0.78
+aotcache /hello 서버 11번째 이후	0.49
+aotcache /hello 클라이언트 1번째	8.94
+aotcache /hello 클라이언트 2~10번째	1.60
+aotcache /hello 클라이언트 11번째 이후	1.11
+default Started 로그 (애플리케이션)	2585
+default Started 로그 (JVM 포함)	2917
+default Ready (JVM 포함)	2975
+default /hello 서버 1번째	3.93
+default /hello 서버 2~10번째	0.84
+default /hello 서버 11번째 이후	0.53
+default /hello 클라이언트 1번째	6.28
+default /hello 클라이언트 2~10번째	1.79
+default /hello 클라이언트 11번째 이후	1.17
+aotcache Started 로그 (애플리케이션)	874
+aotcache Started 로그 (JVM 포함)	1040
+aotcache Ready (JVM 포함)	1098
+aotcache /hello 서버 1번째	7.40
+aotcache /hello 서버 2~10번째	0.83
+aotcache /hello 서버 11번째 이후	0.57
+aotcache /hello 클라이언트 1번째	9.83
+aotcache /hello 클라이언트 2~10번째	1.81
+aotcache /hello 클라이언트 11번째 이후	1.23
+default Started 로그 (애플리케이션)	1954
+default Started 로그 (JVM 포함)	2192
+default Ready (JVM 포함)	2249
+default /hello 서버 1번째	4.92
+default /hello 서버 2~10번째	0.65
+default /hello 서버 11번째 이후	0.51
+default /hello 클라이언트 1번째	6.92
+default /hello 클라이언트 2~10번째	1.37
+default /hello 클라이언트 11번째 이후	1.14
+appcds Started 로그 (애플리케이션)	1433
+appcds Started 로그 (JVM 포함)	1614
+appcds Ready (JVM 포함)	1672
+appcds /hello 서버 1번째	6.20
+appcds /hello 서버 2~10번째	0.85
+appcds /hello 서버 11번째 이후	0.55
+appcds /hello 클라이언트 1번째	10.70
+appcds /hello 클라이언트 2~10번째	1.87
+appcds /hello 클라이언트 11번째 이후	1.20
+default Started 로그 (애플리케이션)	1771
+default Started 로그 (JVM 포함)	1983
+default Ready (JVM 포함)	2032
+default /hello 서버 1번째	4.11
+default /hello 서버 2~10번째	0.68
+default /hello 서버 11번째 이후	0.46
+default /hello 클라이언트 1번째	8.62
+default /hello 클라이언트 2~10번째	1.56
+default /hello 클라이언트 11번째 이후	1.01
+appcds Started 로그 (애플리케이션)	1263
+appcds Started 로그 (JVM 포함)	1392
+appcds Ready (JVM 포함)	1460
+appcds /hello 서버 1번째	4.89
+appcds /hello 서버 2~10번째	0.75
+appcds /hello 서버 11번째 이후	0.61
+appcds /hello 클라이언트 1번째	7.48
+appcds /hello 클라이언트 2~10번째	2.04
+appcds /hello 클라이언트 11번째 이후	1.35
+aotcache Started 로그 (애플리케이션)	873
+aotcache Started 로그 (JVM 포함)	1098
+aotcache Ready (JVM 포함)	1149
+aotcache /hello 서버 1번째	4.27
+aotcache /hello 서버 2~10번째	0.76
+aotcache /hello 서버 11번째 이후	0.55
+aotcache /hello 클라이언트 1번째	6.63
+aotcache /hello 클라이언트 2~10번째	1.72
+aotcache /hello 클라이언트 11번째 이후	1.19
+appcds Started 로그 (애플리케이션)	1452
+appcds Started 로그 (JVM 포함)	1593
+appcds Ready (JVM 포함)	1650
+appcds /hello 서버 1번째	9.46
+appcds /hello 서버 2~10번째	1.02
+appcds /hello 서버 11번째 이후	0.54
+appcds /hello 클라이언트 1번째	13.03
+appcds /hello 클라이언트 2~10번째	2.36
+appcds /hello 클라이언트 11번째 이후	1.14
+aotcache Started 로그 (애플리케이션)	875
+aotcache Started 로그 (JVM 포함)	1029
+aotcache Ready (JVM 포함)	1083
+aotcache /hello 서버 1번째	4.82
+aotcache /hello 서버 2~10번째	0.74
+aotcache /hello 서버 11번째 이후	0.49
+aotcache /hello 클라이언트 1번째	6.66
+aotcache /hello 클라이언트 2~10번째	1.58
+aotcache /hello 클라이언트 11번째 이후	1.08
+default Started 로그 (애플리케이션)	2189
+default Started 로그 (JVM 포함)	2435
+default Ready (JVM 포함)	2505
+default /hello 서버 1번째	5.60
+default /hello 서버 2~10번째	1.18
+default /hello 서버 11번째 이후	0.54
+default /hello 클라이언트 1번째	7.60
+default /hello 클라이언트 2~10번째	2.43
+default /hello 클라이언트 11번째 이후	1.17
+aotcache Started 로그 (애플리케이션)	777
+aotcache Started 로그 (JVM 포함)	965
+aotcache Ready (JVM 포함)	1026
+aotcache /hello 서버 1번째	5.76
+aotcache /hello 서버 2~10번째	0.67
+aotcache /hello 서버 11번째 이후	0.53
+aotcache /hello 클라이언트 1번째	8.36
+aotcache /hello 클라이언트 2~10번째	1.69
+aotcache /hello 클라이언트 11번째 이후	1.14
+default Started 로그 (애플리케이션)	2999
+default Started 로그 (JVM 포함)	3299
+default Ready (JVM 포함)	3368
+default /hello 서버 1번째	14.76
+default /hello 서버 2~10번째	0.98
+default /hello 서버 11번째 이후	0.53
+default /hello 클라이언트 1번째	19.65
+default /hello 클라이언트 2~10번째	2.79
+default /hello 클라이언트 11번째 이후	1.21
+appcds Started 로그 (애플리케이션)	1422
+appcds Started 로그 (JVM 포함)	1625
+appcds Ready (JVM 포함)	1681
+appcds /hello 서버 1번째	4.24
+appcds /hello 서버 2~10번째	0.79
+appcds /hello 서버 11번째 이후	0.55
+appcds /hello 클라이언트 1번째	6.38
+appcds /hello 클라이언트 2~10번째	1.63
+appcds /hello 클라이언트 11번째 이후	1.21
+default Started 로그 (애플리케이션)	2111
+default Started 로그 (JVM 포함)	2345
+default Ready (JVM 포함)	2404
+default /hello 서버 1번째	6.40
+default /hello 서버 2~10번째	0.77
+default /hello 서버 11번째 이후	0.45
+default /hello 클라이언트 1번째	8.70
+default /hello 클라이언트 2~10번째	1.52
+default /hello 클라이언트 11번째 이후	1.03
+appcds Started 로그 (애플리케이션)	1378
+appcds Started 로그 (JVM 포함)	1528
+appcds Ready (JVM 포함)	1674
+appcds /hello 서버 1번째	5.30
+appcds /hello 서버 2~10번째	0.78
+appcds /hello 서버 11번째 이후	0.55
+appcds /hello 클라이언트 1번째	8.53
+appcds /hello 클라이언트 2~10번째	1.80
+appcds /hello 클라이언트 11번째 이후	1.23
+aotcache Started 로그 (애플리케이션)	876
+aotcache Started 로그 (JVM 포함)	1099
+aotcache Ready (JVM 포함)	1158
+aotcache /hello 서버 1번째	4.81
+aotcache /hello 서버 2~10번째	0.65
+aotcache /hello 서버 11번째 이후	0.47
+aotcache /hello 클라이언트 1번째	7.33
+aotcache /hello 클라이언트 2~10번째	1.52
+aotcache /hello 클라이언트 11번째 이후	1.04
+appcds Started 로그 (애플리케이션)	1246
+appcds Started 로그 (JVM 포함)	1382
+appcds Ready (JVM 포함)	1430
+appcds /hello 서버 1번째	5.03
+appcds /hello 서버 2~10번째	0.74
+appcds /hello 서버 11번째 이후	0.52
+appcds /hello 클라이언트 1번째	7.69
+appcds /hello 클라이언트 2~10번째	1.51
+appcds /hello 클라이언트 11번째 이후	1.14
+aotcache Started 로그 (애플리케이션)	709
+aotcache Started 로그 (JVM 포함)	854
+aotcache Ready (JVM 포함)	897
+aotcache /hello 서버 1번째	7.04
+aotcache /hello 서버 2~10번째	0.92
+aotcache /hello 서버 11번째 이후	0.63
+aotcache /hello 클라이언트 1번째	9.92
+aotcache /hello 클라이언트 2~10번째	1.90
+aotcache /hello 클라이언트 11번째 이후	1.40
+default Started 로그 (애플리케이션)	2031
+default Started 로그 (JVM 포함)	2245
+default Ready (JVM 포함)	2310
+default /hello 서버 1번째	4.38
+default /hello 서버 2~10번째	0.71
+default /hello 서버 11번째 이후	0.47
+default /hello 클라이언트 1번째	6.28
+default /hello 클라이언트 2~10번째	1.47
+default /hello 클라이언트 11번째 이후	1.03
+aotcache Started 로그 (애플리케이션)	724
+aotcache Started 로그 (JVM 포함)	865
+aotcache Ready (JVM 포함)	921
+aotcache /hello 서버 1번째	6.11
+aotcache /hello 서버 2~10번째	0.82
+aotcache /hello 서버 11번째 이후	0.62
+aotcache /hello 클라이언트 1번째	8.97
+aotcache /hello 클라이언트 2~10번째	1.66
+aotcache /hello 클라이언트 11번째 이후	1.37
+default Started 로그 (애플리케이션)	1947
+default Started 로그 (JVM 포함)	2159
+default Ready (JVM 포함)	2214
+default /hello 서버 1번째	4.96
+default /hello 서버 2~10번째	0.71
+default /hello 서버 11번째 이후	0.46
+default /hello 클라이언트 1번째	6.90
+default /hello 클라이언트 2~10번째	1.62
+default /hello 클라이언트 11번째 이후	1.05
+appcds Started 로그 (애플리케이션)	1312
+appcds Started 로그 (JVM 포함)	1497
+appcds Ready (JVM 포함)	1547
+appcds /hello 서버 1번째	7.77
+appcds /hello 서버 2~10번째	0.77
+appcds /hello 서버 11번째 이후	0.63
+appcds /hello 클라이언트 1번째	15.25
+appcds /hello 클라이언트 2~10번째	1.59
+appcds /hello 클라이언트 11번째 이후	1.38
+default Started 로그 (애플리케이션)	2319
+default Started 로그 (JVM 포함)	2517
+default Ready (JVM 포함)	2569
+default /hello 서버 1번째	5.76
+default /hello 서버 2~10번째	0.85
+default /hello 서버 11번째 이후	0.49
+default /hello 클라이언트 1번째	8.10
+default /hello 클라이언트 2~10번째	1.71
+default /hello 클라이언트 11번째 이후	1.10
+appcds Started 로그 (애플리케이션)	1989
+appcds Started 로그 (JVM 포함)	2140
+appcds Ready (JVM 포함)	2231
+appcds /hello 서버 1번째	4.80
+appcds /hello 서버 2~10번째	0.69
+appcds /hello 서버 11번째 이후	0.51
+appcds /hello 클라이언트 1번째	6.79
+appcds /hello 클라이언트 2~10번째	1.47
+appcds /hello 클라이언트 11번째 이후	1.13
+aotcache Started 로그 (애플리케이션)	905
+aotcache Started 로그 (JVM 포함)	1147
+aotcache Ready (JVM 포함)	1213
+aotcache /hello 서버 1번째	5.92
+aotcache /hello 서버 2~10번째	0.78
+aotcache /hello 서버 11번째 이후	0.50
+aotcache /hello 클라이언트 1번째	8.00
+aotcache /hello 클라이언트 2~10번째	1.57
+aotcache /hello 클라이언트 11번째 이후	1.07
