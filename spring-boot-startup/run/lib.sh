@@ -13,7 +13,7 @@ REPEAT="${REPEAT:-10}"
 
 # 실험 출력은 화면과 results/latest/<스크립트 이름>.txt 에 함께 남긴다.
 # 저장소 루트 .gitignore 가 *.log 를 제외하므로 결과 파일은 .txt 로 쓴다.
-if [[ "$(basename "$0")" =~ ^0[1-8]- ]]; then
+if [[ "$(basename "$0")" =~ ^0[1-9]- ]]; then
 	exec > >(tee "$OUT_DIR/$(basename "$0" .sh).txt") 2>&1
 	echo "JDK: $("$JAVA_BIN" -version 2>&1 | sed -n 2p)"
 fi

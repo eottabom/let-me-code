@@ -3,6 +3,8 @@ plugins {
 	alias(libs.plugins.spring.dependency.management)
 }
 
+apply plugin: 'org.springframework.boot.aot'
+
 dependencies {
 	implementation libs.spring.boot.starter.web
 	implementation libs.spring.boot.starter.actuator

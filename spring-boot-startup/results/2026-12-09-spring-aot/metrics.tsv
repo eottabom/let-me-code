@@ -1,0 +1,270 @@
+normal Started 로그 (애플리케이션)	2629
+normal Started 로그 (JVM 포함)	3189
+normal Ready (JVM 포함)	3249
+normal /hello 서버 1번째	5.40
+normal /hello 서버 2~10번째	0.75
+normal /hello 서버 11번째 이후	0.55
+normal /hello 클라이언트 1번째	7.62
+normal /hello 클라이언트 2~10번째	1.60
+normal /hello 클라이언트 11번째 이후	1.21
+aot Started 로그 (애플리케이션)	2099
+aot Started 로그 (JVM 포함)	2519
+aot Ready (JVM 포함)	2618
+aot /hello 서버 1번째	7.47
+aot /hello 서버 2~10번째	1.35
+aot /hello 서버 11번째 이후	0.78
+aot /hello 클라이언트 1번째	9.39
+aot /hello 클라이언트 2~10번째	2.69
+aot /hello 클라이언트 11번째 이후	1.83
+aot Started 로그 (애플리케이션)	2125
+aot Started 로그 (JVM 포함)	2746
+aot Ready (JVM 포함)	2810
+aot /hello 서버 1번째	5.53
+aot /hello 서버 2~10번째	1.04
+aot /hello 서버 11번째 이후	0.77
+aot /hello 클라이언트 1번째	8.48
+aot /hello 클라이언트 2~10번째	2.24
+aot /hello 클라이언트 11번째 이후	1.81
+normal Started 로그 (애플리케이션)	3087
+normal Started 로그 (JVM 포함)	3512
+normal Ready (JVM 포함)	3588
+normal /hello 서버 1번째	13.66
+normal /hello 서버 2~10번째	2.82
+normal /hello 서버 11번째 이후	0.76
+normal /hello 클라이언트 1번째	18.57
+normal /hello 클라이언트 2~10번째	5.47
+normal /hello 클라이언트 11번째 이후	1.60
+normal Started 로그 (애플리케이션)	4390
+normal Started 로그 (JVM 포함)	5556
+normal Ready (JVM 포함)	5623
+normal /hello 서버 1번째	11.41
+normal /hello 서버 2~10번째	0.69
+normal /hello 서버 11번째 이후	0.57
+normal /hello 클라이언트 1번째	14.68
+normal /hello 클라이언트 2~10번째	1.52
+normal /hello 클라이언트 11번째 이후	1.27
+aot Started 로그 (애플리케이션)	3051
+aot Started 로그 (JVM 포함)	3609
+aot Ready (JVM 포함)	3700
+aot /hello 서버 1번째	6.28
+aot /hello 서버 2~10번째	0.70
+aot /hello 서버 11번째 이후	0.58
+aot /hello 클라이언트 1번째	8.45
+aot /hello 클라이언트 2~10번째	1.58
+aot /hello 클라이언트 11번째 이후	1.32
+aot Started 로그 (애플리케이션)	2254
+aot Started 로그 (JVM 포함)	2675
+aot Ready (JVM 포함)	2745
+aot /hello 서버 1번째	4.49
+aot /hello 서버 2~10번째	0.85
+aot /hello 서버 11번째 이후	0.60
+aot /hello 클라이언트 1번째	6.83
+aot /hello 클라이언트 2~10번째	1.83
+aot /hello 클라이언트 11번째 이후	1.26
+normal Started 로그 (애플리케이션)	2893
+normal Started 로그 (JVM 포함)	3308
+normal Ready (JVM 포함)	3373
+normal /hello 서버 1번째	6.61
+normal /hello 서버 2~10번째	0.84
+normal /hello 서버 11번째 이후	0.58
+normal /hello 클라이언트 1번째	8.61
+normal /hello 클라이언트 2~10번째	2.11
+normal /hello 클라이언트 11번째 이후	1.34
+normal Started 로그 (애플리케이션)	3137
+normal Started 로그 (JVM 포함)	3572
+normal Ready (JVM 포함)	3673
+normal /hello 서버 1번째	6.10
+normal /hello 서버 2~10번째	0.85
+normal /hello 서버 11번째 이후	0.65
+normal /hello 클라이언트 1번째	8.72
+normal /hello 클라이언트 2~10번째	1.80
+normal /hello 클라이언트 11번째 이후	1.46
+aot Started 로그 (애플리케이션)	2031
+aot Started 로그 (JVM 포함)	2446
+aot Ready (JVM 포함)	2501
+aot /hello 서버 1번째	5.18
+aot /hello 서버 2~10번째	0.76
+aot /hello 서버 11번째 이후	0.57
+aot /hello 클라이언트 1번째	7.32
+aot /hello 클라이언트 2~10번째	1.74
+aot /hello 클라이언트 11번째 이후	1.25
+normal Started 로그 (애플리케이션)	2416
+normal Started 로그 (JVM 포함)	2802
+normal Ready (JVM 포함)	2871
+normal /users/1 서버 1번째	297.07
+normal /users/1 서버 2~10번째	2.81
+normal /users/1 서버 11번째 이후	2.25
+normal /users/1 클라이언트 1번째	299.71
+normal /users/1 클라이언트 2~10번째	4.24
+normal /users/1 클라이언트 11번째 이후	3.00
+aot Started 로그 (애플리케이션)	2888
+aot Started 로그 (JVM 포함)	3339
+aot Ready (JVM 포함)	3452
+aot /users/1 서버 1번째	617.01
+aot /users/1 서버 2~10번째	9.42
+aot /users/1 서버 11번째 이후	3.00
+aot /users/1 클라이언트 1번째	621.65
+aot /users/1 클라이언트 2~10번째	12.41
+aot /users/1 클라이언트 11번째 이후	4.27
+aot Started 로그 (애플리케이션)	5440
+aot Started 로그 (JVM 포함)	6252
+aot Ready (JVM 포함)	6372
+aot /users/1 서버 1번째	293.21
+aot /users/1 서버 2~10번째	3.16
+aot /users/1 서버 11번째 이후	2.99
+aot /users/1 클라이언트 1번째	295.41
+aot /users/1 클라이언트 2~10번째	5.08
+aot /users/1 클라이언트 11번째 이후	4.06
+normal Started 로그 (애플리케이션)	6582
+normal Started 로그 (JVM 포함)	8156
+normal Ready (JVM 포함)	8222
+normal /users/1 서버 1번째	348.05
+normal /users/1 서버 2~10번째	3.41
+normal /users/1 서버 11번째 이후	4.38
+normal /users/1 클라이언트 1번째	350.83
+normal /users/1 클라이언트 2~10번째	4.92
+normal /users/1 클라이언트 11번째 이후	6.02
+normal Started 로그 (애플리케이션)	4001
+normal Started 로그 (JVM 포함)	5418
+normal Ready (JVM 포함)	5546
+normal /users/1 서버 1번째	229.62
+normal /users/1 서버 2~10번째	2.50
+normal /users/1 서버 11번째 이후	2.25
+normal /users/1 클라이언트 1번째	231.90
+normal /users/1 클라이언트 2~10번째	3.50
+normal /users/1 클라이언트 11번째 이후	3.08
+aot Started 로그 (애플리케이션)	3296
+aot Started 로그 (JVM 포함)	4006
+aot Ready (JVM 포함)	4120
+aot /users/1 서버 1번째	242.54
+aot /users/1 서버 2~10번째	3.10
+aot /users/1 서버 11번째 이후	2.20
+aot /users/1 클라이언트 1번째	244.88
+aot /users/1 클라이언트 2~10번째	4.44
+aot /users/1 클라이언트 11번째 이후	3.10
+aot Started 로그 (애플리케이션)	2794
+aot Started 로그 (JVM 포함)	3238
+aot Ready (JVM 포함)	3361
+aot /users/1 서버 1번째	261.43
+aot /users/1 서버 2~10번째	2.56
+aot /users/1 서버 11번째 이후	2.38
+aot /users/1 클라이언트 1번째	263.74
+aot /users/1 클라이언트 2~10번째	3.49
+aot /users/1 클라이언트 11번째 이후	3.32
+normal Started 로그 (애플리케이션)	2367
+normal Started 로그 (JVM 포함)	2775
+normal Ready (JVM 포함)	2831
+normal /users/1 서버 1번째	225.11
+normal /users/1 서버 2~10번째	2.62
+normal /users/1 서버 11번째 이후	2.28
+normal /users/1 클라이언트 1번째	227.55
+normal /users/1 클라이언트 2~10번째	3.58
+normal /users/1 클라이언트 11번째 이후	3.13
+normal Started 로그 (애플리케이션)	2446
+normal Started 로그 (JVM 포함)	2841
+normal Ready (JVM 포함)	2903
+normal /users/1 서버 1번째	238.18
+normal /users/1 서버 2~10번째	3.17
+normal /users/1 서버 11번째 이후	2.16
+normal /users/1 클라이언트 1번째	240.93
+normal /users/1 클라이언트 2~10번째	4.50
+normal /users/1 클라이언트 11번째 이후	2.95
+aot Started 로그 (애플리케이션)	2168
+aot Started 로그 (JVM 포함)	2587
+aot Ready (JVM 포함)	2652
+aot /users/1 서버 1번째	240.84
+aot /users/1 서버 2~10번째	3.17
+aot /users/1 서버 11번째 이후	2.29
+aot /users/1 클라이언트 1번째	242.99
+aot /users/1 클라이언트 2~10번째	4.23
+aot /users/1 클라이언트 11번째 이후	3.11
+normal Started 로그 (애플리케이션)	2363
+normal Started 로그 (JVM 포함)	2755
+normal Ready (JVM 포함)	2816
+normal /external 서버 1번째	66.76
+normal /external 서버 2~10번째	3.40
+normal /external 서버 11번째 이후	2.64
+normal /external 클라이언트 1번째	68.91
+normal /external 클라이언트 2~10번째	4.55
+normal /external 클라이언트 11번째 이후	3.42
+aot Started 로그 (애플리케이션)	2419
+aot Started 로그 (JVM 포함)	2831
+aot Ready (JVM 포함)	2898
+aot /external 서버 1번째	59.95
+aot /external 서버 2~10번째	3.17
+aot /external 서버 11번째 이후	2.62
+aot /external 클라이언트 1번째	62.17
+aot /external 클라이언트 2~10번째	4.40
+aot /external 클라이언트 11번째 이후	3.46
+aot Started 로그 (애플리케이션)	1897
+aot Started 로그 (JVM 포함)	2277
+aot Ready (JVM 포함)	2344
+aot /external 서버 1번째	52.62
+aot /external 서버 2~10번째	2.76
+aot /external 서버 11번째 이후	2.56
+aot /external 클라이언트 1번째	55.17
+aot /external 클라이언트 2~10번째	3.72
+aot /external 클라이언트 11번째 이후	3.34
+normal Started 로그 (애플리케이션)	2667
+normal Started 로그 (JVM 포함)	3134
+normal Ready (JVM 포함)	3192
+normal /external 서버 1번째	58.51
+normal /external 서버 2~10번째	2.97
+normal /external 서버 11번째 이후	2.48
+normal /external 클라이언트 1번째	61.17
+normal /external 클라이언트 2~10번째	4.03
+normal /external 클라이언트 11번째 이후	3.25
+normal Started 로그 (애플리케이션)	2434
+normal Started 로그 (JVM 포함)	2851
+normal Ready (JVM 포함)	2994
+normal /external 서버 1번째	58.29
+normal /external 서버 2~10번째	3.47
+normal /external 서버 11번째 이후	2.76
+normal /external 클라이언트 1번째	60.31
+normal /external 클라이언트 2~10번째	4.53
+normal /external 클라이언트 11번째 이후	3.59
+aot Started 로그 (애플리케이션)	2066
+aot Started 로그 (JVM 포함)	2467
+aot Ready (JVM 포함)	2529
+aot /external 서버 1번째	53.48
+aot /external 서버 2~10번째	3.25
+aot /external 서버 11번째 이후	2.75
+aot /external 클라이언트 1번째	55.61
+aot /external 클라이언트 2~10번째	4.09
+aot /external 클라이언트 11번째 이후	3.66
+aot Started 로그 (애플리케이션)	2047
+aot Started 로그 (JVM 포함)	2478
+aot Ready (JVM 포함)	2541
+aot /external 서버 1번째	166.34
+aot /external 서버 2~10번째	5.87
+aot /external 서버 11번째 이후	2.80
+aot /external 클라이언트 1번째	170.51
+aot /external 클라이언트 2~10번째	8.04
+aot /external 클라이언트 11번째 이후	3.59
+normal Started 로그 (애플리케이션)	2957
+normal Started 로그 (JVM 포함)	3377
+normal Ready (JVM 포함)	3444
+normal /external 서버 1번째	53.69
+normal /external 서버 2~10번째	3.33
+normal /external 서버 11번째 이후	2.60
+normal /external 클라이언트 1번째	55.93
+normal /external 클라이언트 2~10번째	4.34
+normal /external 클라이언트 11번째 이후	3.46
+normal Started 로그 (애플리케이션)	2759
+normal Started 로그 (JVM 포함)	3238
+normal Ready (JVM 포함)	3294
+normal /external 서버 1번째	53.79
+normal /external 서버 2~10번째	2.65
+normal /external 서버 11번째 이후	2.56
+normal /external 클라이언트 1번째	56.27
+normal /external 클라이언트 2~10번째	3.69
+normal /external 클라이언트 11번째 이후	3.35
+aot Started 로그 (애플리케이션)	2009
+aot Started 로그 (JVM 포함)	2392
+aot Ready (JVM 포함)	2442
+aot /external 서버 1번째	52.16
+aot /external 서버 2~10번째	3.00
+aot /external 서버 11번째 이후	2.62
+aot /external 클라이언트 1번째	54.51
+aot /external 클라이언트 2~10번째	3.93
+aot /external 클라이언트 11번째 이후	3.42

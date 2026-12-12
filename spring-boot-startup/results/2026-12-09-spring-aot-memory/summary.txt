@@ -1,0 +1,69 @@
+
+[22:01:43] JAR SHA-256: 37b2b8f02f43a246ad45e8c95396ec3179e1f4d841b45a36e2de2cdc93edbab4
+
+[22:01:43] 컨테이너 제한: 1 GiB, 시작/최대 힙: 제한의 70%
+InitialHeapSize 752877568
+MaxHeapSize 752877568
+SoftMaxHeapSize 752877568
+
+[22:01:44] 조건별 첫 실행은 제외하고 Ready 로그 0.5초 뒤 메모리 측정
+
+[22:02:06] normal 1/10: process=400516 KiB, container=415629312 B, anon=386859008 B, file=25255936 B
+
+[22:02:12] aot 1/10: process=368592 KiB, container=383127552 B, anon=354172928 B, file=25042944 B
+
+[22:02:21] aot 2/10: process=371804 KiB, container=385769472 B, anon=357486592 B, file=25137152 B
+
+[22:02:32] normal 2/10: process=402672 KiB, container=417120256 B, anon=389095424 B, file=25141248 B
+
+[22:02:41] normal 3/10: process=406140 KiB, container=421122048 B, anon=392683520 B, file=25210880 B
+
+[22:02:47] aot 3/10: process=363308 KiB, container=377524224 B, anon=348774400 B, file=24928256 B
+
+[22:02:54] aot 4/10: process=368724 KiB, container=382910464 B, anon=354308096 B, file=25055232 B
+
+[22:03:01] normal 4/10: process=405768 KiB, container=421556224 B, anon=392241152 B, file=25395200 B
+
+[22:03:08] normal 5/10: process=401636 KiB, container=416882688 B, anon=388009984 B, file=25210880 B
+
+[22:03:14] aot 5/10: process=367252 KiB, container=381550592 B, anon=352813056 B, file=25038848 B
+
+[22:03:24] aot 6/10: process=357416 KiB, container=371347456 B, anon=342728704 B, file=25018368 B
+
+[22:03:33] normal 6/10: process=396768 KiB, container=412241920 B, anon=383025152 B, file=25362432 B
+
+[22:03:42] normal 7/10: process=390604 KiB, container=405569536 B, anon=376725504 B, file=25260032 B
+
+[22:03:49] aot 7/10: process=384888 KiB, container=398897152 B, anon=370921472 B, file=25137152 B
+
+[22:03:56] aot 8/10: process=385968 KiB, container=400650240 B, anon=371965952 B, file=25067520 B
+
+[22:04:05] normal 8/10: process=399992 KiB, container=415014912 B, anon=386330624 B, file=25305088 B
+
+[22:04:12] normal 9/10: process=388948 KiB, container=403931136 B, anon=375017472 B, file=25268224 B
+
+[22:04:19] aot 9/10: process=380292 KiB, container=394436608 B, anon=366153728 B, file=25108480 B
+
+[22:04:27] aot 10/10: process=376252 KiB, container=390225920 B, anon=362037248 B, file=24870912 B
+
+[22:04:34] normal 10/10: process=394960 KiB, container=409894912 B, anon=381173760 B, file=25305088 B
+
+[22:04:34] Ready 직후 프로세스 메모리 (MiB)
+지표        n       중앙값        최소        최대
+normal   10    390.87    379.83    396.62
+aot      10    361.59    349.04    376.92
+
+[22:04:35] Ready 직후 컨테이너 전체 메모리 (MiB)
+지표        n       중앙값        최소        최대
+normal   10    396.08    385.22    402.03
+aot      10    366.64    354.14    382.09
+
+[22:04:35] Ready 직후 프로세스 할당 영역 (MiB)
+지표        n       중앙값        최소        최대
+normal   10    368.69    357.64    374.49
+aot      10    339.41    326.85    354.73
+
+[22:04:35] Ready 직후 파일 캐시 (MiB)
+지표        n       중앙값        최소        최대
+normal   10     24.09     23.98     24.22
+aot      10     23.89     23.72     23.97
